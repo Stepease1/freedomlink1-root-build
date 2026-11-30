@@ -34,6 +34,8 @@ nav:
       - Constitutional Review Record: governance/constitutional_review_record.md
       - Constitutional Reviews:
           - CR-2026-001 Master Codex v1.1 Review Record: governance/reviews/CR-2026-001_MASTER_CODEX_v1.1_REVIEW_RECORD.md
+      - Releases:
+          - RL-2026-001 Operational Validation Guide v2.0: governance/releases/RL-2026-001_OPERATIONAL_VALIDATION_GUIDE_V2_RELEASE_CHECKLIST.md
   - Compliance:
       - Information Security Policy: compliance/information_security_policy.md
       - Access Control Policy: compliance/access_control_policy.md
@@ -41,6 +43,10 @@ nav:
       - Risk Management Framework: compliance/risk_management_framework.md
       - Risk Register: compliance/risk_register.md
       - Business Continuity Plan: compliance/business_continuity_plan.md
+      - Evidence Matrix: compliance/evidence_matrix.md
+      - SOC 2 Readiness Checklist: soc2-readiness-checklist.md
+  - Operations:
+      - Operational Validation Guide: operations/freedomlink1_operational_validation_guide_v2.md
   - Merkle Forest:
       - Overview: merkle/index.md
   - Specifications:
