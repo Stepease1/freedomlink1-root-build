@@ -61,6 +61,7 @@ Assertions should be traceable to documented evidence whenever practical. Each v
 | EV-015 | Governance | Governance Router Specification | [docs/specifications/governance_router_specification.md](../specifications/governance_router_specification.md) | Present | Documentation review; not a deployment verification |
 | EV-016 | Lineage | Canonical Epoch Ledger | `lineage/epoch-ledger.md` and `lineage/epoch_ledger.json` (repository root; outside `docs/`) | Epoch 7 recorded active; seal payload pending signature | Compared recorded Epoch 7 state; does not verify a new seal signature |
 | EV-017 | Validation | Generated release checklist page | [RL-2026-001 release checklist](../governance/releases/RL-2026-001_OPERATIONAL_VALIDATION_GUIDE_V2_RELEASE_CHECKLIST.md) | VERIFIED in local generated site | Strict MkDocs build and generated-file check; live publication not verified |
+| EV-018 | Operations | CI/CD Workflows and Connections Guide | [docs/operations/ci_cd_workflows.md](../operations/ci_cd_workflows.md) | Present; workflow configuration documented | Repository workflow review; does not verify secret configuration or live delivery |
 
 ## Verified Evidence
 

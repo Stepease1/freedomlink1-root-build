@@ -124,6 +124,9 @@ Start here:
 - **[LICENSE](LICENSE)** - MIT License with governance terms
 - **[onboarding/WELCOME.md](onboarding/WELCOME.md)** - Welcome and quick start guide
 
+CI/CD and repository connections:
+- [CI/CD Workflows and Connections](docs/operations/ci_cd_workflows.md) - Workflow triggers, permissions, Pages, notification secrets, and validation steps
+
 Governance & Policy:
 - [governance/charter.md](governance/charter.md) - Core governance charter
 - [governance/amendment-protocol.md](governance/amendment-protocol.md) - Change management process

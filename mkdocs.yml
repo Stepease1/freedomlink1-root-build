@@ -49,6 +49,7 @@ nav:
       - SOC 2 Readiness Checklist: soc2-readiness-checklist.md
   - Operations:
       - Operational Validation Guide: operations/freedomlink1_operational_validation_guide_v2.md
+      - CI/CD Workflows and Connections: operations/ci_cd_workflows.md
   - Merkle Forest:
       - Overview: merkle/index.md
   - Specifications:
