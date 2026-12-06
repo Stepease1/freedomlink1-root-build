@@ -62,6 +62,8 @@ Assertions should be traceable to documented evidence whenever practical. Each v
 | EV-016 | Lineage | Canonical Epoch Ledger | `lineage/epoch-ledger.md` and `lineage/epoch_ledger.json` (repository root; outside `docs/`) | Epoch 7 recorded active; seal payload pending signature | Compared recorded Epoch 7 state; does not verify a new seal signature |
 | EV-017 | Validation | Generated release checklist page | [RL-2026-001 release checklist](../governance/releases/RL-2026-001_OPERATIONAL_VALIDATION_GUIDE_V2_RELEASE_CHECKLIST.md) | VERIFIED in local generated site | Strict MkDocs build and generated-file check; live publication not verified |
 | EV-018 | Operations | CI/CD Workflows and Connections Guide | [docs/operations/ci_cd_workflows.md](../operations/ci_cd_workflows.md) | Present; workflow configuration documented | Repository workflow review; does not verify secret configuration or live delivery |
+| EV-019 | Governance | Governance Signature Audit | [docs/governance/governance_signature_audit.txt](../governance/governance_signature_audit.txt) | VERIFIED snapshot; mixed historical coverage | GPG commit status generated on 2026-12-05; historical unsigned commits remain preserved |
+| EV-020 | Governance | Full Signature Audit | [docs/governance/governance_full_signature_audit.txt](../governance/governance_full_signature_audit.txt) | VERIFIED snapshot; includes mixed historical coverage | `git log --all --show-signature` output captured on 2026-12-05 |
 
 ## Verified Evidence
 

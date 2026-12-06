@@ -1,0 +1,410 @@
+﻿48f8046433b96a98809806417932f166ac764c62|N||2026-12-05 19:55:29 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 12
+8e200f67b64a75745be405552385d8cd1461e26c|N||2026-12-05 19:55:29 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 12 start
+2d045fbfcd4a931c46f8e8114466298922777524|N||2026-12-05 19:43:59 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 11
+f2a7509f6ae0021b6d2c2a5d96ffe1a3f34831ff|N||2026-12-05 19:43:59 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 11 start
+7e3e3ae89eef57eb19c91c9449da47b147b273ed|N||2026-12-05 19:39:19 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 10
+b653eee5ba440ab710349df06ae05ba433a95e74|N||2026-12-05 19:39:19 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 10 start
+efda50447229066eef8c1eb833f5dac7841e469f|N||2026-12-05 19:37:50 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 9
+3861ed41e5f666bcaa0453ecff3225ba485a604b|N||2026-12-05 19:37:49 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 9 start
+003b17bc95678830be6f14f4e11afce34cab8754|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-12-05 19:36:33 -0600|Document CI/CD workflows and connections
+a87c2312679387e78e71f61cce416c0cd400e834|N||2026-12-05 19:34:35 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 8
+46a8811f878131deda32ebe670e2a9b1fe906825|N||2026-12-05 19:34:34 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 8 start
+f318f1918b24d8d4f5abffbb39cb972be1e6f2b5|N||2026-12-04 19:32:44 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 7
+155bf481c92bc37ce6abe390948bac98fa712689|N||2026-12-04 19:32:43 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 7 start
+b020431046e44796b87657af8f0443e58a1227d3|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-12-04 19:31:14 -0600|Add Epoch 7 seal signature record
+3b234abcf41baa120a98d1f04cda028a6bf87fe5|N||2026-11-30 16:55:28 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 6
+e73a739cf3b34f70565217a54257cfb25536a20e|N||2026-11-30 16:55:28 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 6 start
+aa657c68b64dccba1b7f22294f24ab602998df81|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-30 16:53:42 -0600|Add evidence matrix and release validation records
+08083de89c3ab6548412b3b751eee64778ff91f9|N||2026-11-30 16:45:55 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 5
+b5c4d51bbb83421f188b289bbfc36eed3909b559|N||2026-11-30 16:45:53 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 5 start
+7bae9ddbc2759a4948e518bf5c0303188c820263|N||2026-11-30 16:41:48 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 4
+953fe7ff9f3a1ffdd7733848dd092255b43d77fd|N||2026-11-30 16:41:47 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 4 start
+5ff132beabd0eeb708ee23a95d41a9f20ba55491|N||2026-11-30 16:36:07 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 3
+907d125e055d73150b4a715c4a1a4c21f6c61614|N||2026-11-30 16:36:06 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 3 start
+712d2c97c44553f0457ab6cd745b1e868122c720|N||2026-11-30 16:27:23 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 2
+bc3e25510bff813f1d705e6d19cd8c7a3e467871|N||2026-11-30 16:27:21 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 2 start
+744dc790a3bbee01d82692c6921cab8b665f7690|N||2026-11-30 16:24:09 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 1
+f1438f5e2c55e94fa91c5947a062856e387b2dad|N||2026-11-30 16:24:08 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - turn 1 start
+f5ff4e59ffe1e8e150e4939fb5f9a026f60fd022|N||2026-11-30 16:21:09 -0600|Agent host session d74303fc-ec1c-46c3-9e2a-dc007cf94033 - baseline checkpoint
+20af4dc7352b9a6012fd55b3538481c73562db4b|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-27 18:46:18 -0600|Update README with FreedomLink1 governance overview
+2d49ed50b55e9592861685efc62d620ed3c29605|N||2026-11-26 19:28:30 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 12
+4ce09cd730cb895ddb9d21708faeceae1dd4eff0|N||2026-11-26 19:28:29 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 12 start
+26616dbb282988f256938a17722370aaf576c140|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-26 19:27:26 -0600|Validate GovernanceRouter with Safe wallets
+ad50126177cd605a18ea82db166436cc5fe06e12|N||2026-11-26 18:59:49 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 11
+d91435888d0ddaeae89df5386ca32c2e5e1c0fe7|N||2026-11-26 18:59:48 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 11 start
+497fe6e96e00a70519025cef453953e640d4839a|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-26 18:59:31 -0600|Test governance flows through Safe-like authority
+aaf59fb89e272d028ddc2965c410bb5946e8a267|N||2026-11-26 18:55:56 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 10
+77d0370c6ae218e44fedb840a0c14a6b9bfc2849|N||2026-11-26 18:55:55 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 10 start
+846a2e3b63789308f3b3efb07603c1fd72fc2c01|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-26 18:55:15 -0600|Fix GovernanceRouter deployment address ordering
+4183e8644997d5ca50844b18c10dc78da702e63c|N||2026-11-24 02:22:18 +0000|deploy: 1548daad1cfe6c848da30156d86122b456a00f09
+1548daad1cfe6c848da30156d86122b456a00f09|E||2026-11-23 20:21:59 -0600|Merge pull request #5 from Stepease1/dependabot/npm_and_yarn/freedomlink1-root/multi-638bd87c5d
+03d2d7d04e174bfa67341a722bf7e253ba737a96|N||2026-11-22 20:18:26 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 9
+b0646dcc3532e2ae92eca23f861e5d2d10d37114|N||2026-11-22 20:18:25 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 9 start
+c368d1a4c359b02235a9bc069aefe895cc7e708f|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-22 20:17:33 -0600|Harden GovernanceRouter with multisig authority model
+8e01c69f425aa1e161291e9edef7555f3711149c|N||2026-11-22 19:50:33 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 8
+36bd0ee646ce0429a0ce00bfe0f837786fd82a51|N||2026-11-22 19:50:33 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 8 start
+f9f90e33cc8399ef20c249e018d63e62d48a5f6b|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-22 19:50:06 -0600|Update documentation CI/CD workflows
+71b61f29573c8e775b9aca21bd208a27bcfce948|N||2026-11-22 15:39:57 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 7
+f267a5034a5c64b2dd2b154ccf22e50491c8907d|N||2026-11-22 15:39:56 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 7 start
+f43a7629cbb3c3f70919e2afc382971519f72c4d|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-22 15:39:09 -0600|Add business continuity plan
+8ca7fc0cedfaaaf7dc7c2681b4b03edcc3afd04b|N||2026-11-21 21:17:30 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 6
+d16e4fd5a7f8d6a306243b6ea7b5369b4097c928|N||2026-11-21 21:17:29 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 6 start
+45b412f73e8b2eddb432740b148aaf5dc220bf07|N||2026-11-21 21:16:21 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 5
+d42677440925ff685e6691f20d09aa0e18bde815|N||2026-11-21 21:16:20 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 5 start
+28c976968ceb74be1f13d01bd24781bd8655dc37|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-21 21:15:54 -0600|Add risk register template
+e3cb83a8f07588fa64a1cf9d09ab3fb5219f4d8d|N||2026-11-21 21:05:20 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 4
+99897ebf7944516533c73fc5b674174959bfc4ab|N||2026-11-21 21:05:19 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 4 start
+5392923983d65efa5418cdeae6038b771894f00c|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-21 21:05:06 -0600|Add risk management framework
+3a1c01bff21b1d54c608f62637e6a96151166298|N||2026-11-21 20:59:56 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 3
+a854bf70b96dfde1809d3da64aad66c70059aebe|N||2026-11-21 20:59:56 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 3 start
+cc8e66dfafb37c06dfcfd5728456037de1886fcf|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-21 20:59:41 -0600|Add incident response plan
+ab30c31cc0f602472c2f07c57b003d71c60126e5|N||2026-11-21 20:53:14 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 2
+5d04a7f9e55f354866c1c9b67a4ab0ce7e513aa2|N||2026-11-21 20:53:13 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 2 start
+4e5f365315a29f10ddc56403ede9f73307fcd376|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-21 20:52:23 -0600|Add access control policy
+8343197cd7aacf45950b25edaeb5774f16a4329f|N||2026-11-21 20:45:06 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 1
+1770e84e9d0e2eb4486b1ab7d4bfb93eb13e30ff|N||2026-11-21 20:45:05 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - turn 1 start
+46ca4c9b1622d559a971474b2e789ae430bb9669|N||2026-11-21 20:44:08 -0600|Agent host session 02899c74-bbbf-409b-a1ee-2fa9c6c7bdcb - baseline checkpoint
+7a3f843da5efdfdcb0803383a1d5bcc201a07981|N||2026-11-09 17:57:10 -0600|Agent host session add3f053-b6c4-440f-ae0f-21be894228f7 - turn 4
+aa900a87600340eccabead89cdac99d64cf077e6|N||2026-11-09 17:57:09 -0600|Agent host session add3f053-b6c4-440f-ae0f-21be894228f7 - turn 4 start
+064ca8d9a8a6d056ed0d410814c7169879bc64f5|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-09 17:56:57 -0600|Publish FreedomLink1 Pages and SOC 2 checklist
+5b8ed2852e9fb4d7e558cbd64a82fa9d90e6afe2|N||2026-11-09 17:55:16 -0600|Agent host session add3f053-b6c4-440f-ae0f-21be894228f7 - turn 3
+b60878efdc3a224480b877fe80083c6bd7d67577|N||2026-11-09 17:55:14 -0600|Agent host session add3f053-b6c4-440f-ae0f-21be894228f7 - turn 3 start
+3680204e1de985c9e7c43e79dd3a950b38593506|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-09 17:54:26 -0600|Add information security policy
+47541334fbae42a0fca7ce00699ac02eb73c0379|N||2026-11-09 17:48:41 -0600|Agent host session add3f053-b6c4-440f-ae0f-21be894228f7 - turn 2
+c1c10bfa180fb40f6675f4e7c759f29b8ea80707|N||2026-11-09 17:48:40 -0600|Agent host session add3f053-b6c4-440f-ae0f-21be894228f7 - turn 2 start
+c031af967ba860789e63c2d4147e7789ad6abd90|N||2026-11-09 16:32:36 -0600|Agent host session add3f053-b6c4-440f-ae0f-21be894228f7 - turn 1
+f15adce7688beabe03c67b298815f220edfe8180|N||2026-11-09 16:32:34 -0600|Agent host session add3f053-b6c4-440f-ae0f-21be894228f7 - turn 1 start
+a39e27378e621a7019a2ac66c3c817665be4fbcf|N||2026-11-09 16:27:49 -0600|Agent host session add3f053-b6c4-440f-ae0f-21be894228f7 - baseline checkpoint
+d7b66b901ae5dadeb3be924c567b53f04ba7a70f|N||2026-11-07 18:04:51 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 15
+f06264daebc340623ac2db8b02499cc310cea7e5|N||2026-11-07 18:04:50 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 15 start
+0b8ec1c5ec5b39a80ee1406161d376a10b0a3fdb|N||2026-11-07 18:03:39 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 14
+21688865314c212d9bacbe462021ec8ebc6dde40|N||2026-11-07 18:03:38 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 14 start
+4ff2bb574c241afe6bdc6faa0aafe7ad475b5ff0|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-07 18:02:53 -0600|Add CR-2026-001 constitutional review record
+99d4ea13e08fd7dea35c5884be44a747139b2bf7|N||2026-11-07 18:00:56 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 13
+aed45dc1412f68ed52d6a2a5b3c4641aad360f47|N||2026-11-07 18:00:55 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 13 start
+36e74b5caffea9013d34dfd47c9918b7f2546c3c|N||2026-11-07 17:35:26 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 12
+b3ca681761f11e1917e71435021882c21559d1db|N||2026-11-07 17:35:26 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 12 start
+adb9c1216775985c71870f3b52014ea14ab1f46e|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-07 17:34:59 -0600|Add constitutional review record template
+d1f6025a882237087e3b0bb343fff5f5e871948f|N||2026-11-07 17:21:02 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 11
+8e30f596e7f2c106c5d5ef81e00ddfa4fdd8bfa7|N||2026-11-07 17:21:02 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 11 start
+3443dd0d374cb93afc0ad26dd967b2e84359f1fd|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-07 17:20:35 -0600|Add constitutional review checklist framework
+9f9bb1273cdf76220fb1ab4b4068635d6ba851fc|N||2026-11-07 15:01:29 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 10
+bc437db152176dd783ea449e091670b2c04fdf3e|N||2026-11-07 15:01:28 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 10 start
+dff4bb2218b7513ff630e24b89cb794d542e76bb|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-07 15:01:14 -0600|Align v1.0 lineage record with candidate status
+c18be5feb3ebea871e007ee0521b9a944d5cf2a6|N||2026-11-07 14:58:54 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 9
+43e1d38cdd236fb927f09411e8380f0143225f2b|N||2026-11-07 14:58:52 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 9 start
+a9772f46e96f5e700d43eb4add26faaa09b77fa2|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-07 14:58:43 -0600|Refine Codex v1.1 constitutional review status
+a14db1563cc66e5fd793c177b8f9904f818c2525|N||2026-11-07 14:57:25 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 8
+0924f13249c17026dd674407a7747b5e8417b2e2|N||2026-11-07 14:57:24 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 8 start
+c62993b68cc38fd68cf7ee8f64e6a0c633da70d4|N||2026-11-07 14:51:42 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 7
+31cf54803a758289dbb2a5defc154b78f6a23d74|N||2026-11-07 14:51:42 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 7 start
+42c4d19aaf9a7c32ea62a74179e0a5c09eecdb91|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-07 14:51:00 -0600|Reconcile Codex and epoch lineage records
+c6b067ace2e176235fd4950493f98dd58720869b|N||2026-11-07 14:40:24 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 6
+8f9880b24a5cdf68019ad0b6c362b90ee6ffaef2|N||2026-11-07 14:40:23 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 6 start
+0c31ff035d61ad263f378202a0753868ec2ed1b1|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-07 14:39:54 -0600|Add Master Codex v1.1 constitutional assembly
+65e2bc4e52d8539cb2f7e94dd22b5ed9396366dd|N||2026-11-07 13:30:41 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 5
+ad4ba7d3c31a1528337313b51a900e358193c21c|N||2026-11-07 13:30:40 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 5 start
+24f8b21928fa3c9f1cfa75dc8685ce49ea332580|N||2026-11-07 19:30:39 +0000|deploy: 4187e67cf6656fa07e5372ce5e1cc27ca5699576
+4187e67cf6656fa07e5372ce5e1cc27ca5699576|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-07 13:29:03 -0600|Fix strict MkDocs documentation links
+0e93a752098ff4ae0a625c15c990b4a8995660be|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-07 13:17:49 -0600|Trim Merkle index trailing whitespace
+4833e229a213ccee175cdf95bed1c9c15e9b2d4b|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-07 13:17:22 -0600|Add MkDocs Material documentation framework
+310ad8f521eafd6e5d6805d964f40b02748e68e0|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-07 12:51:56 -0600|Clean docs index formatting and style compliance
+eee42ee72d22b13c7aedd3cc12dd26edca9ebd2e|N||2026-11-07 13:18:03 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 4
+7f2b32b7348f3844c2ec72696cfcb6b7efb0c481|N||2026-11-07 13:18:02 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 4 start
+6b585c1d765b7fb7cfdafdd56d66fae72f7e486d|N||2026-11-07 13:06:31 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 3
+5504b75870268fef1135e4c98cbc20fb7a647064|N||2026-11-07 13:06:30 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 3 start
+4a7f697dddb863219a94231e85d710e1b84ef57b|N||2026-11-07 13:01:53 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 2
+503975428a34d5a71741a5541169725843d5bcff|N||2026-11-07 13:01:52 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 2 start
+9384b3e2709ff839ef6fad27362d7fa07a1d12e5|N||2026-11-07 12:52:46 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 1
+6b069ee8626d644cd28649d98688d3d82d12ebd2|N||2026-11-07 12:52:46 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - turn 1 start
+4e74744bc53efcaacb0cbcb92f24b99940ce529d|N||2026-11-07 12:49:39 -0600|Agent host session de2bc5de-811f-4f6f-b862-6e82918d17a5 - baseline checkpoint
+8634227334f58dd73046e2dd4ec8ce57157ee660|E||2026-11-02 05:18:48 +0000|build(deps): bump undici, @nomicfoundation/hardhat-toolbox and hardhat
+0c87d8ea0ea0e1e568224c068654ddd72e7cc941|E||2026-11-02 05:18:46 +0000|build(deps): bump serialize-javascript, @nomicfoundation/hardhat-toolbox and hardhat
+62fbf2a494fe63fa59b1d83b46f710343f504a6f|E||2026-11-02 05:18:43 +0000|build(deps): bump minimatch, @nomicfoundation/hardhat-toolbox and hardhat
+5da8f0e4de91341e32a8fa81fa47451e94323df5|N||2026-11-02 05:16:40 +0000|Update Ascension Epoch Merkle Forest
+8a7c471eacb897687023ab834af0711cf89aab10|N||2026-11-01 23:16:20 -0600|Agent host session 4c2175e4-cc75-490f-9e84-c43e106032d8 - turn 2
+fe412362e8614071ff4f3ac20e24a0df27ee1acf|N||2026-11-01 23:16:20 -0600|Agent host session 4c2175e4-cc75-490f-9e84-c43e106032d8 - turn 2 start
+8c1ab63f1a588b646150bf7a34ce56c915be478e|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-11-01 23:15:35 -0600|Add Ascension Epoch Merkle Forest
+bb5c873c328dd4c94b171d3556aa0cd009a847ac|N||2026-11-01 23:11:22 -0600|Agent host session 4c2175e4-cc75-490f-9e84-c43e106032d8 - turn 1
+c6e613436f6380c283bd1a377df31295c264df11|N||2026-11-01 23:11:21 -0600|Agent host session 4c2175e4-cc75-490f-9e84-c43e106032d8 - turn 1 start
+83e16a2345d78907def08f7ae99550d53c26dad8|N||2026-11-01 23:08:29 -0600|Agent host session 4c2175e4-cc75-490f-9e84-c43e106032d8 - baseline checkpoint
+f972d4fa449197adfa285ad0e79fb1f41ee7a14c|E||2026-11-01 04:33:30 +0000|build(deps-dev): bump fast-uri from 3.1.8 to 3.1.9 in /freedomlink1-root
+a38cd7e665ff845f55dda151ed18608948a4124d|E||2026-11-01 04:33:22 +0000|build(deps): bump follow-redirects in /freedomlink1-root
+9fe43795b8c007bb7cbe1e495c29ebf248223b8f|N||2026-10-31 22:53:44 -0500|Agent host session df07a0e4-a3bb-42f4-860d-26299d744f1a - turn 1
+df98defb4f5edb7b5eaa6229bdbf2918d4005c31|N||2026-10-31 22:53:43 -0500|Agent host session df07a0e4-a3bb-42f4-860d-26299d744f1a - turn 1 start
+c417a91451c5cf85715ab0ff1eb307fbe914524f|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-31 22:53:04 -0500|Add governance and editorial style enforcement
+b9e62f7c1329807b67a60cea7b287bf56d5310ee|N||2026-10-31 22:51:24 -0500|Agent host session df07a0e4-a3bb-42f4-860d-26299d744f1a - baseline checkpoint
+d706def566a1e21dda9f2b93f2613ae8a87e5e16|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-16 13:48:24 -0500|Add FL1C governance credential contract (Ascension Epoch)
+e3a97f66a4c1ef7a71387aab7e8618a6688bf333|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-16 12:39:34 -0500|Update linter: add Epoch 7 footer and epoch-aware closure rules
+bb18734eef1a7a18e6cb1c66668abca91c3924e8|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-16 12:19:15 -0500|Update epochs.md: designate Epoch 7 as Ascension Epoch
+1d4a858a551c474be29f87b74e88c34c845aec0b|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-16 00:58:22 -0500|Activate Epoch 7 in canonical ledger
+8364609f108ba6d0d139632b4addab0d8fe8fe0b|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-16 00:53:49 -0500|Add Lineage Node: Epoch 7
+6396f1474097c749158c40de07b6e37b6e58028f|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-16 00:48:21 -0500|Add Continuity Index: Epoch 7
+8ef7c874bfdd88bd21648a2820cd836a28321a74|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-16 00:43:32 -0500|Add Explorer Entry: Epoch 7
+334832804ca4d5b65ac110fc2b55349e71ad3ff5|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-16 00:29:40 -0500|Apply sovereign signature: Epoch Advancement Seal — Epoch 7
+f5fa95b28a6f5fb5e6818d589ad5fc71c2720939|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-16 00:12:53 -0500|Update canonical epoch ledger: recognize Epoch 6 as sovereign
+c04c8690864e3d5c360bc6e373895ad2091a6992|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-16 00:00:03 -0500|Correct Epoch 6 Merkle inputs to committed artifacts
+7316b8cd6f66379ff9a95b3c6d63f26e53dd017c|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:58:45 -0500|Finalize Epoch 6 Merkle integrity snapshot
+7cc1fb5a5abc4e5d3b9be66c70a998208e171c54|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:56:15 -0500|Update Charter Lineage Node
+14f65763b326a8b60099520db684dbfa45e5f028|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:55:49 -0500|Update Charter Continuity Index
+5a854a39fe2fe2f0cd9a852e4434608fc12379df|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:55:24 -0500|Update Charter Explorer to applied seal
+3857558bca8899600d82912f6eddce64b1c40e8c|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:54:55 -0500|Update Epoch 6 Lineage Node
+9f5b584d30a26563fa42d724ec6c05cd6db00a58|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:54:27 -0500|Update Epoch 6 Continuity Index
+665fca376a92fdbb483f54bb4ab199ef6cabe83f|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:53:58 -0500|Update Epoch 6 Explorer to finalized seal
+e1339540040b2c7d2adabba7e81daa75d54af855|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:53:30 -0500|Apply Unified Layer Charter Seal: Epoch 6
+8310eb40995ca86ee12c0e6d57f0b55f237964d3|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:53:25 -0500|Finalize Epoch 6 Seal metadata
+7fbc17f43eba66e980ac5e180e38552392146e6b|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:51:01 -0500|Add Rootstone-I Lineage Node: Epoch 6
+acc3b87435107415cf7062c592cd79b1767ca1d8|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:50:32 -0500|Add Rootstone-I Continuity Index: Epoch 6
+22edba9ffaba9a19d48fd68b2d73073b03119958|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:50:03 -0500|Add Rootstone-I Explorer Entry: Epoch 6
+084d6f8502caabc470fd8922a9579f7298cf2ef1|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:49:19 -0500|Add SCL Lineage Node: Epoch 6
+4edf60bf6bd3825a6aa24cf8a56601178d8e5f08|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:48:46 -0500|Add SCL Continuity Index: Epoch 6
+747714333fd5061f3c9a345abc284a33f8e07a8c|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:48:18 -0500|Add SCL Explorer Entry: Epoch 6
+8a6378696b15924a54cb8add8a001a472b357ec4|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:47:40 -0500|Add Agency Lineage Node: Epoch 6
+b16f9c33b7ae8c6d7fa2191c5a298a5e160fc3b6|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:46:13 -0500|Add Agency Continuity Index: Epoch 6
+6ebe0d62dbf74f5586395a6d75ea0fe7b99a548a|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:45:46 -0500|Add Agency Explorer Entry: Epoch 6
+9a91859a243f402605c70f600be73f8f77ba9421|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:45:01 -0500|Finalize Rootstone-I Seal: Epoch 6
+0e61b6e65f2ced7ef9e2e3c8c16fe6ff55ffe254|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:44:56 -0500|Finalize SCL Subsystem Seal: Epoch 6
+1f4851e9053e13512e776d5fc0e07d799c81f255|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:44:51 -0500|Finalize Agency Subsystem Seal: Epoch 6
+bb5062cfa6222a581bc4d8b2053e12335b427440|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:44:14 -0500|Add Treasury Lineage Node: Epoch 6
+7c14e27646fe229ba871f2cbda04e2d48a21717f|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:43:33 -0500|Add Treasury Continuity Index: Epoch 6
+aa8bd6af0084ecce9642978ccf69752bc82235bf|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:43:06 -0500|Add Treasury Explorer Entry: Epoch 6
+0bcc2b013c83061f09453028b880b5d7f85ed3cf|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:42:23 -0500|Add Treasury Subsystem Seal: Epoch 6
+76f593be3682eeae105d74f8564676ae3e9cf476|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:41:56 -0500|Add Editorial Lineage Node: Epoch 6
+a26495bd304506fa8a0a3acb0a62526a88a93ff5|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:41:28 -0500|Add Editorial Continuity Index: Epoch 6
+340b78604469fd9a96a546d00b4dbc702816bccd|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:40:35 -0500|Add Editorial Explorer Entry: Epoch 6
+32ebf2bd65198252e70bba239ea66b553e113ae1|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:39:59 -0500|Add Editorial Subsystem Seal: Epoch 6
+b3cefc8c3d28889b45ab5b9af454990711470dcc|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:39:22 -0500|Add Lineage Node: Epoch 6
+351c8cef044f3be6877dd69da31fb271f756e419|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:32:06 -0500|Add Continuity Index: Epoch 6
+ce7f02c6e1b589faca3ba0003d22b7ee1522b787|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:31:23 -0500|Add Explorer Entry: Epoch 6
+f505203b91a3e67af70e4a9f869d2ac19caf9405|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 23:29:47 -0500|Apply sovereign signature: Epoch Seal — Epoch 6
+7389d29a6a252debd2392e163ad7580e43f5c51d|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 20:20:02 -0500|Add Lineage Node: Unified Layer Charter — Epoch 6
+76e138849476a072b1b9e66d980c417956f347c3|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 20:02:01 -0500|Add Continuity Index: Unified Layer Charter — Epoch 6
+1da1479ac36fe652284755056483d92dd2f765a1|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 19:54:30 -0500|Add Explorer Entry: Unified Layer Charter — Epoch 6
+14633cafd7e62d1ce60fb6669dbd9ad3c7884829|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 11:45:05 -0500|Apply sovereign signature: Unified Layer Charter Seal — Epoch 6
+8e09b274a745042e5420ca2ab2b712961b9a5dd9|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 11:41:14 -0500|Apply sovereign signature: Rootstone-I Hardware Governance Seal — Epoch 6
+b0143c0cb358533ec9501362153fa9fb506728fe|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-15 11:36:04 -0500|Apply sovereign signature: Sovereign Consciousness Layer Seal — Epoch 6
+76afd645ec388c7b352b5b2ef0f3560304094009|G|Joshua W. Blaz <109635725+Stepease1@users.noreply.github.com>
+|2026-10-14 13:06:28 -0500|Apply sovereign signature: Agency Subsystem Seal — Epoch 6
+9f2553876f85a94e71c45d535ee43d6c8d00a191|N||2026-10-10 11:54:52 -0500|feat(diagnostics): migrate WMIC to CIM for Windows 11 26H2 compatibility
+d08f14f70802f84e20e3fd9badcf6dd041360703|N||2026-10-07 23:06:30 -0500|unified: add Unified Layer Verification Codex
+40561cbb7d098d8030a11d9a9bef4a1086dd5716|N||2026-10-07 12:56:13 -0500|unified: add Unified Layer Auditors Handbook
+83157af4294991d6314045e7011d2de5b595fc71|N||2026-10-07 12:35:53 -0500|unified: add Unified Layer Sovereign Continuity Ceremony
+d76d78105083b6f5c8fe31a188bcf319d78d07cb|N||2026-10-06 22:51:09 -0500|unified: add Unified Layer Institutional Codex
+63ab3c666fa93af40ebef33b7b17928eb4aa8873|N||2026-10-06 22:46:09 -0500|unified: add Rootstone-I Hardware Trust Charter
+1f941312ef8e1fe403882835b5cd0c6e3a74b364|N||2026-10-06 22:39:59 -0500|unified: add Unified Layer Stewardship Charter
+b31d7bf8fcfa04d5c7168e6260848ac22f8befb1|N||2026-10-06 16:01:44 -0500|unified: add FL1-C Governance Ceremony Script
+6bea31d362a0535b13dbe8e1cff985772aadcff2|N||2026-10-06 15:31:54 -0500|root-build: add Root Build Economic Continuity Charter
+2032b4677650c299d54e39ca9fa56b8308d366be|N||2026-10-06 15:08:11 -0500|unified: add Unified Layer Sovereign Automation Specification
+ae931729208dd3dae0abed16a63e7d932f55d003|N||2026-10-05 13:46:45 -0500|unified: add Unified Layer Operational Handbook
+e153adbe3f451a72d4500fac616af16f52ede274|N||2026-10-05 13:33:59 -0500|unified: add Unified Layer Epoch Advancement Document
+b3867f052c304912d353b6fe06167be9a36f9d82|N||2026-10-05 13:24:12 -0500|unified: add Unified Layer Module Registry
+9061e8d2d05c5fdd2a3d00ea92e92d357e67f697|N||2026-10-05 13:07:12 -0500|unified: add Unified Layer Drift Dashboard
+cedd3f1ca9db494b9dadcaa20e6db063eed3ef79|N||2026-09-30 22:32:49 -0500|unified: add Unified Layer Continuity Report
+00ad4ef1783a9bc11d0238702e3d1a1144d0f055|N||2026-09-28 14:42:00 -0500|root-build: add FL1-C Treasury Governance Integration Rules
+cb4db30c68bd5c2b9f09499fa367184e0c3e89e9|N||2026-09-28 14:16:44 -0500|unified: add Unified Layer Asset Registry page
+263da78b3103c39f98acdae591645065409f0fcc|N||2026-09-28 14:02:02 -0500|unified: add FL1-C Unified Layer Drift Detector script
+7ead9082c31c8d7d10961625e0a303bee3cf9c17|N||2026-09-28 13:36:04 -0500|unified: add Unified Layer Integrity Report
+4f4bdda406c67e7f265ed1b4bb925a7173f3859c|N||2026-09-28 12:57:47 -0500|unified: add Unified Layer Explorer page
+13e349f1a0dfd2722c595bf22144fcd596855ff4|N||2026-09-26 23:41:25 -0500|unified: add FL1-C Unified Layer integration document
+f53bb1ffd2d33228ed8a2a4a2fdca837b822e8cf|N||2026-09-26 23:30:12 -0500|unified: add FL1-C sovereign binding to Unified Layer
+58b92efe4a2f0738fdb690dd447de987caff66ef|N||2026-09-25 16:36:07 -0500|genesis: create FL1-C sovereign token and integrate with governance, lineage, identity, and rootstone systems
+b4606a243a9f5dae451f46533286b3060ef5d0ae|N||2026-09-24 15:15:14 -0500|portal: add Sovereign Systems Overview Page
+547e8a3564ba75b8cdf9f4a7595c7ec79aea852a|N||2026-09-24 15:02:51 -0500|portal: add Institutional Health Monitor Page
+f8f92a5c87aa938a457e7b0e6887438175b105d3|N||2026-09-24 14:52:17 -0500|portal: add Epoch 6 Continuity Report Page
+1d3bd31db86259e6734085431c945874017ea0cf|N||2026-09-24 14:47:19 -0500|portal: add Governance Dashboard Page
+9cba31207f4e466fafba4f38a61fd1d626e8c77b|N||2026-09-23 23:58:41 -0500|portal: add Institutional Diagram Page
+b1637f1313a253e27c91b047e64b5155554174f6|N||2026-09-23 23:46:53 -0500|portal: add Epoch 6 Initialization Page
+f36288fda33c2805065be61401458b377320297d|N||2026-09-23 23:40:29 -0500|portal: add Public Governance Index Page
+562a4ee7376447bbb167f1872fabcf7ff940851b|N||2026-09-23 23:35:01 -0500|portal: add Institutional Architecture Summary Page
+77b3e9e92d50ad01c3e676120e24ef9f594474ea|N||2026-09-23 23:20:29 -0500|portal: add Sovereign Identity Charter Page
+bacbe31e937ad18d72b9feeb7b8160809c948f56|N||2026-09-23 23:15:55 -0500|portal: add Governance Review Cycle Page
+72c45c6cf2c9fe3d3a099e6f1e406a185db3ff03|N||2026-09-23 23:10:28 -0500|portal: add Institutional Suite Overview Page
+8ad84367933278b3a33b86a30e3fe55dc16e2071|N||2026-09-23 23:04:46 -0500|portal: add Sovereign Continuity Doctrine Page
+6048cfb000ac0f845042a19e5c6bbcf6dfb2dfea|N||2026-09-23 22:56:41 -0500|portal: add PPTF Governance Page
+dc4eb1d008e722134c0d811568cb154ce6a1c053|N||2026-09-23 22:51:21 -0500|portal: add Unified Layer Explorer
+26e4b2255db9b7b536130f30690214f314ff562b|N||2026-09-23 22:44:23 -0500|portal: add Proposal Submission Portal
+9689ed8cf088cf90b8582e9c65eb0f1fb6dbb6ca|N||2026-09-23 22:39:39 -0500|portal: add Rootstone‑I Identity Page
+533ffa339836826f3754ecaf33863fad0d3c75d9|N||2026-09-23 22:35:27 -0500|portal: add Codex Explorer Page
+1ac728877cf242c8fdfaf10b14f50bcf50008b03|N||2026-09-23 22:25:48 -0500|portal: add Lineage Explorer Page
+1d6bae4a5a8b0a7c55cfd4e89dcb681e0b4002f7|N||2026-09-23 22:21:06 -0500|portal: add Epoch Timeline Page
+0e55a97daba0247b7218d305b3b92502f51f28a2|N||2026-09-23 22:15:16 -0500|portal: add Sovereign Visual Identity Block
+59af276de8270e4eabacae3bf8c8afcc1760fe23|N||2026-09-23 22:11:41 -0500|portal: add MkDocs GitHub Pages deployment workflow
+b227fbe3ba9b23bb5031d5ec548afccc2c8fbf5e|N||2026-09-23 22:03:19 -0500|portal: add MkDocs navigation sidebar
+8e38b167fc14eac02934f955180dcf688f4d7cae|N||2026-09-23 21:37:39 -0500|portal: add Governance Portal Homepage
+7c94e5373b6f6910effea10acf78a29dfe0d5698|N||2026-09-23 21:29:05 -0500|codex: bind Institutional Suite into Sovereign Codex
+44c96cab6f2778997b37e21177cf1cdf2854e405|N||2026-09-23 00:05:10 -0500|lineage: anchor Institutional Suite into epoch 5
+6e6d53beb4857f4621555b2a2d51dde83fa268ef|N||2026-09-22 23:56:47 -0500|unified: bind Institutional Suite into integration layer
+7397120f25c32e38c3ae444336142663037a4088|N||2026-09-22 23:49:42 -0500|institution: add Freedomlink1 Institutional Suite
+2398bb370d80b2d85cf5f854ec079173efdab9c7|N||2026-09-22 23:33:19 -0500|ci(gov): add proposal validation workflow
+1eb3fa3180b2909de24ebae822fbcc9377431852|N||2026-09-21 01:07:38 -0500|proposal: add Agency Charter and Treasury Governance Specification
+d0f2290e9dc32662b62a8a35b42a9b23a110a494|N||2026-09-17 22:55:21 -0500|Add unified integration layer specification
+e79035787c28e8433a86082e1cfc920dbb682e89|N||2026-09-17 21:41:01 -0500|epoch4: apply sovereign signature and finalize Epoch 4 Seal
+68c133cd4066274e3b6f1816924c837a0c27eeec|N||2026-09-17 21:18:11 -0500|epoch4: normalize registry and refresh canonical seal root
+20f1dddc311b51494be4b8c75713c958e38f164f|N||2026-09-17 21:17:46 -0500|epoch4: publish Closing Proclamation, create Epoch 4 Seal, and initialize Epoch 5
+dadfbabaf18d2160dd9efd8dc911b75f8e37717c|N||2026-09-17 21:09:43 -0500|epoch4: add ascension doctrine, elevation protocol, mid-epoch proclamation, and advancement criteria
+96581aba0f547ef18e83dde61ba08a2d577def24|N||2026-09-17 21:02:08 -0500|epoch4: activate modules, publish roadmap, continuity doctrine, sentinel directive, and rights & duties addendum
+bf9196abd86300ab1f15ef206bcc26162bfd9a7e|N||2026-09-15 23:43:16 -0500|epoch4: publish Ascension Epoch Proclamation
+76875e949580b743164da07512805bc02e781558|N||2026-09-15 23:40:38 -0500|epoch3: apply sovereign signature and finalize Epoch 3 Seal
+dc7968c85654a8fd865008717e10fb8d2acfc3da|N||2026-09-15 23:30:12 -0500|epoch3: publish Closing Seal and initialize Epoch 4 (Ascension Epoch)
+25dac31f66219e2fe61967d158cf32ebd9dbad59|N||2026-09-15 23:26:09 -0500|epoch3: add closing seal and closing proclamation
+2d1fb390ccb2e28f288bd7f0588d5ca02eb1c067|N||2026-09-15 23:14:22 -0500|epoch3: add Rights & Duties Expansion and Institutional Proclamation II
+74ff1cf0be3f8aaeb920d8f316c7128b19b8bc4a|N||2026-09-15 22:58:22 -0500|epoch3: activate sentinel system for Genesis Epoch continuity and lineage protection
+fbbc713589dbdb31cce0c0b4dba64697e29d150e|N||2026-09-15 22:54:10 -0500|epoch3: add Continuity Doctrine Extension for Genesis Epoch stability
+d1b2dfa3524749fdaf775bad146a085e5f6cd14c|N||2026-09-15 22:47:14 -0500|epoch3: add operational roadmap, activation ceremony, advancement protocol, and charter addendum
+60677da87910f6d04bead005b7a72249e2aa9241|N||2026-09-15 22:41:29 -0500|epoch3: initialize Genesis Epoch artifacts and lineage anchor
+c14f0e97608fd455a5dc2e4b2bffe86b66b9ecfd|N||2026-09-15 20:54:52 -0500|chore: update governance registry and add epoch2 hash tool
+ad1a165d463e7a6b41e91248a53ea477e0159b4c|N||2026-09-15 20:31:12 -0500|seal: apply sovereign signature and finalize Epoch 2 lineage
+d03f16406d8a90eba3503b57b2488bdf9e513b8a|N||2026-09-14 00:26:32 -0500|Add Sovereign Proclamation Protocol governance artifact
+b9e4e86939384d95ad861fb8c5c11579587225b4|N||2026-09-14 00:17:11 -0500|Add Institutional Continuity Doctrine governance artifact
+1097168f2e6c6c13607f36d3f889e6cfed862dce|N||2026-09-14 00:03:52 -0500|Add Sentinel Activation Charter governance artifact
+4c4610af9eb1bcdaa26ed64b55229224e32cf3bc|N||2026-09-13 23:57:35 -0500|Add Epoch Advancement Protocol governance artifact
+af2094ae8e742c024ec2a874ca8fcecec0065f3e|N||2026-09-11 00:26:23 -0500|Add Sovereign Codex page
+47201e109754fe98d52e681e1da346fa89017286|N||2026-09-11 00:15:42 -0500|Add Codex Node 1 signature
+ae98f1bd2cbbddf4951f0a1a035f465a5383a3d1|N||2026-09-11 00:13:44 -0500|Add Codex Node 1 artifact
+037615cc9a94a256980f29c878716ba1454a0763|N||2026-09-11 00:00:14 -0500|Add autonomy module activation spec
+984bbeef596a6d0ec402fbe170dd67e9f10a3536|N||2026-09-10 23:27:33 -0500|Add Epoch 3 expansion roadmap
+56b6c1ed50111b3a80b84f159a3cdeb5738b9f67|N||2026-09-10 23:21:37 -0500|Add Rootstone-I identity tile
+305b819efb893ddcbc80760534bc0a9c5ddb3895|N||2026-09-10 22:53:51 -0500|Add Rootstone-I hardware governance page
+1197741d441598bd93400b412aeabe9a1fa37eb5|N||2026-09-10 22:47:19 -0500|Publish Epoch 3 Rootstone identity milestone
+9d253446a094c088e0a93ad91ca334cef5587019|N||2026-09-10 22:34:16 -0500|Add Epoch 3 advancement ceremony
+53fb7fa78a7c67c2d7898c5f15abc5f596fc76d6|N||2026-09-10 22:29:48 -0500|Add Codex Genesis Node signature
+9b1d2c1b9471ef6ccc972206418fd6c48c4958ff|N||2026-09-10 22:26:17 -0500|Add Sovereign Codex Genesis Node
+7990cdc7e03f60217d57ea6cda85e5b8722942b6|N||2026-09-10 22:20:38 -0500|Add PPTF anchor signature
+be70a6e1ad11779d873891b449f3d888016971aa|N||2026-09-10 22:14:47 -0500|Add PPTF identity anchor
+accc16b7d6481e703b204764a4d58fee3a62ab83|N||2026-09-10 22:01:10 -0500|Add Root Build v1.2 docs landing page
+80105796154cf64aac967a70a4bc5addad11a5f2|N||2026-09-10 21:55:11 -0500|Add milestone ledger
+4ef2fb4b2258c3409c1217a53a017bf952ed9444|N||2026-09-10 21:39:55 -0500|Fix creator seal manifest verification
+b3ba960aa84d9adaa48dd84390c7b0611fd21e00|N||2026-09-10 21:22:23 -0500|Add current creator manifest
+5c632a0337daa0b56be7fbfde9e7383aa7d2dce7|N||2026-09-10 21:17:06 -0500|Add creator seal verification module
+ca0f9507bc691e295919b72a0f2b7f7405836809|N||2026-09-10 14:06:59 -0500|fix: register governance documents in index, manifest, and module registry
+840c835e2f449893b21c0790f7d1812c337feec6|N||2026-09-10 13:55:22 -0500|fix: register governance documents in index + lineage manifest
+a77adf1f2d6bd35ce15b8f544c3afe97d2b6175c|N||2026-09-10 13:25:08 -0500|Add governance charter addendum
+10e8cf422ad3d5d448201e17aa70dfbf3bb61aee|N||2026-09-08 20:22:51 -0500|feat: add privacy and health data agreements (BAA, DPA)
+c9dfa8ca92e6f22f0c6e10fe551310c86d3c3dc3|N||2026-09-08 20:06:16 -0500|feat: add Funding/Equity legal suite (SAFE, SPA, Term Sheet, LOI)
+fa3be89ba42ced09891551b371ab44fba3144394|N||2026-09-08 19:46:53 -0500|chore: restore TypeScript build dependencies
+2f1d10ca83f40c6b637df31b4174db5923b992ee|N||2026-09-08 19:46:42 -0500|feat: add Professional Services Agreement (PSA)
+99e9212275dde60c0df27db9948ddb92f92ba2e2|N||2026-09-08 19:27:31 -0500|Test: environment restored
+b48c6c4c83aca3d69ec4242c44be6f3010f2436a|N||2026-09-08 18:39:38 -0500|Add advisor agreement and legal docs
+89055755aeee7f31c31edbe9c045dfa12520acf6|N||2026-09-04 20:34:07 -0500|Update epoch 2 sovereign ledger entry
+a9b6856d39f6891289c8294de14b35e1a5fca292|N||2026-09-03 11:23:56 -0500|Update Freedomlink1 artifacts and documentation
+7c40e48e73878fc9f6b0bf3a48a03609bb5e438a|N||2026-08-28 12:34:50 -0500|add custodian charter
+3360308ea5a90a78c7930f54d8d2d837aa62b15f|N||2026-08-28 12:31:47 -0500|fix governance workflows and add identity artifacts
+989d779eae87d531a0e9796fb648dcb3b1b43167|N||2026-08-27 21:37:34 -0500|chore(scripts): add tasks.json validator and governance push recovery
+7012e90fa557d4aae7335804301b0b2658433501|N||2026-08-27 21:31:41 -0500|chore(scripts): add break_file_lock utility
+9fc201979abe52cdd5866519f077c6675e1a1396|N||2026-08-27 21:30:09 -0500|chore(scripts): add git lock detector utility
+ee2ff7f369e15268f32a6e19a710dbabbc6ec529|N||2026-08-27 21:28:45 -0500|docs(gov): add push checklist
+fcba935c8a6121e2673f5e4b0a40ef2d01f9dd5a|N||2026-08-27 21:23:17 -0500|docs: add governance runner and update snapshot backup
+e2b869992f3394ba3e18dcfe27ab27496a781c50|N||2026-08-27 21:06:53 -0500|chore(gov): finalize completed tasks
+ae24aa1e38e3cc40e12e96b8c23d19924b7766b2|N||2026-08-27 20:32:02 -0500|fix(gov): add placeholder lineage registries and skip pytest when not installed in runner
+17d43d13b8c5f1d4259e9ef2696c819168577e9a|N||2026-08-27 19:51:12 -0500|docs(ops): add ceremony checklist template
+bf12b1e530610eebd4c38e050f30c21512f15223|N||2026-08-27 19:49:50 -0500|feat(gov): add epoch advancement ceremony, steward oath, key fingerprint tool, and constitution HTML
+76e04b75eede4a1234c9e693c2c6fc03289d6a6c|N||2026-08-27 19:28:38 -0500|ci(gov): notify custodians on epoch validation failure (Slack + email optional)
+9c9c7d92307eda65b87ce2ebabbe51a129dd4333|N||2026-08-27 19:26:22 -0500|ci(gov): validate epoch ledger on PRs; log steward succession to governance_logbook
+80c3fc23e2db190263c46a52ca02922da4c97b3b|N||2026-08-27 19:23:29 -0500|feat(gov): add steward registry, steward updater, enhanced epoch ledger, epoch advancement script, signature renewal protocol, and constitution seal
+7a449a2ee8003f33e7c6663a0c1e7c945b30270f|N||2026-08-27 15:45:59 -0500|feat(gov): add sentinel promotion, epoch advancement, steward succession, and constitution docs
+7ced7b03ea20c4c3ed6780d6ef88749b991973e1|N||2026-08-27 15:23:20 -0500|feat(gov): add sentinel activation, drift protocol, corruption tribunal, sentinel registry and updater script
+06972134f8af064906c172b2075945f61771f25a|N||2026-08-27 14:58:27 -0500|chore(docs,ci): add integrity monitor badge, sentinel seal, dashboard section, lineage diff and auto-repair scripts; update workflow
+94b05a8615ebf665aecde20be01e0f8193dcade3|N||2026-08-26 22:18:50 -0500|ci: add integrity-monitor workflow
+adeb2ca93882319b76c8294940c71d988c1d53d7|N||2026-08-26 21:51:51 -0500|feat(gov): add failure notification templates and automation scripts (key rotation, module retirement, integrity monitor)
+7c8178263fc7490e14ae958dcc848f01dbbb6fff|N||2026-08-26 21:20:57 -0500|docs: add governance and ceremony pages to site navigation
+374a53689e7c0a301fdba06a720b86e7b056500b|N||2026-08-26 21:17:26 -0500|docs: add links to governance and ceremony documents
+8b0dd55547ae04b020b0eee625dc06409abac73c|N||2026-08-26 21:16:13 -0500|Add governance failure playbook, recovery protocol, and ceremony docs
+d6fbda5ca4ae6739a8aaa3e7011acd49d0b350a0|N||2026-08-26 14:24:11 -0500|Fix CI summary encoding; make logbook robust
+d93734d76e6850cad534108c6275526a7d09ebcc|N||2026-08-26 13:59:56 -0500|Fix CI summary encoding and repair governance logbook handling
+dbe2cf46c05fd29cb5d346b0436c6637d459238d|N||2026-08-26 13:53:01 -0500|Batch: remaining patches
+0fb39eb8dab2868b801f9034a58a31a89db7a182|N||2026-08-25 21:22:48 -0500|Add CI/Pages badges, harden governance pipeline, add minimal module verifier
+8c9aaa8fb81aad69edf11678d8e4a5ef5deb3183|N||2026-08-25 21:15:59 -0500|Add lineage verifier, aggregate module/POC verifiers, deploy hook, smoke test, and GH Pages workflow
+58580642953c2d805617d2898e61fa1e4878cb16|N||2026-08-25 21:06:02 -0500|Add governance CI, tests, integrity dashboard and badge
+52efd8bd371b118d4e585b1f2418f2a63b0637d2|N||2026-08-25 20:44:55 -0500|CI: add GitHub Actions workflow to run smoke tests
+4685311d1fe185eefce167fd5fa008481ef4701a|N||2026-08-25 20:40:21 -0500|Add dependency check and smoke test scripts
+e92a519ea40f85a5b68fc4ab0585e3928e00890d|N||2026-08-25 20:37:10 -0500|Installer: add node installer, update hardware and registry scripts, add signature verifier and docs
+dfc58d85810e7b311bb74d3de3cad42f58947f94|N||2026-08-25 20:24:12 -0500|Add Freedomlink1 installer suite and helper wrappers
+eb2e4d4f4f3a4e52ba87bac7e99718b7bed24a4f|N||2026-08-25 20:12:10 -0500|Commit remaining staged files
+ea4a85739624ab5d7794ca5864f8f04dd2dca60e|N||2026-08-25 20:10:50 -0500|Commit last 6 files
+81f7380b4991eaba6cd0d681394ef00c75dad363|N||2026-07-05 22:27:54 -0500|Add official Freedomlink1 root build launch summary
+52648a4214126f205fdf60a2b9d63c57131a57b2|N||2026-07-05 16:07:03 -0500|Add GitHub Actions verification workflow and epoch badges
+92457d1f56a4dc3d0d93d97670a0694dc515f2a9|N||2026-07-02 12:27:36 -0500|Add GitHub Pages configuration
+23c34c9b5402c7f9874fdaf9d5d2417dd176af3b|N||2026-07-02 12:27:10 -0500|Implement verification scripts: hashing, merkle-tree, signatures, root-comparison, canonicalization
+831449f414ba3dd40cf99c127637efa9fb5c5ec8|N||2026-07-02 12:25:36 -0500|Add comprehensive artifact documentation: governance, lineage, codex, verification, epochs, and seals
+65fd9f0ebed9046f81824bb602f69de9606a008a|N||2026-07-01 22:08:36 -0500|Add codex registry with FL1 token, badge explorer, and bounty automation assets
+42064a83070535c1653b28f57be551571cebf81a|N||2026-07-01 11:21:24 -0500|Add root documentation files with governance, verification, and contribution guidelines
+dce9cbf63f6cdae139d26c710527a50c7f13d6fa|N||2026-07-01 11:11:49 -0500|Add blockchain anchor, timestamp proof, and external references
+a62cf20330e6f85d61bfffe29b2504fb520ca311|N||2026-06-30 12:57:10 -0500|FreedomLink1 Root Build v1.0.0 — Genesis Epoch Commit All supreme omni‑domain constitutions, governance artifacts, codex volumes, lineage registries, proof infrastructure, seals, scripts, and verification logic included. This commit establishes the canonical artifact set for the Root Build v1.0.0.

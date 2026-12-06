@@ -38,6 +38,7 @@ nav:
           - RL-2026-001 Operational Validation Guide v2.0: governance/releases/RL-2026-001_OPERATIONAL_VALIDATION_GUIDE_V2_RELEASE_CHECKLIST.md
       - Epoch Records:
           - Epoch 7 Seal Signature Record: governance/epochs/EPOCH_7_SEAL_SIGNATURE_RECORD.md
+      - Signing Policy: governance/signing_policy.md
   - Compliance:
       - Information Security Policy: compliance/information_security_policy.md
       - Access Control Policy: compliance/access_control_policy.md
