@@ -64,6 +64,7 @@ Assertions should be traceable to documented evidence whenever practical. Each v
 | EV-018 | Operations | CI/CD Workflows and Connections Guide | [docs/operations/ci_cd_workflows.md](../operations/ci_cd_workflows.md) | Present; workflow configuration documented | Repository workflow review; does not verify secret configuration or live delivery |
 | EV-019 | Governance | Governance Signature Audit | [docs/governance/governance_signature_audit.txt](../governance/governance_signature_audit.txt) | VERIFIED snapshot; mixed historical coverage | GPG commit status generated on 2026-12-05; historical unsigned commits remain preserved |
 | EV-020 | Governance | Full Signature Audit | [docs/governance/governance_full_signature_audit.txt](../governance/governance_full_signature_audit.txt) | VERIFIED snapshot; includes mixed historical coverage | `git log --all --show-signature` output captured on 2026-12-05 |
+| EV-032 | Governance | Epoch 7 Seal Execution | [Epoch 7 Seal Record](../governance/epochs/EPOCH_7_SEAL_RECORD.md), [signature record](../governance/epochs/EPOCH_7_SEAL_SIGNATURE_RECORD.md), [signed payload](../governance/epochs/epoch7_seal_payload.txt), and detached signature (`epoch7_seal_payload.txt.asc`) | Verified | GPG detached signature verification against the payload; signer identity is limited to the signing key's recorded identity |
 
 ## Verified Evidence
 
@@ -99,10 +100,9 @@ The strict build also reported existing documentation files omitted from navigat
 |---|---|---|
 | Epoch 7 active status | VERIFIED | Recorded in the Canonical Epoch Ledger |
 | Canonical ledger references | VERIFIED, limited | Human-readable and machine-readable records show Epoch 7 active |
+| Epoch 7 seal payload signature | VERIFIED | GPG detached signature verified locally against the `SEAL-E7-001` payload |
 | Review record | VERIFIED present | CR-2026-001 exists; it does not grant inscription |
 | Release record | VERIFIED locally | RL-2026-001 source and generated page exist; formal approval pending |
-
-**Note:** Epoch 7 seal payload remains pending signature.
 
 ## Evidence Pending
 
@@ -114,7 +114,6 @@ The following items have not been verified and remain outside the scope of the c
 | PV-002 | Live GitHub Pages Verification | Pending |
 | PV-003 | Production Safe Wallet Deployment Validation | Pending; local Safe integration tests passed |
 | PV-004 | Ownership Migration Rehearsal | Pending |
-| PV-005 | Epoch 7 Seal Signature | Pending |
 | PV-006 | Constitutional Approval or Inscription of Codex v1.1 | Pending; current status is Constitutional Assembly Candidate |
 | PV-007 | Compliance policy approvals and operating-control evidence | Pending or subject to each artifact's stated status |
 | PV-008 | Independent security review and external audit evidence | Not performed / pending |

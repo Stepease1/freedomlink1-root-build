@@ -5,7 +5,7 @@
 | Field | Value |
 |---|---|
 | Classification | Governance Record |
-| Status | Pending Signature |
+| Status | Signed |
 | Authority | Canonical Epoch Ledger |
 | Epoch | 7 |
 | Lineage Status | Reconciled |
@@ -26,13 +26,13 @@ This seal does not activate Epoch 7. Activation authority derives from the Canon
 | Authority | Canonical Epoch Ledger |
 | Lineage | Reconciled |
 | Ledger | Verified |
-| Seal status | Pending Signature |
+| Seal status | Signed |
 
 ## Constitutional Context
 
 Epoch 7 was activated through the Canonical Epoch Ledger and is recorded there as the active governance epoch. The ledger activation established constitutional authority independently of seal execution.
 
-This record documents the Epoch 7 sealing process and preserves governance continuity. It does not modify the Canonical Epoch Ledger, create new authority, or represent that the seal has been signed.
+This record documents the Epoch 7 sealing process and preserves governance continuity. It does not modify the Canonical Epoch Ledger or create new authority. The detached signature on the `SEAL-E7-001` payload is recorded below.
 
 ## Supporting Governance Records
 
@@ -69,7 +69,7 @@ Canonical Ledger ........... VERIFIED
 Lineage .................... RECONCILED
 ```
 
-The Canonical Epoch Ledger records Epoch 7 as active. Its seal payload remains pending: `key_fingerprint` is `PENDING`, `signature_status` is `unsigned`, and `seal_status` is `pending`.
+The Canonical Epoch Ledger records Epoch 7 as active. The separate Epoch 7 advancement-seal JSON referenced by the ledger still records `key_fingerprint` as `PENDING`, `signature_status` as `unsigned`, and `seal_status` as `pending`; this is distinct from the signed `SEAL-E7-001` text payload recorded here.
 
 ## Governance Router Evidence
 
@@ -86,16 +86,7 @@ These commits and their tests are repository evidence. They do not attest to pro
 
 ## Seal Declaration
 
-The future signer, upon signing this record through the authorized process, affirms that:
-
-- Epoch 7 remains active.
-- Canonical records are synchronized.
-- Epoch lineage is reconciled.
-- Governance review records are preserved.
-- Validation records are preserved.
-- Supporting evidence has been documented.
-
-The seal represents constitutional continuity and preservation of Epoch 7. It does not independently create Epoch 7 authority.
+The signed `SEAL-E7-001` payload records Epoch 7, signed status, the Canonical Epoch Ledger as authority, reconciled lineage, and the execution date. GPG verification authenticates those payload bytes; it does not independently verify the supporting governance claims or create Epoch 7 authority.
 
 ## Epoch 7 Seal Metadata
 
@@ -103,10 +94,10 @@ The seal represents constitutional continuity and preservation of Epoch 7. It do
 |---|---|
 | Epoch Identifier | `EPOCH-007` |
 | Seal Identifier | `SEAL-E7-001` |
-| Seal Hash | `PENDING` |
+| Seal Hash | `A2EF06E141552FD41066F7C54DAEDC107408290CCD768C8B53AC9C9148FAD6CD` |
 | Merkle Reference | `PENDING` |
-| Signature Reference | `PENDING` |
-| Verification Reference | `PENDING` |
+| Signature Reference | `epoch7_seal_payload.txt.asc` |
+| Verification Reference | GPG detached signature verification |
 
 ## Outstanding Items
 
@@ -120,24 +111,14 @@ The following remain open and are not represented as completed by this record:
 
 | Item | Value |
 |---|---|
-| Status | NOT EXECUTED |
-| Execution Date | PENDING |
-| Signing Authority | PENDING |
-| Verification Result | PENDING |
+| Status | SIGNED |
+| Execution Date | 2026-12-08 |
+| Signing Authority | Joshua W. Blaz |
+| Verification Result | VERIFIED |
 
 ## Completion Instructions
 
-Upon authorized signing, update this record with evidence for:
-
-```text
-Status = SIGNED
-Execution Date = YYYY-MM-DD
-Seal Hash = <hash>
-Signature Reference = <reference>
-Verification Result = VERIFIED
-```
-
-Do not mark the record signed without the corresponding authorized signature and verification evidence.
+Signing and verification details are recorded above. GPG verifies the signature against the payload; it does not independently establish authority beyond the signing key's recorded identity.
 
 ## Constitutional Notice
 
@@ -153,7 +134,7 @@ Authority for Epoch 7 derives exclusively from the Canonical Epoch Ledger.
 | Record field | Value |
 |---|---|
 | Classification | Governance Record |
-| Status | Pending Signature |
+| Status | Signed |
 | Authority | Canonical Epoch Ledger |
 | Lineage | Epoch 7 Active Governance State |
 | Motto | VERITAS • SECURITAS • AEQUITAS — Truth • Security • Equity |

@@ -78,6 +78,7 @@ This ledger tracks temporal markers and phases in the FreedomLink1 lifecycle. Ea
 
 ### Epoch 7 — Sovereign Advancement
 **Status:** Active in the canonical ledger  
+**Seal Status:** Signed — `SEAL-E7-001` detached payload signature verified locally; SHA-256 `A2EF06E141552FD41066F7C54DAEDC107408290CCD768C8B53AC9C9148FAD6CD`.
 **Previous Epoch:** 6 — Finalized  
 **Seal:** `freedomlink1-governance/seals/epoch7_advancement_seal.json` — commit `3348328`  
 **Explorer Entry:** `freedomlink1-governance/explorer/epoch7_explorer.md` — commit `8ef7c87`  
@@ -86,7 +87,7 @@ This ledger tracks temporal markers and phases in the FreedomLink1 lifecycle. Ea
 
 **Sovereign Signature Commits:** All four commits above pass local GPG signature verification with RSA-4096 key `9C607FCB9EB4901C3F8A074B2C5599A6E7720198`.
 
-**Seal JSON Metadata:** Declared but pending. The JSON records `key_fingerprint: PENDING`, `signature_status: unsigned`, and `seal_status: pending`; the signed commit does not modify these payload fields.
+**Advancement Seal JSON Metadata:** The separate advancement-seal JSON records `key_fingerprint: PENDING`, `signature_status: unsigned`, and `seal_status: pending`; it is distinct from the signed `SEAL-E7-001` payload recorded above.
 
 **Lineage Chain:** Epoch 6 finalized seal → Epoch 7 Advancement Seal → Epoch 7 Explorer Entry → Epoch 7 Continuity Index → Epoch 7 Lineage Node.
 
