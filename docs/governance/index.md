@@ -119,6 +119,10 @@ It is the master index of Freedomlink1.
 - [Constitutional Assembly Resolution CAR-2026-001](constitutional_assembly_resolution.md) (proposed; no decision recorded)
 - [Constitutional Decision Framework](constitutional_decision_framework.md) (proposed; not an approved authority instrument)
 
+## ✦ Constitutional Approval Records
+
+- [CAR-2026-002 — Master Codex v1.1 Constitutional Approval Record](approvals/CAR-2026-002_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_RECORD.md) (approval reported by requester; authority and decision evidence not supplied; inscription not performed)
+
 ## ✦ Constitutional Formation Evidence
 
 - [Authority Provenance Record](authority_provenance_record.md) (proposed audit artifact; no authority conferred)

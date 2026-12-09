@@ -63,6 +63,7 @@ These are default interpretations for the repository artifacts identified below;
 | Constitution v1.0 document | CANDIDATE | A candidate file exists in the repository; local generation is not proof of live public publication. |
 | Constitutional Decision Framework | PROPOSED | It does not confer authority or record a decision. |
 | CAR-2026-001 | NO DECISION RECORDED | Proposed resolution text exists; no assembly decision is recorded. |
+| CAR-2026-002 | APPROVAL REPORTED; AUTHORITY AND DECISION NOT VERIFIED | The record preserves a requester-reported approval; no authority instrument or decision evidence was supplied. |
 | Ratification record template | PENDING | Template presence does not establish ratification. |
 | Signature record template | PENDING | Template presence does not establish a constitutional signature. |
 | Inscription record template | PENDING | Template presence does not establish inscription. |

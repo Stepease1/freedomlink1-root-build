@@ -16,6 +16,7 @@ This section provides the FreedomLink1 compliance, validation, and constitutiona
 | [Verification-Phase Roadmap](CONSTITUTIONAL_VERIFICATION_PHASE_ROADMAP.md) | Planned evidence and independent-review sequence for future constitutional phases | Proposed; not authorization or implementation evidence |
 | [EV-031 Authority Source Verification Package](EV-031_AUTHORITY_SOURCE_VERIFICATION_PACKAGE.md) | Evidence package for identifying and verifying claimed authority sources | Proposed; no authority established |
 | [EV-031-001 Authority Candidate Review 001](EV-031_AUTHORITY_CANDIDATE_REVIEW_001.md) | Repository-scoped review of the Governance Charter candidate | Review complete within scope; authority determination pending |
+| [CAR-2026-002 Constitutional Approval Record](../governance/approvals/CAR-2026-002_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_RECORD.md) | Record of requester-reported approval of the Master Codex v1.1 candidate | Approval reported; authority and decision evidence not supplied; not independently verified |
 
 ## Constitutional Evidence Chain
 

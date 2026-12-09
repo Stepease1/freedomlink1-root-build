@@ -50,6 +50,8 @@ nav:
           - Epoch 7 Seal Signature Record: governance/epochs/EPOCH_7_SEAL_SIGNATURE_RECORD.md
           - Epoch 7 Seal Record: governance/epochs/EPOCH_7_SEAL_RECORD.md
           - Epoch 7 Constitutional Formation Milestone: governance/epochs/EPOCH_7_CONSTITUTIONAL_FORMATION_MILESTONE.md
+      - Approvals:
+          - CAR-2026-002 Constitutional Approval Record: governance/approvals/CAR-2026-002_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_RECORD.md
       - Signing Policy: governance/signing_policy.md
   - Compliance:
       - Compliance Overview: compliance/index.md

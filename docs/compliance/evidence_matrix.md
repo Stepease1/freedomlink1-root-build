@@ -59,7 +59,7 @@ Assertions should be traceable to documented evidence whenever practical. Each v
 | EV-013 | Validation | Contract test suite | Local test output; result recorded in [the release checklist](../governance/releases/RL-2026-001_OPERATIONAL_VALIDATION_GUIDE_V2_RELEASE_CHECKLIST.md) | VERIFIED locally: 21/21 passing on 2026-11-30 | `npm test` in `freedomlink1-root`; local Hardhat suite, not production behavior |
 | EV-014 | Governance | Governance Router Hardening Record | [docs/changelog/governance_router_hardening.md](../changelog/governance_router_hardening.md) | Present; production candidate record | Repository document; does not attest to production deployment |
 | EV-015 | Governance | Governance Router Specification | [docs/specifications/governance_router_specification.md](../specifications/governance_router_specification.md) | Present | Documentation review; not a deployment verification |
-| EV-016 | Lineage | Canonical Epoch Ledger | `lineage/epoch-ledger.md` and `lineage/epoch_ledger.json` (repository root; outside `docs/`) | Epoch 7 recorded active; seal payload pending signature | Compared recorded Epoch 7 state; does not verify a new seal signature |
+| EV-016 | Lineage | Canonical Epoch Ledger | `lineage/epoch-ledger.md` and `lineage/epoch_ledger.json` (repository root; outside `docs/`) | Epoch 7 active; `SEAL-E7-001` detached text payload signed and locally verified; separate advancement-seal JSON metadata remains pending | Compared recorded ledger state and detached payload; local signature verification does not establish constitutional authority |
 | EV-017 | Validation | Generated release checklist page | [RL-2026-001 release checklist](../governance/releases/RL-2026-001_OPERATIONAL_VALIDATION_GUIDE_V2_RELEASE_CHECKLIST.md) | VERIFIED in local generated site | Strict MkDocs build and generated-file check; live publication not verified |
 | EV-018 | Operations | CI/CD Workflows and Connections Guide | [docs/operations/ci_cd_workflows.md](../operations/ci_cd_workflows.md) | Present; workflow configuration documented | Repository workflow review; does not verify secret configuration or live delivery |
 | EV-019 | Governance | Governance Signature Audit | [docs/governance/governance_signature_audit.txt](../governance/governance_signature_audit.txt) | VERIFIED snapshot; mixed historical coverage | GPG commit status generated on 2026-12-05; historical unsigned commits remain preserved |
@@ -77,6 +77,7 @@ Assertions should be traceable to documented evidence whenever practical. Each v
 | EV-031 | Governance | Authority Source Verification Package | [EV-031 Authority Source Verification Package](EV-031_AUTHORITY_SOURCE_VERIFICATION_PACKAGE.md) | Proposed | First evidence package for identifying and verifying instruments that may confer constitutional authority; no authority is established by package completion |
 | EV-031-001 | Governance | Authority Candidate Review 001 — Governance Charter | [EV-031 Authority Candidate Review 001](EV-031_AUTHORITY_CANDIDATE_REVIEW_001.md) | Repository review complete; authority determination pending | Repository-scoped candidate review; source presence verified, authenticity/effectiveness/applicability unresolved, and independent verification pending |
 | EV-032 | Governance | Epoch 7 Seal Execution | [Epoch 7 Seal Record](../governance/epochs/EPOCH_7_SEAL_RECORD.md), [signature record](../governance/epochs/EPOCH_7_SEAL_SIGNATURE_RECORD.md), [signed payload](../governance/epochs/epoch7_seal_payload.txt), and detached signature (`epoch7_seal_payload.txt.asc`) | Verified | GPG detached signature verification against the payload; signer identity is limited to the signing key's recorded identity |
+| EV-033 | Governance | CAR-2026-002 Constitutional Approval Record | [CAR-2026-002 approval record](../governance/approvals/CAR-2026-002_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_RECORD.md) | Approval reported by requester; authority and decision evidence not supplied; not independently verified | Records a reported decision only; does not establish binding authority, ratification, or canonical inscription |
 
 ## Verified Evidence
 
@@ -126,7 +127,7 @@ The following items have not been verified and remain outside the scope of the c
 | PV-002 | Live GitHub Pages Verification | Pending |
 | PV-003 | Production Safe Wallet Deployment Validation | Pending; local Safe integration tests passed |
 | PV-004 | Ownership Migration Rehearsal | Pending |
-| PV-006 | Constitutional Approval or Inscription of Codex v1.1 | Pending; current status is Constitutional Assembly Candidate |
+| PV-006 | Constitutional Approval or Inscription of Codex v1.1 | Pending; CAR-2026-002 records an approval reported by requester, but authority/decision verification and canonical inscription remain unresolved |
 | PV-007 | Compliance policy approvals and operating-control evidence | Pending or subject to each artifact's stated status |
 | PV-008 | Independent security review and external audit evidence | Not performed / pending |
 
