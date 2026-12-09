@@ -109,6 +109,26 @@ It is the master index of Freedomlink1.
 - [Constitutional Review Checklist](constitutional_review_checklist.md)
 - [Constitutional Review Record Template](constitutional_review_record.md)
 
+## ✦ Constitutional Framework Candidate
+
+- [FreedomLink1 Constitution v1.0 — Candidate](FREEDOMLINK1_CONSTITUTION_v1.0.md)
+- [Ratification Record — Template](CONSTITUTION_RATIFICATION_RECORD.md)
+- [Inscription Record — Template](CONSTITUTION_INSCRIPTION_RECORD.md)
+- [Proposed Canonical Authority Order](CANONICAL_AUTHORITY_ORDER.md)
+- [Constitution Signature Record — Template](CONSTITUTION_SIGNATURE_RECORD.md)
+- [Constitutional Assembly Resolution CAR-2026-001](constitutional_assembly_resolution.md) (proposed; no decision recorded)
+- [Constitutional Decision Framework](constitutional_decision_framework.md) (proposed; not an approved authority instrument)
+
+## ✦ Constitutional Formation Evidence
+
+- [Authority Provenance Record](authority_provenance_record.md) (proposed audit artifact; no authority conferred)
+- [Constitutional Verification Checklist](constitutional_verification_checklist.md) (proposed; not reviewed)
+- [EV-025 Constitutional Authority Verification Report](../compliance/EV-025_CONSTITUTIONAL_AUTHORITY_VERIFICATION_REPORT.md) (preliminary; partially verified within repository-review scope)
+- [EV-026 Constitutional Ratification Evidence Package](../compliance/EV-026_CONSTITUTIONAL_RATIFICATION_EVIDENCE_PACKAGE.md) (pending; evidence incomplete; ratification not established)
+- [Epoch 7 Constitutional Formation Milestone](epochs/EPOCH_7_CONSTITUTIONAL_FORMATION_MILESTONE.md) (informational repository milestone; no authority conferred)
+
+These are candidate and template artifacts. Ratification authority, signatures, and canonical inscription remain unverified and pending.
+
 ---
 
 ## ✦ Architecture (Structural Layer)

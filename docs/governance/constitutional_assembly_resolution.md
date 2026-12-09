@@ -39,6 +39,8 @@ This motion is proposed for consideration. No mover, seconder, vote, or decision
 
 The repository does not currently establish these items for this proposed resolution. Identify and verify them before conducting or recording a binding decision.
 
+See the [Constitutional Decision Framework](constitutional_decision_framework.md) for the proposed evidence requirements. That framework is itself proposed and does not supply the missing authority.
+
 ## Decision Record
 
 | Field | Record |

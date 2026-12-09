@@ -32,15 +32,27 @@ nav:
       - Review Cycle: governance/review_cycle.md
       - Constitutional Review Checklist: governance/constitutional_review_checklist.md
       - Constitutional Review Record: governance/constitutional_review_record.md
+      - Authority Provenance Record: governance/authority_provenance_record.md
+      - Constitutional Verification Checklist: governance/constitutional_verification_checklist.md
       - Constitutional Reviews:
           - CR-2026-001 Master Codex v1.1 Review Record: governance/reviews/CR-2026-001_MASTER_CODEX_v1.1_REVIEW_RECORD.md
+      - Constitutional Framework:
+          - Constitution v1.0 Candidate: governance/FREEDOMLINK1_CONSTITUTION_v1.0.md
+          - Ratification Record: governance/CONSTITUTION_RATIFICATION_RECORD.md
+          - Inscription Record: governance/CONSTITUTION_INSCRIPTION_RECORD.md
+          - Proposed Authority Order: governance/CANONICAL_AUTHORITY_ORDER.md
+          - Signature Record: governance/CONSTITUTION_SIGNATURE_RECORD.md
+          - Assembly Resolution CAR-2026-001: governance/constitutional_assembly_resolution.md
+          - Constitutional Decision Framework: governance/constitutional_decision_framework.md
       - Releases:
           - RL-2026-001 Operational Validation Guide v2.0: governance/releases/RL-2026-001_OPERATIONAL_VALIDATION_GUIDE_V2_RELEASE_CHECKLIST.md
       - Epoch Records:
           - Epoch 7 Seal Signature Record: governance/epochs/EPOCH_7_SEAL_SIGNATURE_RECORD.md
           - Epoch 7 Seal Record: governance/epochs/EPOCH_7_SEAL_RECORD.md
+          - Epoch 7 Constitutional Formation Milestone: governance/epochs/EPOCH_7_CONSTITUTIONAL_FORMATION_MILESTONE.md
       - Signing Policy: governance/signing_policy.md
   - Compliance:
+      - Compliance Overview: compliance/index.md
       - Information Security Policy: compliance/information_security_policy.md
       - Access Control Policy: compliance/access_control_policy.md
       - Incident Response Plan: compliance/incident_response_plan.md
@@ -48,6 +60,15 @@ nav:
       - Risk Register: compliance/risk_register.md
       - Business Continuity Plan: compliance/business_continuity_plan.md
       - Evidence Matrix: compliance/evidence_matrix.md
+      - EV-025 Constitutional Authority Verification Report: compliance/EV-025_CONSTITUTIONAL_AUTHORITY_VERIFICATION_REPORT.md
+      - EV-026 Constitutional Ratification Evidence Package: compliance/EV-026_CONSTITUTIONAL_RATIFICATION_EVIDENCE_PACKAGE.md
+      - EV-027 Constitutional Inscription Verification Criteria: compliance/EV-027_CONSTITUTIONAL_INSCRIPTION_VERIFICATION_CRITERIA.md
+      - EV-028 Canonical Authority Validation Record: compliance/EV-028_CANONICAL_AUTHORITY_VALIDATION_RECORD.md
+      - EV-029 Constitutional Evidence Chain Register: compliance/EV-029_CONSTITUTIONAL_EVIDENCE_CHAIN_REGISTER.md
+      - EV-030 Constitutional Formation Status Report: compliance/EV-030_CONSTITUTIONAL_FORMATION_STATUS_REPORT.md
+      - Verification-Phase Roadmap: compliance/CONSTITUTIONAL_VERIFICATION_PHASE_ROADMAP.md
+      - EV-031 Authority Source Verification Package: compliance/EV-031_AUTHORITY_SOURCE_VERIFICATION_PACKAGE.md
+      - EV-031-001 Authority Candidate Review — Governance Charter: compliance/EV-031_AUTHORITY_CANDIDATE_REVIEW_001.md
       - SOC 2 Readiness Checklist: soc2-readiness-checklist.md
   - Operations:
       - Operational Validation Guide: operations/freedomlink1_operational_validation_guide_v2.md
