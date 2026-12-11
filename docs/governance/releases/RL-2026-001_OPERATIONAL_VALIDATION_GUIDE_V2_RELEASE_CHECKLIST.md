@@ -46,10 +46,14 @@ CR-2026-001 is the current review record present in the repository. It states th
 
 - Epoch: 7 — Active in the Canonical Epoch Ledger.
 - Ledger references: `lineage/epoch-ledger.md` and `lineage/epoch_ledger.json`.
-- Seal payload: Pending signature; the machine-readable seal fields remain unsigned/pending.
+- At this review date (2026-11-30), the separate Epoch 7 advancement-seal JSON fields were unsigned/pending. The later `SEAL-E7-001` text payload, signed on 2026-12-08, is a distinct artifact and does not change those JSON fields.
 - The guide reflects the active epoch and pending seal status.
 
 This verifies the recorded repository state; it does not verify a new epoch activation or a signed seal payload.
+
+### Post-Review Seal Status Clarification (2026-12-10)
+
+The 2026-11-30 review statement above concerns the Epoch 7 advancement-seal JSON. A separate `SEAL-E7-001` text payload was signed and locally verified on 2026-12-08. That later signature does not modify the advancement-seal JSON metadata and does not constitute formal release approval.
 
 ## II. Documentation Review
 
@@ -210,7 +214,7 @@ The referenced Governance Router hardening, deployment address ordering, Safe-li
 - Real institutional Safe deployment and production integration remain outstanding; local deployed Safe tests passed.
 - Governance ownership migration rehearsal remains outstanding.
 - Compliance artifacts remain subject to their stated approval status.
-- Epoch 7 seal payload remains pending signature.
+- Epoch 7 advancement-seal JSON metadata remains pending; the separate `SEAL-E7-001` text payload signature was completed after this review and does not resolve the JSON fields.
 - Rootstone-I remains under active development as described by its documentation.
 
 ## IX. Release Review Outcome
@@ -226,7 +230,7 @@ Conditions for any later release approval:
 1. Production deployment remains unverified and must not be represented as complete.
 2. Production Safe deployment/integration and ownership migration rehearsal remain outstanding.
 3. Compliance artifact approval and operating status must remain accurately qualified.
-4. Epoch 7 seal payload remains pending signature.
+4. As of the review date, Epoch 7 advancement-seal JSON metadata remained pending. The separately signed `SEAL-E7-001` text payload does not resolve that metadata.
 5. A maintainer or authorized reviewer must record any formal approval separately.
 
 ## Release Attestation

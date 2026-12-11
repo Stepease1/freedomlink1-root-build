@@ -105,7 +105,7 @@ This Constitution becomes effective only after all applicable prerequisites are 
 
 ## Current Repository Context
 
-- The Canonical Epoch Ledger records Epoch 7 as active; its seal payload remains pending signature.
+- The Canonical Epoch Ledger records Epoch 7 as active. Its separate advancement-seal JSON metadata remains pending; the distinct `SEAL-E7-001` text payload was signed and locally verified on 2026-12-08.
 - The Master Codex v1.1 remains a Constitutional Assembly Candidate and is not approved or inscribed.
 - CR-2026-001 records that inscription was not granted for the Master Codex v1.1 and that reviewer attestation details were not supplied.
 - The existing `governance/charter.md` claims adoption and ratification effective 2026-07-02, but the repository evidence reviewed does not establish its ratifying authority, quorum, vote, or constitutional inscription. This candidate does not retroactively validate or invalidate that claim.

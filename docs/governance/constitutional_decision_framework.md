@@ -37,7 +37,7 @@ The following describes the current repository evidence, not a constitutional de
 | Ratification | Pending; no verified ratification decision is recorded |
 | Inscription | Pending; no constitutional inscription is recorded |
 | Signature | Pending; no constitutional signature is recorded |
-| Epoch 7 seal | Its payload remains pending signature, independently of constitutional candidate status |
+| Epoch 7 seal evidence | The separate advancement-seal JSON metadata remains pending; the distinct `SEAL-E7-001` text payload was signed and locally verified on 2026-12-08. Neither status establishes constitutional authority or candidate approval. |
 
 The existing `governance/charter.md` claims adoption and ratification effective 2026-07-02. The available repository records reviewed do not establish its ratifying authority, quorum, vote, signature, or canonical inscription. This framework does not retroactively validate or invalidate that claim.
 

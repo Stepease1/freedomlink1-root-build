@@ -21,7 +21,7 @@ The following statements are supported by repository records or validation runs 
 | Governance status | Constitutional Assembly Candidate |
 | Current epoch | Epoch 7 — Active in the canonical ledger |
 | Epoch authority | Canonical Epoch Ledger (`lineage/epoch-ledger.md`) |
-| Epoch 7 seal payload | Pending; the seal JSON records `key_fingerprint: PENDING`, `signature_status: unsigned`, and `seal_status: pending` |
+| Epoch 7 advancement-seal JSON | Pending; it records `key_fingerprint: PENDING`, `signature_status: unsigned`, and `seal_status: pending`. The separate `SEAL-E7-001` text payload was signed and locally verified on 2026-12-08; it does not alter these JSON fields. |
 | Documentation platform | MkDocs Material |
 | MkDocs navigation | Operational Validation Guide is included in the Operations navigation |
 | Governance Router repository state | Hardened; implementation, specification, and hardening record are present |
@@ -213,7 +213,7 @@ Check local GPG configuration, available public keys, key fingerprints, and veri
 
 - Real Safe wallet integration validation remains pending.
 - Governance ownership migration rehearsal remains pending.
-- Epoch 7 is active in the ledger, but its seal payload remains pending signature.
+- Epoch 7 is active in the ledger. Its advancement-seal JSON metadata remains pending; the distinct `SEAL-E7-001` text payload was signed and locally verified on 2026-12-08.
 
 ### Compliance
 
@@ -262,7 +262,7 @@ The executed review record for this guide release candidate is [RL-2026-001](../
 |---|---|
 | Root Build | FreedomLink1 Root Build v1.2 |
 | Governance Status | Constitutional Assembly Candidate |
-| Epoch Status | Active (Epoch 7; seal payload pending signature) |
+| Epoch Status | Active (Epoch 7; advancement-seal JSON pending; separate `SEAL-E7-001` text payload signed and locally verified) |
 | Documentation | MkDocs Material; GitHub Pages workflow configured |
 | Authority Model | Multisig-compatible behavior covered by Safe-oriented tests |
 

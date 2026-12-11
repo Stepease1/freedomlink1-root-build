@@ -102,7 +102,7 @@ Epoch 6 was reconstructed with a finalized seal, integrity snapshot, and subsyst
 **Activation Commit:** `1d4a858a551c474be29f87b74e88c34c845aec0b`
 **Predecessor:** Epoch 6 — Finalized
 
-The Epoch 7 seal JSON still records pending payload metadata (`key_fingerprint: PENDING`, `signature_status: unsigned`, `seal_status: pending`). The active status is the state recorded in the signed canonical-ledger update; it does not resolve those payload fields.
+The separate Epoch 7 advancement-seal JSON still records pending metadata (`key_fingerprint: PENDING`, `signature_status: unsigned`, `seal_status: pending`). A distinct `SEAL-E7-001` text payload was signed and locally verified on 2026-12-08; that signature does not update the JSON. The active status is the state recorded in the signed canonical-ledger update; it does not resolve the pending JSON fields.
 
 ---
 

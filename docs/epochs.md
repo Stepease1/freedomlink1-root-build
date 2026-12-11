@@ -35,7 +35,7 @@ This record prepares an epoch transition, aligns continuity surfaces, records co
 - **Subsystem Context:** Epoch 7 carries forward the six subsystem lineages reconstructed under Epoch 6. Epoch 7-specific subsystem seal chains are not recorded here.
 - **Seal JSON:** Declared; payload metadata remains pending (`key_fingerprint: PENDING`, `signature_status: unsigned`, `seal_status: pending`).
 
-The signed canonical-ledger update establishes the recorded active-epoch status. It does not update or validate the pending fields inside the separate seal JSON payload.
+The signed canonical-ledger update establishes the recorded active-epoch status. It does not update or validate the pending fields inside the separate seal JSON payload. A distinct `SEAL-E7-001` text payload was signed and locally verified on 2026-12-08; that signature does not change the JSON metadata.
 
 Genesis is no longer the active epoch; its historical role remains recorded in the canonical ledger.
 

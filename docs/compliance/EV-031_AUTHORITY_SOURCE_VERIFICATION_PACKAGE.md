@@ -12,7 +12,7 @@
 | Authority Outcome | NOT ESTABLISHED |
 | Package Owner | NOT ASSIGNED |
 | Independent Reviewer | NOT ASSIGNED |
-| Last Updated | 2026-12-06 |
+| Last Updated | 2026-12-10 (subsequent evidence note; original authority findings unchanged) |
 
 > **Purpose and limitation:** This package attempts to collect, preserve, and verify evidence that a governing instrument grants constitutional authority. It is not an authority instrument, legal opinion, determination, ratification record, inscription record, or canonical designation. Package completion does not establish authority.
 
@@ -71,8 +71,10 @@ The following inventory is based on repository presence and is not an authority 
 | Source A — Governance Charter | `governance/charter.md` claims adoption and ratification effective 2026-07-02 and identifies Founding Council and Community Consensus | YES | NOT VERIFIED | NOT VERIFIED | UNRESOLVED | NO; quorum, vote, adoption, signer, and external record evidence not supplied |
 | Source B — Genesis Constitution | `governance/constitution_genesis.md`; Genesis / root governance constitution | YES | NOT VERIFIED | NOT VERIFIED | UNRESOLVED | NO; adoption, competent authority, signatures, and effective-date evidence not supplied |
 | Source C — Master Codex References | [Master Codex v1.1](../codex/FREEDOMLINK1_MASTER_CODEX_v1.1.md); [Constitution v1.0 candidate](../governance/FREEDOMLINK1_CONSTITUTION_v1.0.md) | YES | NOT VERIFIED AS AUTHORITY; candidate text is present | NO; both records expressly remain candidates or pending | NO as an authority source; the texts state they do not confer authority | NO external independent authority attestation supplied |
-| Source D — Epoch Governance Records | [Epoch 7 Seal Record](../governance/epochs/EPOCH_7_SEAL_RECORD.md); [Epoch 7 Seal Signature Record](../governance/epochs/EPOCH_7_SEAL_SIGNATURE_RECORD.md); repository ledger `lineage/epoch-ledger.md` | YES | PARTIAL; local commit and ledger signatures may be checked, but signer identity and constitutional authority remain outside repository proof | EPOCH 7 ACTIVE in ledger is record-specific; seal payload and canonical constitutional status remain pending | UNRESOLVED for constitutional authority | NO external independent attestation supplied; local GPG and repository records provide limited technical evidence only |
+| Source D — Epoch Governance Records | [Epoch 7 Seal Record](../governance/epochs/EPOCH_7_SEAL_RECORD.md); [Epoch 7 Seal Signature Record](../governance/epochs/EPOCH_7_SEAL_SIGNATURE_RECORD.md); repository ledger `lineage/epoch-ledger.md` | YES | PARTIAL; local commit and ledger signatures may be checked, but signer identity and constitutional authority remain outside repository proof | As assessed 2026-12-06, EPOCH 7 ACTIVE in ledger was record-specific; advancement-seal JSON and canonical constitutional status remained pending. See subsequent evidence note below. | UNRESOLVED for constitutional authority | NO external independent attestation supplied; local GPG and repository records provide limited technical evidence only |
 | Source E — Founding Governance Instruments | `governance/custodian_charter.md`; `governance/steward_declaration_epoch2.md`; `governance/epoch_advancement_protocol.md` | YES | NOT VERIFIED | NOT VERIFIED as governing authority | UNRESOLVED; instrument scope and hierarchy are not established | NO; adoption, delegated authority, succession, and external verification evidence not supplied |
+
+> **Subsequent evidence note (2026-12-10):** On 2026-12-08, the detached signature over the separate `SEAL-E7-001` text payload was locally verified. This does not change the separate advancement-seal JSON fields, which remain pending, or establish constitutional authority. The package's 2026-12-06 authority assessment is preserved as historical evidence.
 
 ### Source-Specific Evidence Gaps
 

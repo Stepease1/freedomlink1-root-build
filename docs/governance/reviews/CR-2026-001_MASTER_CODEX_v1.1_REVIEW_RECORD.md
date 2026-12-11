@@ -63,7 +63,7 @@ The supplied review summary identifies lineage, ledger status, Epoch 7 status, a
 | Codex v1.1 candidate | Reviewed artifact revision identified above |
 | v1.0 lineage reconciliation | `42c4d19` — Codex lineage reconciliation |
 | Epoch 7 active status | `lineage/epoch_ledger.json` and `lineage/epoch-ledger.md` record Epoch 7 as active |
-| Epoch 7 seal payload | Repository records its payload as pending / unsigned |
+| Epoch 7 advancement-seal JSON | Repository records its metadata as pending / unsigned |
 | Review framework | [Constitutional Review Checklist](../constitutional_review_checklist.md) |
 
 The repository worktree and current build are not represented as the historical reviewer's evidence. Commit references establish repository history only; they do not establish reviewer identity, authority, or attestation.
@@ -72,7 +72,7 @@ The repository worktree and current build are not represented as the historical 
 
 The reported outcome is conditional on the following:
 
-1. **Epoch 7 seal payload remains pending.** This condition preserves the unresolved payload status; it is not represented as satisfied or closed.
+1. **Epoch 7 advancement-seal JSON remains pending.** This condition concerns the separate JSON metadata (`key_fingerprint: PENDING`, `signature_status: unsigned`, `seal_status: pending`); it is not represented as satisfied or closed by the separately signed `SEAL-E7-001` text payload.
 2. **The completed review record is retained.** This file records the supplied review outcome. Reviewer and attestation details remain unprovided.
 3. **Canonical promotion requires a separate governance action and ledger update.** No such action or update is made by this review record.
 

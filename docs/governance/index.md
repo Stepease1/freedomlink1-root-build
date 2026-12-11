@@ -126,6 +126,7 @@ It is the master index of Freedomlink1.
 - [CAR-2026-002 — Master Codex v1.1 Constitutional Approval Record](approvals/CAR-2026-002_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_RECORD.md) (approval reported by requester; authority and decision evidence not supplied; inscription not performed)
 - [Constitutional Approval Attestation Template](approvals/CONSTITUTIONAL_APPROVAL_ATTESTATION_TEMPLATE.md) (evidence template; completion alone does not verify approval)
 - [Constitutional Approval Attestation Record Template](approvals/CONSTITUTIONAL_APPROVAL_ATTESTATION_RECORD_TEMPLATE.md) (reusable CAA record template; outcome is evidence-dependent)
+- [CAA-2026-001 — Master Codex v1.1 Constitutional Approval Attestation Record](approvals/CAA-2026-001_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_ATTESTATION_RECORD.md) (open evidence collection; no outcome recorded)
 
 ## ✦ Constitutional Inscription
 

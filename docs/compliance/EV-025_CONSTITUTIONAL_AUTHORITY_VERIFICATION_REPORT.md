@@ -128,7 +128,7 @@ The partial verification applies to the existence and stated status of the revie
 
 **Result:** NOT SUPPORTED by the reviewed evidence.
 
-**Finding:** The Canonical Epoch Ledger records Epoch 7 as active, with its seal payload pending signature. Epoch activation and constitutional ratification are distinct claims; the former does not establish the latter.
+**Finding:** As of this report's 2026-12-06 assessment, the Canonical Epoch Ledger recorded Epoch 7 as active and the separate advancement-seal JSON metadata as pending signature. A distinct `SEAL-E7-001` text payload was signed and locally verified on 2026-12-08; that later event does not alter the JSON metadata or establish constitutional ratification. Epoch activation and constitutional ratification are distinct claims; the former does not establish the latter.
 
 ### VR-09 — Existing Charter Ratification Claim
 

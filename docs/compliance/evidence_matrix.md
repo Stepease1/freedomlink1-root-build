@@ -7,7 +7,7 @@
 | Classification | Governance Record |
 | Status | Active |
 | Authority | FreedomLink1 Governance Framework |
-| Last reviewed | 2026-11-30 |
+| Last reviewed | 2026-12-10 |
 
 **Purpose:** Provide a centralized register linking governance controls, policies, procedures, reviews, technical validations, and supporting evidence.
 
@@ -79,6 +79,7 @@ Assertions should be traceable to documented evidence whenever practical. Each v
 | EV-032 | Governance | Epoch 7 Seal Execution | [Epoch 7 Seal Record](../governance/epochs/EPOCH_7_SEAL_RECORD.md), [signature record](../governance/epochs/EPOCH_7_SEAL_SIGNATURE_RECORD.md), [signed payload](../governance/epochs/epoch7_seal_payload.txt), and detached signature (`epoch7_seal_payload.txt.asc`) | Verified | GPG detached signature verification against the payload; signer identity is limited to the signing key's recorded identity |
 | EV-033 | Governance | CAR-2026-002 Constitutional Approval Record | [CAR-2026-002 approval record](../governance/approvals/CAR-2026-002_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_RECORD.md) | Approval reported by requester; authority and decision evidence not supplied; not independently verified | Records a reported decision only; does not establish binding authority, ratification, or canonical inscription |
 | EV-034 | Governance | CID-2026-001 Inscription Decision Record | [CID-2026-001 decision record](../governance/inscriptions/CID-2026-001_MASTER_CODEX_v1.1_INSCRIPTION_DECISION_RECORD.md) | Repository-scoped review complete; disposition DEFERRED; no inscription authorized | Assesses available evidence against EV-027 I-1 through I-8; authority, ratification, decision, signatures, canonical record, and independent verification remain unresolved |
+| EV-035 | Governance | CAA-2026-001 Approval Attestation Record | [CAA-2026-001 open attestation record](../governance/approvals/CAA-2026-001_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_ATTESTATION_RECORD.md) | Open evidence collection; no attestation outcome recorded | Repository-scoped intake of EV-027 categories; authority, decision, artifact binding, ratification, signatures, and verifier evidence remain incomplete |
 
 ## Verified Evidence
 
@@ -128,7 +129,7 @@ The following items have not been verified and remain outside the scope of the c
 | PV-002 | Live GitHub Pages Verification | Pending |
 | PV-003 | Production Safe Wallet Deployment Validation | Pending; local Safe integration tests passed |
 | PV-004 | Ownership Migration Rehearsal | Pending |
-| PV-006 | Constitutional Approval or Inscription of Codex v1.1 | Inscription deferred by repository-scoped CID-2026-001; CAR-2026-002 approval remains reported, authority/decision verification and canonical inscription remain unresolved |
+| PV-006 | Constitutional Approval or Inscription of Codex v1.1 | CAA-2026-001 open with no outcome; inscription remains deferred by repository-scoped CID-2026-001; CAR-2026-002 approval remains reported and authority/decision verification remains unresolved |
 | PV-007 | Compliance policy approvals and operating-control evidence | Pending or subject to each artifact's stated status |
 | PV-008 | Independent security review and external audit evidence | Not performed / pending |
 
