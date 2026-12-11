@@ -52,6 +52,7 @@ nav:
           - Epoch 7 Constitutional Formation Milestone: governance/epochs/EPOCH_7_CONSTITUTIONAL_FORMATION_MILESTONE.md
       - Approvals:
           - CAR-2026-002 Constitutional Approval Record: governance/approvals/CAR-2026-002_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_RECORD.md
+          - Constitutional Approval Attestation Template: governance/approvals/CONSTITUTIONAL_APPROVAL_ATTESTATION_TEMPLATE.md
       - Signing Policy: governance/signing_policy.md
   - Compliance:
       - Compliance Overview: compliance/index.md
