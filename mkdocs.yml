@@ -26,6 +26,8 @@ nav:
   - Home: index.md
   - Governance:
       - Overview: governance/index.md
+      - Governance State Register: governance/GOVERNANCE_STATE_REGISTER.md
+      - Governance State Register Standard: governance/GOVERNANCE_STATE_REGISTER_STANDARD.md
       - Dashboard: governance/dashboard.md
       - SOC 2 Readiness Checklist: soc2-readiness-checklist.md
       - Continuity Doctrine: governance/continuity_doctrine.md

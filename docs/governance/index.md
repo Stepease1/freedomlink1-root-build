@@ -85,6 +85,8 @@ It is the master index of Freedomlink1.
 
 ## ✦ Governance Process (Operational Layer)
 
+- [Governance State Register](GOVERNANCE_STATE_REGISTER.md) (repository snapshot; subordinate to cited records)
+- [Governance State Register Standard](GOVERNANCE_STATE_REGISTER_STANDARD.md) (repository-maintenance rules; does not confer authority)
 - Proposal Submission Portal  
 - Governance Review Cycle  
 - [Constitutional Review Checklist](constitutional_review_checklist.md) (proposed framework)
