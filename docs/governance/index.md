@@ -127,6 +127,7 @@ It is the master index of Freedomlink1.
 ## ✦ Constitutional Inscription
 
 - [Canonical Inscription Decision Template](inscriptions/CANONICAL_INSCRIPTION_DECISION_TEMPLATE.md) (decision template; does not execute or verify an inscription event)
+- [CID-2026-001 — Master Codex v1.1 Inscription Decision Record](inscriptions/CID-2026-001_MASTER_CODEX_v1.1_INSCRIPTION_DECISION_RECORD.md) (repository-scoped review complete; disposition DEFERRED; no inscription authorized)
 
 ## ✦ Constitutional Formation Evidence
 
