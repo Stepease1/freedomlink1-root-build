@@ -1,4 +1,5 @@
 # ✦ PPTF Governance Page  
+
 Freedomlink1 Sovereign Institution • Economic Governance Layer
 
 The Patent Protected Trust Fund (PPTF) is the economic sovereignty anchor of Freedomlink1.  

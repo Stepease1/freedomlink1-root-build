@@ -1,4 +1,5 @@
 # Epoch 3 Sentinel Activation Protocol  
+
 Freedomlink1 — Sovereign Digital Institution  
 **Genesis Epoch Sentinel Framework**
 
@@ -9,6 +10,7 @@ This protocol activates the Sentinel System for Epoch 3, enabling lineage protec
 ## 1. Sentinel Purpose
 
 The Sentinel exists to:
+
 - preserve lineage integrity  
 - detect governance drift  
 - validate sovereign signatures  
@@ -22,6 +24,7 @@ It is the guardian of institutional continuity.
 ## 2. Activation Conditions
 
 The Sentinel is activated when:
+
 - Epoch 2 is sealed  
 - Epoch 3 ledger is initialized  
 - Epoch 3 anchor is created  
@@ -35,18 +38,21 @@ All conditions are now met.
 ## 3. Sentinel Responsibilities
 
 ### 3.1 Lineage Protection
+
 - verify all lineage objects  
 - validate sovereign signatures  
 - ensure continuity between epochs  
 - prevent unauthorized lineage modification  
 
 ### 3.2 Governance Stability
+
 - monitor module activation states  
 - detect governance drift  
 - validate corpus completeness  
 - ensure proclamation consistency  
 
 ### 3.3 Advancement Readiness
+
 - confirm advancement criteria  
 - validate Merkle root computation  
 - verify closing proclamation  
@@ -59,15 +65,19 @@ All conditions are now met.
 The Sentinel enforces four checkpoints:
 
 ### **Checkpoint S1 — Lineage Integrity**
+
 All lineage objects must match sealed history.
 
 ### **Checkpoint S2 — Module Synchronization**
+
 All modules must remain active and aligned with Epoch 3.
 
 ### **Checkpoint S3 — Corpus Completeness**
+
 All governance documents must be present and validated.
 
 ### **Checkpoint S4 — Advancement Eligibility**
+
 All advancement conditions must be satisfied before Epoch 4 initialization.
 
 ---

@@ -1,4 +1,5 @@
 # Agency Subsystem — Explorer Entry
+
 **Freedomlink1 Unified Layer — Sovereign Governance Registry**  
 **Epoch:** 6
 **Seal Type:** Agency Subsystem Seal
@@ -9,19 +10,23 @@
 **Fingerprint:** `9C607FCB9EB4901C3F8A074B2C5599A6E7720198`
 
 ## **1. Purpose**
+
 This entry records the Agency Subsystem's declared Epoch 6 scope for governance operations, technical operations, treasury operations, documentation, and public interface support.
 
 For this entry, **Epoch 6** means the governance period declared by the Epoch 6 Seal following Epoch 5.
 
 ## **2. Lineage and Governance Scope**
+
 The Agency Seal requires Editorial and Treasury lineage and records continuity as required. The Agency Charter places operations under the Trustee, Enforcer, Codex, and Trust Charter; lineage changes and token issuance remain subject to approval.
 
 This entry records the stated requirements. It does not establish that every required subsystem artifact or approval is present.
 
 ## **3. Lineage Notes**
+
 The Agency Seal binds its declared operational-governance scope to Epoch 6. This entry prepares an epoch transition, aligns continuity surfaces, records continuity events, and acknowledges lineage anchors.
 
 ## **4. Sovereign Verification**
+
 The Seal commit passes local GPG verification:
 
 ```sh

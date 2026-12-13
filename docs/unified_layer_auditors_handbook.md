@@ -1,4 +1,5 @@
 # ✦ Unified Layer Auditor's Handbook
+
 Freedomlink1 Unified Layer • External Verification Guide
 
 The Unified Layer Auditor's Handbook describes how to interpret the institution's local configuration, steward-maintained documentation, and verification artifacts. It identifies what those materials establish and what remains outside their scope.
@@ -19,7 +20,7 @@ Auditors should distinguish declared configuration, supporting documentation, au
 
 ---
 
-# ✦ 1. Auditor Mandate and Scope
+## ✦ 1. Auditor Mandate and Scope
 
 Within an agreed audit scope, an auditor may examine the relevant artifacts and records, including:
 
@@ -35,7 +36,7 @@ This handbook is an interpretation guide, not an authorization to access systems
 
 ---
 
-# ✦ 2. Verification Boundaries
+## ✦ 2. Verification Boundaries
 
 The current Unified Layer verification artifacts describe local metadata and on-disk checks. They do not, by themselves, verify:
 
@@ -50,7 +51,7 @@ These are limits of the artifacts described here, not a prohibition on separate 
 
 ---
 
-# ✦ 3. Authority Evidence Requirements
+## ✦ 3. Authority Evidence Requirements
 
 Treat authority as evidence-based, not ceremonial.
 
@@ -74,7 +75,7 @@ The [FL1-C Governance Ceremony](https://github.com/Stepease1/freedomlink1-root-b
 
 ---
 
-# ✦ 4. Interpreting Continuity Surfaces
+## ✦ 4. Interpreting Continuity Surfaces
 
 Auditors may review the [Continuity Report](https://github.com/Stepease1/freedomlink1-root-build/blob/main/unified/docs/unified_layer_continuity.md), [Epoch Advancement Document](https://github.com/Stepease1/freedomlink1-root-build/blob/main/unified/docs/unified_layer_epoch_advancement.md), [Drift Dashboard](https://github.com/Stepease1/freedomlink1-root-build/blob/main/unified/docs/unified_layer_drift_dashboard.md), and [Integrity Report](https://github.com/Stepease1/freedomlink1-root-build/blob/main/unified/docs/unified_layer_integrity.md).
 
@@ -89,7 +90,7 @@ Check dates, source artifacts, status fields, and verification limitations befor
 
 ---
 
-# ✦ 5. Interpreting Verification Surfaces
+## ✦ 5. Interpreting Verification Surfaces
 
 Relevant surfaces include the [drift detector source](https://github.com/Stepease1/freedomlink1-root-build/blob/main/unified/scripts/drift_detector.py), its [machine-readable report](https://github.com/Stepease1/freedomlink1-root-build/blob/main/unified/reports/fl1c_drift_report.json), binding metadata, and the Integrity Report.
 
@@ -99,7 +100,7 @@ When run, the detector writes `last_check` into the FL1-C binding and writes the
 
 ---
 
-# ✦ 6. Interpreting Lineage Anchors
+## ✦ 6. Interpreting Lineage Anchors
 
 Auditors may compare declared lineage events, epochs, and metadata with the local artifact resolved by the detector. The binding declares `lineage/FL1C_anchor.json`; the workspace's resolved artifact is [`freedomlink1-root/lineage/FL1C_anchor.json`](https://github.com/Stepease1/freedomlink1-root-build/blob/main/freedomlink1-root/lineage/FL1C_anchor.json).
 
@@ -107,7 +108,7 @@ A local anchor can document a declared genesis event or marker. It does not, wit
 
 ---
 
-# ✦ 7. Interpreting Identity Metadata
+## ✦ 7. Interpreting Identity Metadata
 
 Auditors may review declared creator and steward identity references within the agreed scope. Metadata can describe intended provenance, but does not by itself establish a person's identity, authority, external identity verification, or identity at the time of a later action.
 
@@ -115,7 +116,7 @@ Separate declared identity fields from independently obtained identity evidence,
 
 ---
 
-# ✦ 8. Interpreting Hardware Trust Metadata
+## ✦ 8. Interpreting Hardware Trust Metadata
 
 Auditors may review the Rootstone-I identity artifact, FL1-C hardware binding fields, and lineage marker. The [Rootstone-I Hardware Trust Charter](https://github.com/Stepease1/freedomlink1-root-build/blob/main/unified/docs/rootstone_hardware_trust_charter.md) describes their intended role and limits.
 
@@ -123,7 +124,7 @@ The local drift detector checks for required hardware binding fields and a `boun
 
 ---
 
-# ✦ 9. Interpreting Economic Continuity Metadata
+## ✦ 9. Interpreting Economic Continuity Metadata
 
 Auditors may review the binding's declared PPTF alignment and policy fields, the [Root Build Economic Continuity Charter](root_build_economic_continuity_charter.md), and the [FL1-C Treasury Integration Rules](governance/FL1C-treasury-integration.md).
 
@@ -131,7 +132,7 @@ The drift detector checks that the economic consistency flag is enabled; it does
 
 ---
 
-# ✦ 10. Interpreting Governance Rituals
+## ✦ 10. Interpreting Governance Rituals
 
 Governance ceremonies may show that a steward recorded a review and cited evidence. They do not, by themselves:
 
@@ -144,7 +145,7 @@ Compare ceremony statements with approval records and authoritative action recor
 
 ---
 
-# ✦ 11. Interpreting Automation Constraints
+## ✦ 11. Interpreting Automation Constraints
 
 The [Sovereign Automation Specification](https://github.com/Stepease1/freedomlink1-root-build/blob/main/unified/docs/unified_layer_automation_spec.md) states intended policy boundaries and identifies current implementation gaps. It is not itself an enforcement mechanism.
 
@@ -152,7 +153,7 @@ In particular, `scripts/autonomous_epoch_advancement.py` can invoke the epoch-le
 
 ---
 
-# ✦ 12. Interpreting Registries
+## ✦ 12. Interpreting Registries
 
 Auditors may review the [Asset Registry](https://github.com/Stepease1/freedomlink1-root-build/blob/main/unified/docs/asset_registry.md) and [Module Registry](https://github.com/Stepease1/freedomlink1-root-build/blob/main/unified/docs/module_registry.md) as indexes of declared assets and modules represented in local metadata and documentation.
 
@@ -160,7 +161,7 @@ Registry inclusion does not establish deployment, runtime state, legal recogniti
 
 ---
 
-# ✦ 13. Auditor Conduct
+## ✦ 13. Auditor Conduct
 
 Auditors should:
 
@@ -176,7 +177,7 @@ Auditing is observational with respect to this handbook's institutional surfaces
 
 ---
 
-# ✦ Closing
+## ✦ Closing
 
 The Unified Layer Auditor's Handbook explains how to interpret Freedomlink1's local institutional artifacts and their verification limits. It supports review across governance, lineage, identity, hardware trust, economic continuity, verification, continuity, automation, stewardship, and registries without treating declarations as proof of operational behavior.
 

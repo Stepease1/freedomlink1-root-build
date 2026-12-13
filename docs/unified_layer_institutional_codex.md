@@ -1,4 +1,5 @@
 # ✦ Unified Layer Institutional Codex
+
 Freedomlink1 • Institutional Layer Codex
 
 The Unified Layer Institutional Codex is a consolidated reference to the declared architecture, governance expectations, and verification boundaries of the Freedomlink1 Institution. It connects governance, lineage, identity, hardware trust, economic continuity, verification, continuity, automation, stewardship, registries, and temporal governance.
@@ -17,7 +18,7 @@ Institutional configuration is represented by declared metadata, steward-maintai
 
 ---
 
-# ✦ 1. Sovereign Principles
+## ✦ 1. Sovereign Principles
 
 The following principles summarize expectations across the institutional documentation:
 
@@ -63,7 +64,7 @@ No local report implies runtime enforcement, deployment correctness, or chain-st
 
 ---
 
-# ✦ 2. Governance Layer
+## ✦ 2. Governance Layer
 
 Governance actions are subject to applicable instruments and action-specific approval records.
 
@@ -84,7 +85,7 @@ The [FL1-C Governance Ceremony](https://github.com/Stepease1/freedomlink1-root-b
 
 ---
 
-# ✦ 3. Lineage Layer
+## ✦ 3. Lineage Layer
 
 Lineage artifacts support institutional continuity and temporal records.
 
@@ -102,7 +103,7 @@ Local metadata comparisons do not verify runtime behavior or replace protocol-re
 
 ---
 
-# ✦ 4. Identity Layer
+## ✦ 4. Identity Layer
 
 Identity metadata describes declared identity relationships and provenance references.
 
@@ -116,7 +117,7 @@ Metadata presence does not perform identity attestation or establish governance 
 
 ---
 
-# ✦ 5. Hardware Trust Layer
+## ✦ 5. Hardware Trust Layer
 
 Rootstone-I is the institution's declared hardware identity reference.
 
@@ -138,7 +139,7 @@ See the [Rootstone-I Hardware Trust Charter](https://github.com/Stepease1/freedo
 
 ---
 
-# ✦ 6. Economic Continuity Layer
+## ✦ 6. Economic Continuity Layer
 
 Economic policy and treasury action are governed by the applicable PPTF instruments and action-specific evidence.
 
@@ -154,7 +155,7 @@ See the [Root Build Economic Continuity Charter](root_build_economic_continuity_
 
 ---
 
-# ✦ 7. Unified Layer
+## ✦ 7. Unified Layer
 
 The Unified Layer organizes declared integration metadata and steward-maintained reference surfaces.
 
@@ -170,7 +171,7 @@ The [Unified Layer Explorer](unified/explorer.md) describes the integration mode
 
 ---
 
-# ✦ 8. Verification Layer
+## ✦ 8. Verification Layer
 
 Verification is scoped to the tool and evidence used.
 
@@ -188,7 +189,7 @@ The [Unified Layer Integrity Report](https://github.com/Stepease1/freedomlink1-r
 
 ---
 
-# ✦ 9. Continuity Layer
+## ✦ 9. Continuity Layer
 
 Continuity documents provide supporting descriptions of institutional evolution.
 
@@ -203,7 +204,7 @@ Update supporting surfaces when relevant evidence or records change. They are no
 
 ---
 
-# ✦ 10. Automation Layer
+## ✦ 10. Automation Layer
 
 Automation may prepare documents, registry drafts, continuity metadata, and scoped verification reports for steward review.
 
@@ -218,7 +219,7 @@ Automation may prepare documents, registry drafts, continuity metadata, and scop
 
 ---
 
-# ✦ 11. Stewardship Layer
+## ✦ 11. Stewardship Layer
 
 Stewards maintain institutional records within responsibilities established by applicable governance instruments.
 
@@ -235,7 +236,7 @@ The [Stewardship Charter](https://github.com/Stepease1/freedomlink1-root-build/b
 
 ---
 
-# ✦ 12. Registry Layer
+## ✦ 12. Registry Layer
 
 Registries index declared institutional assets and modules.
 
@@ -251,7 +252,7 @@ Registry edits should identify supporting evidence and distinguish metadata decl
 
 ---
 
-# ✦ 13. Temporal Governance Layer
+## ✦ 13. Temporal Governance Layer
 
 Epochs define the institution's declared temporal structure.
 
@@ -268,7 +269,7 @@ Advancement is governed by the [Epoch Advancement Protocol](https://github.com/S
 
 ---
 
-# ✦ Closing
+## ✦ Closing
 
 The Unified Layer Institutional Codex brings together the declared architecture and governance references of Freedomlink1. It supports review across governance, lineage, identity, hardware trust, economic continuity, verification, continuity, automation, stewardship, registries, and temporal governance while preserving the authority of underlying instruments and the limits of available evidence.
 

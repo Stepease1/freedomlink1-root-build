@@ -1,4 +1,5 @@
 # 🜁 Freedomlink1 Lineage Explorer  
+
 Sovereign Digital Institution • Temporal Continuity Ledger
 
 The Lineage Explorer provides a structured, public interface for viewing the cryptographic anchors, seals, hashes, and inscriptions that preserve Freedomlink1’s sovereign continuity across epochs.
@@ -21,9 +22,11 @@ These roots form the foundation of the institution’s temporal continuity.
 ---
 
 ## 🜁 Anchors  
+
 Anchors are immutable lineage inscriptions that bind institutional artifacts to specific epochs.
 
 ### **Epoch 5 — Institutional Suite Anchor**  
+
 **Path:** `freedomlink1-governance/lineage/anchors/epoch_5_institutional_anchor.json`  
 **Purpose:** Anchors the Institutional Suite into Epoch 5.  
 **Hash:** `286b7c3447e74ea2f114c766219c166f47c680136ad679ac969f450b42264255`  
@@ -69,9 +72,11 @@ Recording does not imply authority or verification. Future epoch transitions and
 ---
 
 ## 🜂 Seals  
+
 Seals are cryptographic signatures associated with lineage entries.
 
 ### **Epoch 5 — Institutional Seal**  
+
 **Path:** `freedomlink1-governance/lineage/seals/epoch_5_institutional_seal.json`  
 **Purpose:** Seals the Institutional Suite as a sovereign artifact.  
 **Status:** Active  
@@ -79,9 +84,11 @@ Seals are cryptographic signatures associated with lineage entries.
 ---
 
 ## 🜃 Hashes  
+
 Hashes provide cryptographic integrity for institutional artifacts.
 
 ### **Institutional Suite SHA‑256**  
+
 `286b7c3447e74ea2f114c766219c166f47c680136ad679ac969f450b42264255`
 
 This hash is the fingerprint of the Freedomlink1 Institutional Suite and is referenced by:
@@ -95,11 +102,14 @@ This hash is the fingerprint of the Freedomlink1 Institutional Suite and is refe
 ---
 
 ## 🜄 Epoch Inscriptions  
+
 Each epoch contains a formal inscription that records its sovereign purpose.
 
 ### *Epoch 5 Inscription*
+
 **Purpose:** Institutional Suite Epoch  
 **Artifacts:**  
+
 - Institutional Anchor  
 - Institutional Seal  
 - Codex Binding  
@@ -111,6 +121,7 @@ Epoch 5 is the first epoch with full institutional anchoring across all layers.
 ---
 
 ## 🜅 Lineage Version  
+
 **Path:** `versioning/lineage.version`  
 This file records the current lineage version and ensures continuity across epochs.
 

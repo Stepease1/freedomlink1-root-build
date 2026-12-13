@@ -1,6 +1,6 @@
 # Freedomlink1 — A New Digital Governance Species
 
-### Sovereign-Grade Governance • Merkle Forest Lineage • Steward Cycles • Decade Seals
+## Sovereign-Grade Governance • Merkle Forest Lineage • Steward Cycles • Decade Seals
 
 Freedomlink1 is not a blockchain.  
 It is not a DAO.  
@@ -101,8 +101,8 @@ It includes:
 ## 🜂 Contact
 
 **Maintainer:** Joshua  
-**Email:** joshua@freedomlink1.com  
-**Legal / NDA:** legal@freedomlink1.com
+**Email:** <joshua@freedomlink1.com>
+**Legal / NDA:** <legal@freedomlink1.com>
 
 Freedomlink1 is a living institution.  
 This repository is its root.
@@ -118,6 +118,7 @@ This repository is its root.
 ## 📚 Key Documents
 
 Start here:
+
 - **[PROCLAMATION.md](PROCLAMATION.md)** - Mission statement and foundational principles
 - **[VERIFY.md](VERIFY.md)** - Complete verification guide for cryptographic integrity
 - **[CONTRIBUTING.md](CONTRIBUTING.md)** - Contribution process and governance requirements
@@ -125,9 +126,11 @@ Start here:
 - **[onboarding/WELCOME.md](onboarding/WELCOME.md)** - Welcome and quick start guide
 
 CI/CD and repository connections:
+
 - [CI/CD Workflows and Connections](docs/operations/ci_cd_workflows.md) - Workflow triggers, permissions, Pages, notification secrets, and validation steps
 
 Governance & Policy:
+
 - [governance/charter.md](governance/charter.md) - Core governance charter
 - [governance/amendment-protocol.md](governance/amendment-protocol.md) - Change management process
 - [governance/permissions-matrix.md](governance/permissions-matrix.md) - Authorization levels
@@ -150,6 +153,7 @@ See [VERIFY.md](VERIFY.md) for comprehensive verification procedures.
 ## 🔗 Blockchain Anchors
 
 Root hash is anchored to multiple blockchains:
+
 - **Ethereum**: Primary anchor with smart contract commitment
 - **Polygon**: Secondary redundancy and distribution
 - **Arweave**: Permanent document archive
@@ -159,6 +163,7 @@ See [anchors/blockchain-anchor.md](anchors/blockchain-anchor.md) for verificatio
 ## ⏱️ Timestamp Proofs
 
 RFC 3161 compliant timestamp authority integration ensures:
+
 - Cryptographic proof of when records were created
 - Multi-authority redundancy
 - Alignment with blockchain blocks
@@ -168,6 +173,7 @@ See [anchors/timestamp-proof.md](anchors/timestamp-proof.md) for details.
 ## 📋 Records & Lineage
 
 Complete chain of custody documentation:
+
 - [lineage/contributor-registry.md](lineage/contributor-registry.md) - All contributors and roles
 - [lineage/device-registry.md](lineage/device-registry.md) - Hardware handling records
 - [lineage/ceremonies.md](lineage/ceremonies.md) - Signing events and milestones
@@ -185,7 +191,7 @@ See [onboarding/tech-stack.md](onboarding/tech-stack.md) for full details.
 
 ## 🏗️ Project Structure
 
-```
+```text
 /
 ├── anchors/              # Blockchain & timestamp proofs
 ├── artifacts/            # Generated hashes & proofs
@@ -217,6 +223,7 @@ python scripts/signature-verification.py --verify-all
 ## 🤝 Contributing
 
 We welcome contributions from the community! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for:
+
 - How to get started
 - Contribution process
 - Governance requirements

@@ -1,4 +1,5 @@
 # Autonomy Module Activation Spec  
+
 **Freedomlink1 — Epoch 3: Expansion & Autonomy**
 
 This specification defines the activation conditions, governance rules, and operational safeguards for autonomous modules within Freedomlink1. It governs how autonomy engines operate during Epoch 3 and ensures sovereign continuity across lineage, identity, and hardware roots.
@@ -23,21 +24,27 @@ This spec ensures all autonomous actions remain sovereign, verifiable, and drift
 ## Autonomous Modules Covered
 
 ### **1. Autonomous Sentinel Activation Engine**
+
 Triggers sentinel activation when drift risk is high.
 
 ### **2. Autonomous Epoch Advancement Engine**
+
 Advances the epoch when intelligence recommends it.
 
 ### **3. Autonomous Module Activation Engine**
+
 Activates governance modules based on recommendation signals.
 
 ### **4. Autonomous Signature Renewal Engine**
+
 Renews the sovereign signature when anomalies are detected.
 
 ### **5. Autonomous Lineage Rollback Engine**
+
 Rolls back lineage when critical anomalies threaten integrity.
 
 ### **6. Governance Orchestrator**
+
 Runs all autonomy engines in sequence.
 
 ---

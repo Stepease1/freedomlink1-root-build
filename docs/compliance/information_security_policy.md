@@ -1,7 +1,7 @@
 # FreedomLink1 Information Security Policy
 
 | Document field | Value |
-|---|---|
+| --- | --- |
 | Version | 1.0 |
 | Status | Draft for approval |
 | Policy owner | Information Security Owner (to be assigned) |

@@ -1,4 +1,5 @@
 # Steward Oath
+
 ## Freedomlink1 — Genesis Epoch
 
 This oath is spoken by the incoming Sovereign Steward during succession.
@@ -19,6 +20,7 @@ This oath is spoken by the incoming Sovereign Steward during succession.
 ## II. Signature
 
 Incoming Steward signs:
+
 - `merkle_root.txt`  
 - `hash_manifest.json`  
 - `epoch_ledger.json`  

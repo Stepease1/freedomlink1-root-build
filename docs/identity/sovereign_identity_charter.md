@@ -1,4 +1,5 @@
 # ✦ Sovereign Identity Charter  
+
 Freedomlink1 Sovereign Institution • Declaration of Identity
 
 The Sovereign Identity Charter defines the identity, symbolism, mission, lineage origin, and constitutional mandate of Freedomlink1.  
@@ -23,15 +24,19 @@ Freedomlink1 is a lineage‑anchored governance organism with multi‑root sover
 Freedomlink1’s sovereign identity is represented through four symbolic elements:
 
 ### **1. Rootstone‑I Monogram**  
+
 Represents hardware sovereignty — the physical anchor of trust.
 
 ### **2. Institutional Seal**  
+
 Represents governance sovereignty — the authority of the institution.
 
 ### **3. Epoch Ribbon**  
+
 Represents temporal sovereignty — continuity across epochs.
 
 ### **4. Sovereign Identity Crest**  
+
 Represents institutional sovereignty — the unified symbol of all roots.
 
 Together, these symbols form the institution’s sovereign identity surface.
@@ -89,18 +94,23 @@ This mandate is enforced through the Sovereign Continuity Doctrine.
 Freedomlink1 operates under five sovereign principles:
 
 ### **1. Integrity**  
+
 All artifacts must remain immutable and lineage‑anchored.
 
 ### **2. Continuity**  
+
 Epochs must form an unbroken chain.
 
 ### **3. Sovereignty**  
+
 Governance must remain independent and tamper‑resistant.
 
 ### **4. Transparency**  
+
 Governance processes must be publicly documented.
 
 ### **5. Unity**  
+
 All roots and layers must remain synchronized.
 
 These principles define the institution’s ethos.

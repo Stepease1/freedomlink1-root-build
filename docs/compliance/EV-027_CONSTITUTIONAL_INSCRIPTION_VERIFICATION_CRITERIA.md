@@ -1,7 +1,7 @@
 # EV-027 Constitutional Inscription Verification Criteria
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Evidence ID | EV-027 |
 | Document ID | CIVO-2026-001 |
 | Version | 1.0 |
@@ -35,7 +35,7 @@ This standard applies to:
 **Question:** Who possessed authority to perform the inscription?
 
 | Required evidence | Status |
-|---|---|
+| --- | --- |
 | Authority instrument identified | NOT VERIFIED |
 | Authority scope identified | NOT VERIFIED |
 | Authority effective status verified | NOT VERIFIED |
@@ -48,7 +48,7 @@ This standard applies to:
 **Question:** Was the constitutional instrument validly ratified before inscription?
 
 | Required evidence | Status |
-|---|---|
+| --- | --- |
 | Ratification authority identified | NOT VERIFIED |
 | Ratification decision recorded | NOT VERIFIED |
 | Ratification evidence package completed | NOT VERIFIED |
@@ -62,7 +62,7 @@ This standard applies to:
 **Question:** What exact constitutional artifact was inscribed?
 
 | Required evidence | Status |
-|---|---|
+| --- | --- |
 | Document version identified | NOT VERIFIED |
 | Immutable reference recorded | NOT VERIFIED |
 | Commit reference recorded | NOT VERIFIED |
@@ -76,7 +76,7 @@ The exact artifact must be identifiable, and the inscription target must be immu
 **Question:** What authorized decision permitted inscription?
 
 | Required evidence | Status |
-|---|---|
+| --- | --- |
 | Decision record | NOT PROVIDED |
 | Authority reference | NOT PROVIDED |
 | Decision date | NOT PROVIDED |
@@ -90,7 +90,7 @@ The decision must be traceable to the exact inscription claim.
 **Question:** Were all required signatures executed?
 
 | Required evidence | Status |
-|---|---|
+| --- | --- |
 | Signer identity | NOT PROVIDED |
 | Authority role | NOT PROVIDED |
 | Signature date | NOT PROVIDED |
@@ -104,7 +104,7 @@ A signed Git commit alone does not satisfy constitutional inscription requiremen
 **Question:** Did a verified inscription event occur?
 
 | Required evidence | Status |
-|---|---|
+| --- | --- |
 | Inscription record | NOT PROVIDED |
 | Inscription date | NOT PROVIDED |
 | Responsible authority | NOT PROVIDED |
@@ -118,7 +118,7 @@ Examples include a governance ledger entry, constitutional archive record, or de
 **Question:** Was the inscription entered into the designated canonical record?
 
 | Required evidence | Status |
-|---|---|
+| --- | --- |
 | Canonical record identified | NOT VERIFIED |
 | Inscription recorded | NOT VERIFIED |
 | Record integrity verified | NOT VERIFIED |
@@ -131,7 +131,7 @@ Examples include a governance ledger entry, constitutional archive record, or de
 **Question:** Can the inscription claim be independently verified?
 
 | Required evidence | Status |
-|---|---|
+| --- | --- |
 | Reproducible references | NOT PROVIDED |
 | Review artifacts | NOT PROVIDED |
 | Verification records | NOT PROVIDED |
@@ -142,7 +142,7 @@ If an inscription cannot be independently reviewed, verification remains incompl
 ## Evidence Sufficiency Matrix
 
 | Category | Minimum status |
-|---|---|
+| --- | --- |
 | Authority Verification | VERIFIED |
 | Ratification Verification | VERIFIED |
 | Artifact Integrity Verification | VERIFIED |
@@ -157,7 +157,7 @@ All categories must achieve **VERIFIED** status before a constitutional inscript
 ## Verification Outcomes
 
 | Outcome | Requirements |
-|---|---|
+| --- | --- |
 | VERIFIED INSCRIPTION | All verification categories pass |
 | PARTIALLY VERIFIED | Evidence exists but one or more categories remain unresolved |
 | NOT VERIFIED | Insufficient evidence exists to support the inscription claim |
@@ -168,7 +168,7 @@ All categories must achieve **VERIFIED** status before a constitutional inscript
 As of Epoch 7 Constitutional Formation:
 
 | Assessment | Result |
-|---|---|
+| --- | --- |
 | Constitutional Inscription | **NOT VERIFIED** |
 | Canonical Constitutional Status | **NOT VERIFIED** |
 | Applicable Verification Outcome | **NO INSCRIPTION RECORD FOUND** |

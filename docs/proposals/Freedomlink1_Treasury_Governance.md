@@ -1,4 +1,5 @@
 # 🪙 Freedomlink1 Crypto‑Treasury Governance Specification
+
 Treasury Rules for the Freedomlink1 Sovereign Purpose Trust
 EIN 92‑1026132 (Nonprofit Grantor)
 

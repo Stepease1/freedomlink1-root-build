@@ -7,6 +7,7 @@
 ## Overview
 
 This registry documents all devices involved in:
+
 - Cryptographic key generation
 - Document signing
 - Ceremony participation
@@ -16,18 +17,21 @@ This registry documents all devices involved in:
 ## Device Classification
 
 ### Tier 1: Critical
+
 - Used for root key operations
 - Must be air-gapped when possible
 - Full audit trail required
 - Approved by Council
 
 ### Tier 2: Primary
+
 - Used for contributor signing
 - Standard security requirements
 - Logged for all operations
 - User responsibility
 
 ### Tier 3: Verification
+
 - Used for reading/verifying only
 - Limited audit requirements
 - Community accessible
@@ -71,7 +75,7 @@ verification: [signature of registry maintainer]
 ## Key-Device Mappings
 
 | Device ID | Key ID | Purpose | Status |
-|-----------|--------|---------|--------|
+| ----------- | -------- | --------- | -------- |
 | GEN-001 | ROOT-2026 | Root signing | Active |
 | GEN-002 | COUNCIL-2026 | Amendment approval | Active |
 
@@ -89,6 +93,7 @@ When a device is no longer used:
 ## Security Requirements
 
 ### Tier 1 Devices
+
 - Air-gapped or minimal connectivity
 - Full-disk encryption
 - Multi-factor authentication
@@ -97,6 +102,7 @@ When a device is no longer used:
 - No internet access during key operations
 
 ### Tier 2 Devices
+
 - Standard OS hardening
 - Full-disk encryption
 - Strong authentication
@@ -105,6 +111,7 @@ When a device is no longer used:
 - Antivirus/malware scanning
 
 ### Tier 3 Devices
+
 - Standard security practices
 - Read-only access
 - No signing operations
@@ -113,6 +120,7 @@ When a device is no longer used:
 ## Audit Trails
 
 All Tier 1 and 2 devices maintain:
+
 - Operation logs
 - Access records
 - Key usage logs
@@ -135,6 +143,7 @@ If a device is compromised:
 ## Certification
 
 This registry is:
+
 - Maintained by Registry Administrator
 - Signed by Root Authority (monthly)
 - Blockchain anchored (quarterly)

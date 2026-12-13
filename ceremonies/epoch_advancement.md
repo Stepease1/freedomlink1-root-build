@@ -1,4 +1,5 @@
 # Epoch Advancement Ceremony
+
 ## Freedomlink1 — Genesis Epoch
 
 This ceremony governs the formal advancement from one epoch to the next.
@@ -14,6 +15,7 @@ This ceremony governs the formal advancement from one epoch to the next.
 ## II. Presentation of the Current Epoch
 
 Custodian presents:
+
 - Current epoch number  
 - Modules activated  
 - POCs graduated  
@@ -25,6 +27,7 @@ Custodian presents:
 ## III. Verification
 
 Steward confirms:
+
 - Lineage integrity  
 - Module verification  
 - POC verification  
@@ -39,7 +42,8 @@ Steward declares:
 > “The lineage is ready. We advance from Epoch N to Epoch N+1.”
 
 Custodians run:
-```
+
+```text
 python3 scripts/advance_epoch.py
 ```
 
@@ -48,6 +52,7 @@ python3 scripts/advance_epoch.py
 ## V. Sovereign Signature
 
 Steward signs:
+
 - new epoch ledger  
 - new Merkle root  
 - new hash manifest  
@@ -57,7 +62,8 @@ Steward signs:
 ## VI. Log Advancement
 
 Custodians record:
-```
+
+```text
 python3 scripts/update_logbook.py "Epoch Advanced to N+1"
 ```
 

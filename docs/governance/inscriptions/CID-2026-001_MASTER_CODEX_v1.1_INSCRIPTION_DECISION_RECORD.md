@@ -1,7 +1,7 @@
 # CID-2026-001 — Master Codex v1.1 Inscription Decision Record
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Classification | Repository-Scoped Governance Decision Record |
 | Record status | Review complete within stated scope |
 | Disposition | **DEFERRED** — no inscription authorized |
@@ -15,7 +15,7 @@
 ## Decision Summary
 
 | Stage | Repository-evidenced status |
-|---|---|
+| --- | --- |
 | Review | CR-2026-001 records a reported conditional review outcome; reviewer authority, attestation, and condition closure are not independently verified |
 | Release | RL-2026-001 technical review is complete; its formal release approval remains pending |
 | Epoch seal | `SEAL-E7-001` text payload is signed and locally verified; separate Epoch 7 advancement-seal JSON metadata remains pending |
@@ -29,7 +29,7 @@
 The source artifact reviewed is [Master Codex v1.1](../../codex/FREEDOMLINK1_MASTER_CODEX_v1.1.md).
 
 | Identity field | Repository-scoped value |
-|---|---|
+| --- | --- |
 | Source path | `docs/codex/FREEDOMLINK1_MASTER_CODEX_v1.1.md` |
 | Source revision reviewed | Commit `e8087f3c0ecd420aa675c2f009b976a236e8fc64` |
 | SHA-256 of source file at review | `7D143036903CA8F2E7D27939ABEF6535A6086D6B7146EDE403F13DEB81AB9D87` |
@@ -59,7 +59,7 @@ No external authority instruments, signed decision minutes, vote or quorum evide
 This assessment uses the eight verification categories in EV-027. The table evaluates evidence available for the proposed inscription; it does not claim that an inscription event occurred.
 
 | EV-027 category | Repository-scoped finding | Hold / evidence required |
-|---|---|---|
+| --- | --- | --- |
 | **I-1 — Authority Verification** | **NOT VERIFIED.** EV-025 reports authority not yet established; EV-031 does not establish an effective, applicable authority source or inscription scope. | Identify the governing authority instrument and verify its adoption, effective status, scope, and applicability to this exact inscription. |
 | **I-2 — Ratification Verification** | **NOT VERIFIED.** EV-026 remains pending and states ratification is not established. | Provide the ratification authority, completed decision and procedure evidence, required signatures, and a completed verification report—or cite verified authority showing ratification is not required. |
 | **I-3 — Artifact Integrity Verification** | **PARTIAL for source identification only.** A repository source, review commit, and local SHA-256 are recorded above. No approved final inscription target or canonical destination is evidenced. | Establish the exact approved final text, immutable reference, commit, hash, and preservation location; tie approval and ratification to that exact artifact. |
@@ -98,9 +98,9 @@ Resolving these holds permits a new authorized review; it does not automatically
 
 After any future authorized inscription, separately satisfy the post-execution evidence gates:
 
-7. **Inscription event (I-6):** Record the event, date, responsible authority, destination, and resulting reference.
-8. **Canonical record (I-7):** Verify the entry, integrity, exact artifact hash, and lineage in the designated canonical record.
-9. **Independent verification (I-8):** Preserve reproducible references and an independent reviewer’s results across all EV-027 categories.
+1. **Inscription event (I-6):** Record the event, date, responsible authority, destination, and resulting reference.
+2. **Canonical record (I-7):** Verify the entry, integrity, exact artifact hash, and lineage in the designated canonical record.
+3. **Independent verification (I-8):** Preserve reproducible references and an independent reviewer’s results across all EV-027 categories.
 
 ## Status and Limitations
 

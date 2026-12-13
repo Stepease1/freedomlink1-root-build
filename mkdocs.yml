@@ -7,9 +7,18 @@ exclude_docs: README.md
 theme:
   name: material
   palette:
+    - scheme: default
+      primary: black
+      accent: white
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
     - scheme: slate
       primary: black
       accent: white
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
   features:
     - navigation.tabs
     - navigation.sections
@@ -79,6 +88,7 @@ nav:
       - Verification-Phase Roadmap: compliance/CONSTITUTIONAL_VERIFICATION_PHASE_ROADMAP.md
       - EV-031 Authority Source Verification Package: compliance/EV-031_AUTHORITY_SOURCE_VERIFICATION_PACKAGE.md
       - EV-031-001 Authority Candidate Review — Governance Charter: compliance/EV-031_AUTHORITY_CANDIDATE_REVIEW_001.md
+      - EV-035 Approval Authority Evidence Docket: compliance/EV-035_APPROVAL_AUTHORITY_EVIDENCE_DOCKET.md
       - SOC 2 Readiness Checklist: soc2-readiness-checklist.md
   - Operations:
       - Operational Validation Guide: operations/freedomlink1_operational_validation_guide_v2.md

@@ -1,4 +1,5 @@
 # Treasury Subsystem — Continuity Index
+
 **Freedomlink1 Unified Layer — Constitutional Continuity Registry**  
 **Epoch:** 6
 **Subsystem:** Treasury
@@ -8,6 +9,7 @@
 **Fingerprint:** `9C607FCB9EB4901C3F8A074B2C5599A6E7720198`
 
 ## **1. Purpose**
+
 This index binds the Treasury Subsystem Seal and Explorer Entry into a recorded Epoch 6 lineage chain. It prepares an epoch transition, aligns continuity surfaces, records continuity events, and acknowledges lineage anchors.
 
 ## **2. Lineage Chain**
@@ -18,11 +20,13 @@ This index binds the Treasury Subsystem Seal and Explorer Entry into a recorded 
 | Treasury Explorer Entry | `aa8bd6a` | Good signature from the listed key | Applied |
 
 ## **3. Continuity Rules**
+
 The Treasury Seal declares Epoch 6 continuity and requires a Unified Layer Charter reference. Treasury governance records for this epoch retain traceable lineage through the Seal and Explorer commits.
 
 For this entry, **Epoch 6** means the governance period declared by the Epoch 6 Seal. Economic continuity alignment records the declared economic configuration under treasury governance policy; it does not establish transaction execution, wallet balances, or approval evidence.
 
 ## **4. Sovereign Verification**
+
 Both commits pass local GPG signature verification with:
 
 - **Primary Key:** RSA-4096

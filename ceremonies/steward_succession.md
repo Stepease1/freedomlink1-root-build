@@ -1,4 +1,5 @@
 # Sovereign Steward Succession Ceremony
+
 ## Freedomlink1 — Genesis Epoch
 
 This ceremony governs the transfer of sovereign stewardship from one steward to another.
@@ -14,6 +15,7 @@ This ceremony governs the transfer of sovereign stewardship from one steward to 
 ## II. Presentation of the Incoming Steward
 
 Custodian presents:
+
 - Identity  
 - Credentials  
 - Steward lineage  
@@ -37,6 +39,7 @@ Incoming steward declares:
 > “I accept stewardship and pledge to uphold the sovereignty of the lineage.”
 
 They sign:
+
 - `merkle_root.txt`  
 - `hash_manifest.json`  
 - `epoch_ledger.json`  
@@ -46,6 +49,7 @@ They sign:
 ## V. Registry Update
 
 Custodians update:
+
 - `steward_registry.json`  
 - `artifacts/omni_proof_master.json`  
 - `lineage/governance_logbook.json`  

@@ -1,7 +1,7 @@
 # EV-026 Constitutional Ratification Evidence Package
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Evidence ID | EV-026 |
 | Document ID | CREP-2026-001 |
 | Version | 1.0 |
@@ -21,7 +21,7 @@
 All items remain pending until supported by evidence. Add a precise reference, such as a document location plus version and hash, signed record, meeting minutes, or verifiable transaction. A checkbox indicates that evidence has been submitted for review, not that it has been accepted or verified.
 
 | Required item | Submitted | Evidence reference | Verification status / reviewer notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Authority Instrument | [ ] | NOT PROVIDED | PENDING |
 | Decision Record | [ ] | NOT PROVIDED | PENDING |
 | Voting Evidence | [ ] | NOT PROVIDED | PENDING |
@@ -86,7 +86,7 @@ Provide a completed report that evaluates the submitted evidence against the app
 ## Package Assessment
 
 | Assessment | Initial status |
-|---|---|
+| --- | --- |
 | Package status | **PENDING** |
 | Evidence sufficiency | **INCOMPLETE** |
 | Ratification | **NOT ESTABLISHED** |

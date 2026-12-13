@@ -1,4 +1,5 @@
 # Epoch 4 Advancement Criteria  
+
 Freedomlink1 — Sovereign Digital Institution  
 **Ascension Epoch Advancement Specification**
 
@@ -34,6 +35,7 @@ Epoch 4 may advance when:
 ## 3. Continuity Requirements
 
 Advancement must:
+
 - preserve lineage integrity  
 - maintain ascension stability  
 - uphold sovereign authority  

@@ -1,7 +1,7 @@
 # Proposed Canonical Authority Order
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Version | 1.0 candidate |
 | Status | Proposed; not active |
 | Authority | Pending constitutional approval |

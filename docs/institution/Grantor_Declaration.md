@@ -1,4 +1,5 @@
 # 🧾 Grantor Trust Declaration
+
 Binding the Trust to EIN 92‑1026132
 
 ## I. DECLARATION

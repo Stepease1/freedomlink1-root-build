@@ -11,21 +11,25 @@ The POC Governance Suite is treated as a governed initiative evolving through th
 ## Progression Stages
 
 ### 1. Initiation
+
 - The POC concept is formalized in public documentation
 - Initial mapping connects the work to governance and lineage structures
 - Documentation is published for review
 
 ### 2. Activation
+
 - The POC is activated through the formal ceremony documented in [docs/poc-activation-ceremony.md](poc-activation-ceremony.md)
 - Review criteria are defined through [governance/poc-governance-rubric.md](https://github.com/Stepease1/freedomlink1-root-build/blob/main/governance/poc-governance-rubric.md)
 - The suite is linked into the documentation index and governance framework
 
 ### 3. Evaluation
+
 - The POC is assessed for governance fit, completeness, and lineage traceability
 - Any gaps are addressed through amendments or supplementary documentation
 - Evidence remains public and auditable
 
 ### 4. Transition
+
 - The POC can be carried forward into later epochs as a mature governance practice or archived as a historical milestone
 - Its status remains visible in the governance record
 

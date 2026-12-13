@@ -6,6 +6,7 @@
 ## Lineage Purpose
 
 Lineage documentation maintains complete transparency and accountability by recording:
+
 - All contributors and their roles
 - All hardware used in operations
 - Temporal markers and epochs
@@ -14,7 +15,9 @@ Lineage documentation maintains complete transparency and accountability by reco
 ## Core Lineage Documents
 
 ### 1. Contributor Registry (`lineage/contributor-registry.md`)
+
 Permanent record of all project participants:
+
 - Contributor names and roles
 - Contribution types and areas
 - Verification details (GitHub, PGP keys)
@@ -23,13 +26,16 @@ Permanent record of all project participants:
 - IP rights declarations
 
 **Rights & Responsibilities**:
+
 - Permanent attribution
 - IP ownership of contributions
 - Governance participation
 - Charter compliance
 
 ### 2. Device Registry (`lineage/device-registry.md`)
+
 Tracking of all hardware involved in cryptographic operations:
+
 - Device identification
 - Owner information
 - Tier classification (Critical, Primary, Verification)
@@ -38,12 +44,15 @@ Tracking of all hardware involved in cryptographic operations:
 - Security requirements
 
 **Three Tiers**:
+
 - **Tier 1**: Critical (air-gapped, high security)
 - **Tier 2**: Primary (contributor devices)
 - **Tier 3**: Verification (read-only, community accessible)
 
 ### 3. Epoch Ledger (`lineage/epoch-ledger.md`)
+
 Temporal markers and governance periods:
+
 - Epoch definitions and dates
 - Root hashes at epoch boundaries
 - Blockchain anchors
@@ -54,7 +63,9 @@ Temporal markers and governance periods:
 **Current Epoch**: Epoch 7 — Ascension (see `lineage/epoch-ledger.md` and `lineage/epoch_ledger.json`)
 
 ### 4. Ceremonies Log (`lineage/ceremonies.md`)
+
 Formal governance and cryptographic events:
+
 - Ceremony identification and dates
 - Participants and witnesses
 - Actions taken
@@ -63,6 +74,7 @@ Formal governance and cryptographic events:
 - Cryptographic verification
 
 **Ceremony Types**:
+
 - Governance ceremonies (charter, amendments)
 - Technical ceremonies (signing, hashing)
 - Milestone ceremonies (epoch transitions)
@@ -73,6 +85,7 @@ Formal governance and cryptographic events:
 ### Contributors
 
 Every contributor:
+
 - Has unique identity
 - Is permanently recorded
 - Retains IP rights
@@ -80,11 +93,13 @@ Every contributor:
 - Cannot be removed from history
 
 **Current Contributors**:
+
 - FreedomLink1 Collective (Root Authority, Founder)
 
 ### Devices
 
 Every device involved:
+
 - Is registered with specifications
 - Has security tier assigned
 - Is tracked through lifecycle
@@ -92,12 +107,14 @@ Every device involved:
 - Has usage logged
 
 **Current Devices**:
+
 - GEN-001: Secure Hardware Module (Tier 1)
 - GEN-002: Repository Server (Tier 2)
 
 ### Epochs
 
 Each governance period:
+
 - Has defined dates
 - Produces root hash
 - Is anchored to blockchain
@@ -105,6 +122,7 @@ Each governance period:
 - Is permanently archived
 
 **Epoch Structure**:
+
 - Genesis (2026-07-02 - 2026-12-31)
 - Growth (2027-01-01 - 2027-06-30)
 - Optimization (2027-07-01 - 2027-12-31)
@@ -112,6 +130,7 @@ Each governance period:
 ### Ceremonies
 
 Each formal event:
+
 - Is formally documented
 - Includes all participants
 - Records all actions
@@ -119,12 +138,14 @@ Each formal event:
 - Is blockchain anchored
 
 **Genesis Ceremonies**:
+
 - Genesis Ratification (2026-07-02)
 - Repository Creation (2026-07-02)
 
 ## Lineage Access
 
 ### Public Information
+
 - All contributor names and roles
 - Device types and tiers
 - Ceremony dates and types
@@ -132,6 +153,7 @@ Each formal event:
 - Governance actions
 
 ### Restricted Information
+
 - Private keys (never recorded)
 - Sensitive device locations
 - Personal information beyond registry
@@ -140,6 +162,7 @@ Each formal event:
 ## Lineage Verification
 
 All lineage records are:
+
 - Signed by authorized parties
 - Timestamped by authorities
 - Blockchain anchored
@@ -150,6 +173,7 @@ All lineage records are:
 ## Lineage Updates
 
 ### Adding Contributor
+
 1. Self-registration or nomination
 2. Council verification
 3. Ceremony recording
@@ -157,6 +181,7 @@ All lineage records are:
 5. Blockchain anchor
 
 ### Adding Device
+
 1. Device acquired
 2. Specifications documented
 3. Keys generated/registered
@@ -164,6 +189,7 @@ All lineage records are:
 5. Log initiated
 
 ### Recording Ceremony
+
 1. Formal event held
 2. Actions documented
 3. Participants sign
@@ -173,6 +199,7 @@ All lineage records are:
 ## Immutability Policy
 
 ### Cannot Change
+
 - Past contributor entries
 - Device registration dates
 - Ceremony records
@@ -180,6 +207,7 @@ All lineage records are:
 - Historical hashes
 
 ### Can Correct/Amend
+
 - Errors (via amendment ceremony)
 - Add missing information
 - Update status (active/inactive)
@@ -189,6 +217,7 @@ All lineage records are:
 ## Lineage Statistics
 
 ### Genesis Period
+
 - Active contributors: 1+
 - Registered devices: 2
 - Completed ceremonies: 2+
@@ -199,6 +228,7 @@ All lineage records are:
 ## Archive and Preservation
 
 Lineage records are:
+
 - Stored in git repository
 - Backed up to distributed storage
 - Anchored to blockchain
@@ -217,12 +247,14 @@ Lineage records are:
 ## Future Lineage
 
 ### Q3 2026
+
 - First external contributors added
 - New devices registered
 - First amendment ceremony
 - Community auditor appointments
 
 ### Q4 2026
+
 - Epoch conclusion ceremony
 - Genesis seal finalized
 - Annual lineage report
@@ -231,6 +263,7 @@ Lineage records are:
 ## Contributing to Lineage
 
 To be recognized in lineage:
+
 1. Make contribution to project
 2. Sign contributor agreement
 3. Get added to registry

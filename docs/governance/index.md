@@ -1,4 +1,5 @@
-# ✦ Public Governance Index  
+# ✦ Public Governance Index
+
 Freedomlink1 Sovereign Institution • Governance Index Layer
 
 The Public Governance Index provides a unified, structured listing of all sovereign governance artifacts, institutional layers, constitutional documents, lineage anchors, and public‑facing governance surfaces.
@@ -138,6 +139,7 @@ It is the master index of Freedomlink1.
 - [Authority Provenance Record](authority_provenance_record.md) (proposed audit artifact; no authority conferred)
 - [Constitutional Verification Checklist](constitutional_verification_checklist.md) (proposed; not reviewed)
 - [EV-025 Constitutional Authority Verification Report](../compliance/EV-025_CONSTITUTIONAL_AUTHORITY_VERIFICATION_REPORT.md) (preliminary; partially verified within repository-review scope)
+- [EV-035 Approval Authority Evidence Docket](../compliance/EV-035_APPROVAL_AUTHORITY_EVIDENCE_DOCKET.md) (open; authority evidence and independent review unresolved)
 - [EV-026 Constitutional Ratification Evidence Package](../compliance/EV-026_CONSTITUTIONAL_RATIFICATION_EVIDENCE_PACKAGE.md) (pending; evidence incomplete; ratification not established)
 - [Epoch 7 Constitutional Formation Milestone](epochs/EPOCH_7_CONSTITUTIONAL_FORMATION_MILESTONE.md) (informational repository milestone; no authority conferred)
 

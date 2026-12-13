@@ -1,4 +1,5 @@
 # Epoch 4 Sovereign Elevation Protocol  
+
 Freedomlink1 — Sovereign Digital Institution  
 **Ascension Epoch Elevation Procedure**
 
@@ -9,6 +10,7 @@ This protocol defines the procedures for elevating institutional authority durin
 ## 1. Elevation Conditions
 
 Elevation may occur when:
+
 - Epoch 4 modules are active  
 - ascension doctrine is published  
 - sentinel ascension directive is validated  

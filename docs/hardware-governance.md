@@ -1,4 +1,5 @@
 # Rootstone-I Hardware Governance
+
 **Freedomlink1 - Epoch 3 Expansion**
 
 Rootstone-I is the hardware sovereignty anchor of Freedomlink1.  
@@ -7,12 +8,14 @@ It provides a cryptographically verifiable identity layer rooted in physical har
 ---
 
 ## Purpose
+
 Rootstone-I establishes the hardware root of trust for Freedomlink1's governance stack.  
 It binds physical identity, cryptographic signatures, and institutional lineage into a single sovereign artifact.
 
 ---
 
 ## Artifact
+
 **Rootstone-I Identity Embed:**  
 [artifacts/rootstone-identity.json](https://github.com/Stepease1/freedomlink1-root-build/blob/main/artifacts/rootstone-identity.json)
 
@@ -27,6 +30,7 @@ This embed contains:
 ---
 
 ## Role in Governance
+
 Rootstone-I serves as the **hardware root** in Freedomlink1's tri-root system:
 
 1. **Identity Root** - Creator Seal  
@@ -39,6 +43,7 @@ Together, these form the foundation of Epoch 3.
 ---
 
 ## Verification
+
 Rootstone-I is validated using:
 
 - RSA-4096 signature verification  
@@ -53,6 +58,7 @@ Verification code:
 ---
 
 ## Epoch 3 Integration
+
 Rootstone-I was published as part of the **Epoch 3 Expansion Release**, completing the governance foundation and enabling:
 
 - Autonomous module activation  
@@ -66,6 +72,7 @@ See milestone entry:
 ---
 
 ## Sovereign Significance
+
 Rootstone-I ensures:
 
 - Hardware-level authenticity  
@@ -79,5 +86,6 @@ Freedomlink1's governance is now anchored in both cryptographic and physical ide
 ---
 
 ## Closing
+
 Rootstone-I is the hardware heart of Freedomlink1.  
 With its publication in Epoch 3, the institution enters the Expansion Epoch with a complete, sovereign foundation.

@@ -3,7 +3,7 @@
 ## Version 1.0 — Constitutional Candidate
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Classification | Proposed Constitutional Root Instrument |
 | Status | Candidate; not ratified, signed, or inscribed |
 | Authority | Pending verification of the ratification authority |

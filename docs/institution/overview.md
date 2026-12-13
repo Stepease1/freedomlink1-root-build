@@ -1,4 +1,5 @@
 # ✦ Freedomlink1 Institutional Suite Overview  
+
 Sovereign Digital Institution • Legal Governance Layer
 
 The Institutional Suite is the legal foundation of Freedomlink1.  
@@ -27,18 +28,22 @@ It is the legal backbone of Freedomlink1 and the root of all governance authorit
 The Suite consists of four sovereign documents:
 
 ### **1. Sovereign Purpose Trust Charter**  
+
 Defines the institution’s purpose, mission, and sovereign identity.  
 Establishes the trust structure and the legal foundation of Freedomlink1.
 
 ### **2. Grantor Trust Declaration (EIN 92‑1026132)**  
+
 Formally declares the trust, its grantor, and its sovereign intent.  
 Anchors the institution to a recognized legal identity.
 
 ### **3. Agency Charter**  
+
 Defines the operational arm of the institution.  
 Specifies agency authority, governance responsibilities, and institutional powers.
 
 ### **4. Treasury Governance Specification**  
+
 Establishes sovereign treasury rules, PPTF integration, and financial continuity.  
 Defines how economic governance aligns with lineage and codex rules.
 
@@ -81,6 +86,7 @@ It is the cryptographic fingerprint of the Suite.
 The Institutional Suite is anchored in:
 
 ### **Epoch 5 — Institutional Epoch**  
+
 This epoch marks the formal recognition of the Suite as a sovereign artifact.  
 It includes:
 

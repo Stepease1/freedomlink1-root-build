@@ -11,18 +11,23 @@ We, the members of the FreedomLink1 community, do establish this Charter as the 
 ## Article I: Principles
 
 ### 1.1 Transparency
+
 All governance processes, records, and decisions shall be publicly documented and cryptographically verifiable.
 
 ### 1.2 Decentralization
+
 No single entity holds exclusive authority. Power derives from community consensus documented in formal procedures.
 
 ### 1.3 Immutability
+
 Once enacted, governance records become permanent and tamper-evident through cryptographic anchoring.
 
 ### 1.4 Accountability
+
 All contributors are identified and credited in permanent registries. Actions are traced to their originators.
 
 ### 1.5 Consensus
+
 Major decisions require documented agreement through established supermajority procedures.
 
 ## Article II: Governance Structure
@@ -48,6 +53,7 @@ See `governance/amendment-protocol.md` for detailed amendment processes.
 ## Article III: Rights and Responsibilities
 
 ### 3.1 Contributor Rights
+
 - Access to all governance documents and decisions
 - Voice in consensus processes
 - Permanent attribution and recognition
@@ -55,6 +61,7 @@ See `governance/amendment-protocol.md` for detailed amendment processes.
 - IP protection for contributions
 
 ### 3.2 Contributor Responsibilities
+
 - Adherence to governance charter
 - Good faith participation
 - Compliance with cryptographic standards
@@ -68,6 +75,7 @@ See `governance/permissions-matrix.md` for complete authorization matrix.
 ## Article V: Dispute Resolution
 
 See `governance/oversight-appeals-sanctions.md` for procedures including:
+
 - Appeal processes
 - Sanction procedures
 - Arbitration mechanisms

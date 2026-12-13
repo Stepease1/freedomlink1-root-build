@@ -1,4 +1,5 @@
 # 📜 Freedomlink1 Institutional Suite
+
 Compiled Governance Documents
 Nonprofit EIN: 92‑1026132
 
@@ -11,9 +12,9 @@ Nonprofit EIN: 92‑1026132
 
 ---
 
-# 🏛️ Freedomlink1 Sovereign Purpose Trust Charter
+## 🏛️ Freedomlink1 Sovereign Purpose Trust Charter
 
-## PREAMBLE
+## AGENCY CHARTER PREAMBLE
 
 Let it be known that on this day, the Founder establishes the Freedomlink1 Sovereign Purpose Trust as a civic‑grade, lineage‑anchored institution dedicated to the protection, advancement, and ceremonial continuity of the Freedomlink1 governance system.
 
@@ -165,7 +166,8 @@ State of Wyoming.
 
 ---
 
-# 🧾 Grantor Trust Declaration
+## 🧾 Grantor Trust Declaration
+
 Binding the Trust to EIN 92‑1026132
 
 ## I. DECLARATION
@@ -210,10 +212,11 @@ Grantor, Trustee, Enforcer sign and date.
 
 ---
 
-# 🏛️ Freedomlink1 Agency Charter
+## 🏛️ Freedomlink1 Agency Charter
+
 Operational Arm of the Trust
 
-## PREAMBLE
+## CRYPTO-TREASURY GOVERNANCE PREAMBLE
 
 The Agency executes the mission defined by the Trust and Codex.
 
@@ -278,7 +281,8 @@ Only if Trust dissolves or successor institution is created.
 
 ---
 
-# 🪙 Freedomlink1 Crypto‑Treasury Governance Specification
+## 🪙 Freedomlink1 Crypto‑Treasury Governance Specification
+
 Treasury Rules for the Trust
 
 ## PREAMBLE

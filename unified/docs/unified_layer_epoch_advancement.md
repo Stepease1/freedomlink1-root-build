@@ -1,4 +1,5 @@
 # ✦ Unified Layer Epoch Advancement Document
+
 Freedomlink1 Unified Layer • Temporal Governance Charter
 
 The Unified Layer Epoch Advancement Document describes how epoch transitions relate to Freedomlink1 governance, lineage, identity, hardware trust, economic continuity, and Unified Layer metadata.
@@ -20,7 +21,7 @@ Epochs define institutional time. Advancement is a governed action whose authori
 
 ---
 
-# ✦ Purpose of Epoch Advancement
+## ✦ Purpose of Epoch Advancement
 
 Epoch advancement serves four institutional purposes:
 
@@ -37,7 +38,7 @@ Epoch advancement is not automatic. It requires governance action and the record
 
 ---
 
-# ✦ Epoch Advancement Conditions
+## ✦ Epoch Advancement Conditions
 
 The following Unified Layer reviews complement, and do not replace, the preconditions in the [Epoch Advancement Protocol](../../governance/epoch_advancement_protocol.md).
 
@@ -69,7 +70,7 @@ These reviews provide evidence for a governance decision; they do not independen
 
 ---
 
-# ✦ Epoch Advancement Flow
+## ✦ Epoch Advancement Flow
 
 The following is a cross-layer responsibility model, not an assertion that these systems currently execute an automated transition:
 
@@ -84,7 +85,7 @@ The [Epoch Advancement Protocol](../../governance/epoch_advancement_protocol.md)
 
 ---
 
-# ✦ Epoch Advancement Verification
+## ✦ Epoch Advancement Verification
 
 Cross-layer evidence should be reviewed with these limits in mind:
 
@@ -114,7 +115,7 @@ Review binding metadata, the latest local drift report, integrity documentation,
 
 ---
 
-# ✦ Epoch Advancement Record
+## ✦ Epoch Advancement Record
 
 The governance protocol identifies `lineage/epoch_ledger.json`, a valid sovereign signature, and a stable Merkle root as part of the advancement record. Follow that protocol for authoritative recording and signing.
 
@@ -130,7 +131,7 @@ These supporting documents are not substitutes for the authoritative lineage led
 
 ---
 
-# ✦ Epoch Advancement Constraints
+## ✦ Epoch Advancement Constraints
 
 Under the governance protocol and applicable rules, advancement should not proceed when required conditions are unmet, including:
 
@@ -144,7 +145,7 @@ The local drift detector reports metadata checks; it does not itself impose thes
 
 ---
 
-# ✦ Epoch Advancement Example (Conceptual)
+## ✦ Epoch Advancement Example (Conceptual)
 
 If governance considers advancing from Epoch 6 to Epoch 7, the transition would follow the governing protocol. As a conceptual cross-layer review, stewards would:
 
@@ -159,7 +160,7 @@ This example describes a process, not an assertion that Epoch 7 has been authori
 
 ---
 
-# ✦ Closing
+## ✦ Closing
 
 The Unified Layer Epoch Advancement Document describes how cross-layer metadata and documentation support epoch governance. The authoritative transition remains subject to the Epoch Advancement Protocol, its required evidence, and valid sovereign approval.
 

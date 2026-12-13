@@ -1,4 +1,5 @@
 # Rootstone-I Identity Tile  
+
 **Hardware Sovereignty Anchor — Freedomlink1**
 
 Rootstone-I is the hardware root of trust for Freedomlink1.  

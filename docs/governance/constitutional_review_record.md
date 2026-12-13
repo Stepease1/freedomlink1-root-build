@@ -56,7 +56,6 @@ Mark only areas actually examined:
 
 **Additional scope:**
 
-
 ## Evidence Registry
 
 ### Source Artifacts
@@ -121,13 +120,11 @@ For each assessment, record **Pass**, **Fail**, or **Not assessed**, with a summ
 
 **Summary and evidence:**
 
-
 ### Ledger Assessment
 
 **Result:**
 
 **Summary and evidence:**
-
 
 ### Epoch Assessment
 
@@ -137,13 +134,11 @@ For each assessment, record **Pass**, **Fail**, or **Not assessed**, with a summ
 
 **Summary and evidence:**
 
-
 ### Merkle Assessment
 
 **Result:**
 
 **Summary and evidence:**
-
 
 ### Governance Assessment
 
@@ -151,18 +146,15 @@ For each assessment, record **Pass**, **Fail**, or **Not assessed**, with a summ
 
 **Summary and evidence:**
 
-
 ### Publication Assessment
 
 **Result:**
 
 **Summary and evidence:**
 
-
 ## Review Summary
 
 **Executive summary:**
-
 
 ## Decision
 
@@ -175,7 +167,6 @@ Select one outcome only after the authorized decision process is complete:
 - [ ] No decision recorded
 
 **Decision rationale and authority reference:**
-
 
 ## Conditions for Approval
 
@@ -191,9 +182,7 @@ Complete only for **Deferred for revision**.
 
 **Required revisions:**
 
-
 **Required evidence or process before reconsideration:**
-
 
 ## Inscription Recommendation
 
@@ -207,9 +196,7 @@ Complete only after review and only where permitted by the applicable authority.
 
 **Recommended status after inscription:**
 
-
 **Basis and authority reference:**
-
 
 ## Constitutional Attestation
 
@@ -219,15 +206,11 @@ Complete and sign only after conducting the review. This template does not attes
 
 **Reviewer:**
 
-
 **Role and authority reference:**
-
 
 **Date:**
 
-
 **Signature reference and verification method:**
-
 
 ## Constitutional Record Entry
 

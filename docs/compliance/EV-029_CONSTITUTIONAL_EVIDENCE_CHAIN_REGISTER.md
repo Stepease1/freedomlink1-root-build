@@ -1,7 +1,7 @@
 # EV-029 Constitutional Evidence Chain Register
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Evidence ID | EV-029 |
 | Document ID | CECR-2026-001 |
 | Version | 1.0 |
@@ -40,7 +40,7 @@ EV-028 Canonical Authority Validation
 The chain expresses a recommended review dependency sequence:
 
 | Stage | Relationship to the evidence chain |
-|---|---|
+| --- | --- |
 | EV-031 | Collects and records candidate governing-source evidence for an actual authority question. |
 | EV-025 | Verifies the authority evidence currently available within the stated repository scope. |
 | EV-026 | Identifies evidence required for a future ratification finding. |
@@ -56,7 +56,7 @@ The arrows describe review dependencies, not completed findings. They do not imp
 ## Constitutional Evidence Register
 
 | ID | Artifact | Role | Dependency | Current status | Authority effect |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | EV-021 | [Constitutional Activation Package v1.0](../governance/FREEDOMLINK1_CONSTITUTION_v1.0.md) | Candidate constitution and proposed supporting templates | None conferred; requires EV-025 through EV-028 evidence | Candidate; not ratified, signed, or inscribed | None |
 | EV-022 | [Constitutional Decision Framework](../governance/constitutional_decision_framework.md) | Proposed evidence and decision criteria | Proposed authority instrument; requires independent adoption evidence | Proposed; not an approved authority instrument | None |
 | EV-023 | [Authority Provenance Record](../governance/authority_provenance_record.md) | Proposed authority audit template | Requires competent authority evidence | Proposed; review not completed | None |
@@ -73,7 +73,7 @@ The arrows describe review dependencies, not completed findings. They do not imp
 ## Dependency Matrix
 
 | Downstream question | EV-025 | EV-026 | EV-027 | EV-028 |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Authority evidence available in the reviewed scope | Assessed | May supply context | May supply context | May supply context |
 | Future ratification finding | Supplies authority context | Primary evidence package | Not satisfied by inscription criteria | Consumes completed findings |
 | Future inscription claim | Supplies authority context | Supplies ratification context | Primary verification standard | Consumes completed findings |
@@ -84,7 +84,7 @@ The matrix describes evidence relationships only. “Supplies context” or “P
 ## Current Chain Status
 
 | Chain stage | Status | Basis |
-|---|---|---|
+| --- | --- | --- |
 | EV-025 authority verification | PRELIMINARY; AUTHORITY NOT ESTABLISHED | Repository-scoped report identifies unresolved authority evidence |
 | EV-031 authority source verification | IN PROGRESS; INDEPENDENT REVIEW PENDING | Candidate sources are inventoried; authenticity, effectiveness, applicability, and external verification remain unresolved |
 | EV-026 ratification evidence | PENDING; INCOMPLETE | Required ratification evidence is not supplied or verified |
@@ -110,7 +110,7 @@ An evidence chain is complete only when:
 EV-029 records independence requirements so that the evidence chain does not treat a package owner or evidence custodian as an independent reviewer.
 
 | Criterion | Required evidence |
-|---|---|
+| --- | --- |
 | Organizational independence | The reviewer is not the evidence custodian, package owner, candidate source owner, or final decision-maker |
 | Financial independence | No direct compensation or benefit depends on a particular authority outcome |
 | Role independence | No appointment, selection, removal, or appeal relationship compromises the reviewer role |

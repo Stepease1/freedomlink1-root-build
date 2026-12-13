@@ -1,7 +1,7 @@
 # EV-025 Constitutional Authority Verification Report
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Evidence ID | EV-025 |
 | Document ID | CAVR-2026-001 |
 | Version | 1.0 |
@@ -21,7 +21,7 @@ This report assesses whether the constitutional authority claims associated with
 The repository contains a Constitution candidate, proposed verification frameworks, a proposed assembly resolution, and ratification, signature, and inscription templates. These establish the presence of governance documentation, but do not establish the authority or completed acts required for constitutional ratification, inscription, or canonical status.
 
 | Assessment | Result |
-|---|---|
+| --- | --- |
 | Current Constitutional Status | **CANDIDATE** |
 | Verification Outcome | **PARTIALLY VERIFIED** |
 | Authority Outcome | **NOT YET ESTABLISHED** |
@@ -52,7 +52,7 @@ The partial verification applies to the existence and stated status of the revie
 ## Evidence Reviewed
 
 | Reference | Artifact | Relevance and limitation |
-|---|---|---|
+| --- | --- | --- |
 | [Constitution v1.0 candidate](../governance/FREEDOMLINK1_CONSTITUTION_v1.0.md) | Proposed constitutional text | Candidate artifact; its presence does not establish approval or effect. |
 | [Authority Provenance Record](../governance/authority_provenance_record.md) | Proposed audit template | Records provenance questions; no completed authority determination is made by the template. |
 | [Constitutional Decision Framework](../governance/constitutional_decision_framework.md) | Proposed process framework | Does not establish its own authority or decision procedure. |
@@ -141,7 +141,7 @@ The partial verification applies to the existence and stated status of the revie
 ## Authority Verification Matrix
 
 | Authority action | Evidence status | Report finding |
-|---|---|---|
+| --- | --- | --- |
 | Constitutional review | NOT YET ESTABLISHED | No verified authority and completed review record for this Constitution were established. |
 | Constitutional decision | NO DECISION RECORDED | CAR-2026-001 remains a proposed resolution. |
 | Ratification | NOT YET ESTABLISHED | No verified ratification decision was established. |
@@ -153,7 +153,7 @@ The partial verification applies to the existence and stated status of the revie
 ## Constitutional Status Assessment
 
 | Status dimension | Outcome | Basis |
-|---|---|---|
+| --- | --- | --- |
 | Current Constitutional Status | **CANDIDATE** | Candidate text is present; no verified ratification or activation was established. |
 | Verification Outcome | **PARTIALLY VERIFIED** | Repository artifacts and their recorded statuses were reviewed; authority and completed constitutional acts remain unverified. |
 | Authority Outcome | **NOT YET ESTABLISHED** | No sufficient authority provenance was established within this review scope. |
@@ -187,7 +187,7 @@ This report records findings only within the repository-document review scope st
 ## Certification and Notice
 
 | Field | Entry |
-|---|---|
+| --- | --- |
 | Reviewer | NOT RECORDED |
 | Role and authority | NOT RECORDED |
 | Review date | 2026-12-06 |

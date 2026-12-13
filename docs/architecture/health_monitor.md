@@ -1,4 +1,5 @@
 # ✦ Institutional Health Monitor  
+
 Freedomlink1 Sovereign Institution • Systems Diagnostic Layer
 
 The Institutional Health Monitor provides a systems‑level diagnostic overview of Freedomlink1.  
@@ -26,7 +27,7 @@ Freedomlink1 is operating in a fully sovereign, multi‑root synchronized state.
 ## ✦ Root Health Overview
 
 | Sovereign Root | Status | Notes |
-|----------------|--------|-------|
+| ---------------- | -------- | ------- |
 | Identity Root | ✔ Healthy | Creator Seal & Crest validated |
 | Manuscript Root | ✔ Healthy | Codex bindings consistent |
 | Temporal Root | ✔ Recorded | Epoch 7 active in the canonical ledger; seal payload metadata remains pending |
@@ -41,7 +42,7 @@ All sovereign roots are stable and synchronized.
 ## ✦ Layer Health Overview
 
 | Governance Layer | Status | Notes |
-|------------------|--------|-------|
+| ------------------ | -------- | ------- |
 | Legal Layer | ✔ Stable | Institutional Suite aligned |
 | Manuscript Layer | ✔ Stable | Codex lineage verified |
 | Temporal Layer | ✔ Stable | Epoch anchors & seals validated |
@@ -122,7 +123,7 @@ Freedomlink1 maintains:
 ## ✦ Risk Assessment
 
 | Risk Category | Level | Notes |
-|---------------|-------|-------|
+| --------------- | ------- | ------- |
 | Identity Drift | Low | Strong identity anchors |
 | Codex Drift | Low | Manuscript lineage stable |
 | Temporal Drift | Low | Epoch chain validated |

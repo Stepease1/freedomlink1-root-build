@@ -1,4 +1,5 @@
 # ✦ Unified Layer Operational Handbook
+
 Freedomlink1 Unified Layer • Steward Operations Guide
 
 The Unified Layer Operational Handbook describes how stewards maintain, review, and extend the Freedomlink1 Unified Layer's local metadata and documentation. It covers sovereign asset records, institutional modules, continuity surfaces, verification tools, and temporal governance.
@@ -20,7 +21,7 @@ Stewards maintain coherence across governance, lineage, identity, hardware, econ
 
 ---
 
-# ✦ Steward Responsibilities
+## ✦ Steward Responsibilities
 
 Stewards are responsible for:
 
@@ -38,7 +39,7 @@ These are documentation and review responsibilities; they do not by themselves a
 
 ---
 
-# ✦ Operating the Drift Detector
+## ✦ Operating the Drift Detector
 
 The FL1-C drift detector compares local binding metadata with available lineage artifacts and selected declared consistency fields. It does not verify runtime behavior, deployments, external governance, treasury execution, identity registries, or hardware attestation.
 
@@ -62,7 +63,7 @@ The [Drift Dashboard](unified_layer_drift_dashboard.md) is a human-readable docu
 
 ---
 
-# ✦ Updating the Integrity Report
+## ✦ Updating the Integrity Report
 
 The local report is [unified_layer_integrity.md](unified_layer_integrity.md). Update it when its recorded evidence, verification scope, or referenced artifacts change. Keep declared configuration separate from checks actually performed, and state what remains unverified.
 
@@ -70,7 +71,7 @@ The report is not automatically updated by the drift detector. Do not describe i
 
 ---
 
-# ✦ Maintaining the Asset Registry
+## ✦ Maintaining the Asset Registry
 
 The [Asset Registry](asset_registry.md) indexes assets represented by local Unified Layer documentation and metadata. For a proposed new asset:
 
@@ -87,7 +88,7 @@ The current drift detector is specific to FL1-C; adding an asset to the registry
 
 ---
 
-# ✦ Maintaining the Module Registry
+## ✦ Maintaining the Module Registry
 
 The [Module Registry](module_registry.md) indexes modules represented in local metadata or documentation. To add a module:
 
@@ -101,7 +102,7 @@ Do not mark a module operational or verified solely because it appears in a bind
 
 ---
 
-# ✦ Preparing Epoch Advancement
+## ✦ Preparing Epoch Advancement
 
 Epoch transitions are governed by the [Epoch Advancement Protocol](../../governance/epoch_advancement_protocol.md) and summarized for cross-layer review in the [Epoch Advancement Document](unified_layer_epoch_advancement.md). Follow the governing protocol for required checks, authorization, the authoritative lineage record, signatures, and Merkle-root requirements.
 
@@ -111,7 +112,7 @@ After an authorized transition is recorded, review and update applicable Unified
 
 ---
 
-# ✦ Maintaining Continuity Surfaces
+## ✦ Maintaining Continuity Surfaces
 
 Continuity references include:
 
@@ -126,7 +127,7 @@ Review these documents when relevant metadata, assets, modules, or authorized ep
 
 ---
 
-# ✦ Adding Documentation
+## ✦ Adding Documentation
 
 When adding a Unified Layer document:
 
@@ -140,7 +141,7 @@ MkDocs does not need to be installed to edit documentation or perform manual lin
 
 ---
 
-# ✦ Steward Conduct
+## ✦ Steward Conduct
 
 Stewards should:
 
@@ -156,7 +157,7 @@ Stewardship requires both continuity and accurate representation of evidence.
 
 ---
 
-# ✦ Closing
+## ✦ Closing
 
 The Unified Layer Operational Handbook provides practical guidance for maintaining Freedomlink1's local integration metadata and documentation across governance, lineage, identity, hardware, economic, and Unified Layer concerns. It supports institutional coherence while preserving the distinction between documented claims and independently verified operation.
 

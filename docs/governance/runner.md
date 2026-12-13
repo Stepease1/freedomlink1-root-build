@@ -6,13 +6,13 @@ Quick commands
 
 - Run the Python runner:
 
-```
+```text
 python scripts/run_governance_checks.py
 ```
 
 - Run the shell runner (POSIX/bash):
 
-```
+```text
 bash scripts/run_governance_checks.sh
 ```
 
@@ -26,7 +26,7 @@ VS Code `tasks.json` (recommended)
 
 Use the following `tasks.json` content to bind a build task that runs the project's smoke tests and governance pytest suite:
 
-```
+```text
 {
   "version": "2.0.0",
   "tasks": [

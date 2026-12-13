@@ -1,7 +1,7 @@
 # Constitutional Approval Attestation Template
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Classification | Governance Record Template |
 | Status | Template — no approval or verification is attested |
 | Authority | To be established by a valid, applicable governing instrument |
@@ -18,7 +18,7 @@ This record documents approval only. It does not perform canonical inscription, 
 ## Subject and Lineage
 
 | Field | Record |
-|---|---|
+| --- | --- |
 | Subject artifact and title | ______________________________________________ |
 | Exact revision, version, or immutable reference | ______________________________________________ |
 | Cryptographic hash and algorithm, if applicable | ______________________________________________ |
@@ -161,7 +161,7 @@ A repository commit signature authenticates that commit under the applicable cry
 List each artifact with a stable reference or location, the claim it supports, and its verification status. Attach or preserve evidence where required by the governing procedure.
 
 | # | Artifact and reference/location | Claim supported | Verification status / limitations |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | __________________________________ | ______________________________ | ______________________________ |
 | 2 | __________________________________ | ______________________________ | ______________________________ |
 | 3 | __________________________________ | ______________________________ | ______________________________ |

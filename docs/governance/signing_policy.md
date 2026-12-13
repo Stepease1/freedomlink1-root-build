@@ -3,7 +3,7 @@
 ## Policy Status
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Classification | Governance Policy |
 | Status | Active repository policy |
 | Authority | FreedomLink1 Governance Framework |
@@ -42,7 +42,7 @@ The audit reports preserve a point-in-time verification snapshot. They do not re
 Signature verification covers the reachable refs available to the local repository at audit time. Results are interpreted as follows:
 
 | Code | Meaning |
-|---|---|
+| --- | --- |
 | `G` | Cryptographically good signature |
 | `U` | Good signature with adequate local trust |
 | `N` | No signature |

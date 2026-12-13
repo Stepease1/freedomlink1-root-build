@@ -1,4 +1,5 @@
 # ✦ Institutional Diagram  
+
 Freedomlink1 Sovereign Institution • Visual Schematic
 
 This diagram provides a visual, structural overview of Freedomlink1’s sovereign architecture.  
@@ -43,7 +44,6 @@ It illustrates how all roots, layers, governance flows, and continuity mechanism
 │                     Epoch Advancement & Continuity               │
 │ Anchors • Seals • Hashes • Lineage Chain • Continuity Rules      │
 └────────────────────────────────┘
-
 
 ---
 
@@ -148,7 +148,6 @@ Institutional Epoch (Epoch 5)
 │
 ▼
 Continuity Epoch (Epoch 6)
-
 
 ---
 

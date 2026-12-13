@@ -1,4 +1,5 @@
 # ✦ Sovereign Continuity Doctrine  
+
 Freedomlink1 Sovereign Institution • Constitutional Continuity Layer
 
 The Sovereign Continuity Doctrine defines how Freedomlink1 maintains identity, integrity, and purpose across epochs, roots, layers, artifacts, and sovereign governance structures.  
@@ -41,24 +42,31 @@ Continuity requires all five roots to remain valid, anchored, and synchronized.
 Freedomlink1 continuity is governed by seven principles:
 
 ### **1. Identity Continuity**  
+
 The institution must maintain a single sovereign identity across epochs.
 
 ### **2. Governance Corpus Continuity**  
+
 All governance artifacts must remain immutable, hashed, and lineage‑anchored.
 
 ### **3. Manuscript Continuity**  
+
 Codex entries must remain consistent with lineage anchors and unified bindings.
 
 ### **4. Temporal Continuity**  
+
 Epochs must form an unbroken chain from Genesis to the present.
 
 ### **5. Hardware Continuity**  
+
 Rootstone‑I must remain the hardware root of trust.
 
 ### **6. Economic Continuity**  
+
 PPTF governance must remain consistent across epochs.
 
 ### **7. Integration Continuity**  
+
 Unified Layer bindings must remain synchronized across all roots.
 
 ---
@@ -84,27 +92,35 @@ These threats must be detected and mitigated by sovereign governance.
 Freedomlink1 employs the following safeguards:
 
 ### **Immutable Governance Corpus**  
+
 All governance artifacts are immutable once sealed.
 
 ### **Merkle Root Anchoring**  
+
 Each epoch’s corpus is anchored to a Merkle root.
 
 ### **Sovereign Signature Chain**  
+
 Each Merkle root is signed by the Founder’s sovereign key.
 
 ### **Lineage Seal Chain**  
+
 Each epoch produces a lineage seal binding its identity.
 
 ### **Codex Binding Chain**  
+
 Codex entries must reference lineage anchors and unified bindings.
 
 ### **Hardware Identity Embed**  
+
 Rootstone‑I binds the institution to a physical trust anchor.
 
 ### **PPTF Financial Anchoring**  
+
 Treasury governance is bound to lineage and codex clauses.
 
 ### **Unified Layer Consistency**  
+
 All bindings must match across roots and layers.
 
 ---
@@ -112,6 +128,7 @@ All bindings must match across roots and layers.
 ## ✦ Continuity Procedures
 
 ### **Governance Update Procedure**  
+
 All governance updates must follow:
 
 1. artifact creation  
@@ -126,6 +143,7 @@ All governance updates must follow:
 10. unified layer synchronization  
 
 ### **Epoch Advancement Procedure**  
+
 Epoch advancement requires:
 
 - lineage seal validation  
@@ -135,6 +153,7 @@ Epoch advancement requires:
 - PPTF continuity check  
 
 ### **Continuity Verification Procedure**  
+
 Sentinels verify:
 
 - hash integrity  
@@ -172,7 +191,6 @@ Freedomlink1 advances through epochs to preserve institutional integrity, lineag
 Continuity is the foundation of institutional legitimacy.
 
 Genesis → Root Epoch → Expansion Epoch → Institutional Epoch → Continuity Epoch
-
 
 The Sovereign Continuity Doctrine ensures this chain remains unbroken.
 

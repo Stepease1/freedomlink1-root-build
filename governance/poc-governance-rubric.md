@@ -11,21 +11,25 @@ The rubric ensures that POC outputs are assessed according to the same standards
 ## Review Criteria
 
 ### 1. Governance Alignment
+
 - The POC must align with the principles in [governance/charter.md](charter.md)
 - It must support, not undermine, the existing governance architecture
 - It must preserve public documentation and auditability
 
 ### 2. Documentation Completeness
+
 - The work must be documented in a way that is understandable to contributors and auditors
 - Required references and context must be included
 - Related artifacts should be explicitly linked
 
 ### 3. Lineage Traceability
+
 - The POC must be connected to relevant lineage records and ceremonial milestones
 - Its introduction should be recorded as a formal event where appropriate
 - Any follow-on decisions should remain attributable and documented
 
 ### 4. Epoch Compatibility
+
 - The POC must fit into the temporal frame defined by [docs/epochs.md](../docs/epochs.md)
 - It should support the current Genesis-stage governance objectives
 - Any progression into later epochs should be visible in the record
@@ -33,6 +37,7 @@ The rubric ensures that POC outputs are assessed according to the same standards
 ## Required Evidence
 
 A POC contribution should include:
+
 - A descriptive document or artifact
 - A clear governance purpose
 - Relevant cross-references to related materials

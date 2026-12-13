@@ -1,4 +1,5 @@
 # BUSINESS ASSOCIATE AGREEMENT (BAA)
+
 **Freedomlink1 — Sovereign Digital Institution**  
 **Version:** 1.0
 **Effective Date:** September 8, 2026
@@ -6,6 +7,7 @@
 **Prepared by:** Joshua W. Blaz
 
 ## 1. Purpose
+
 This Business Associate Agreement (“Agreement” or “BAA”) governs the handling of **Protected Health Information (PHI)** by the **Business Associate** on behalf of **Freedomlink1** (“Institution”).
 
 The Agreement ensures that all PHI processing:
@@ -18,23 +20,29 @@ The Agreement ensures that all PHI processing:
 ## 2. Definitions
 
 ### 2.1 “Institution” (Covered Entity)
+
 Freedomlink1, including its governance engine, sovereign layers, hardware trust boundaries, documentation, and lineage artifacts.
 
 ### 2.2 “Business Associate”
+
 The individual or entity performing services involving PHI on behalf of the Institution.
 
 ### 2.3 “PHI”
+
 Protected Health Information as defined under HIPAA, including electronic PHI (“ePHI”).
 
 ### 2.4 “Sovereign Layer”
+
 The cryptographic and procedural layer consisting of ledger blocks, hash manifests, Merkle roots, sovereign signatures, proclamations, and epoch transitions.
 
 ### 2.5 “Services”
+
 Any work performed by the Business Associate that involves access to, storage of, or processing of PHI.
 
 ## 3. Permitted Uses and Disclosures
 
 ### 3.1 Permitted Uses
+
 Business Associate may use PHI solely for:
 
 - performing Services for the Institution
@@ -43,6 +51,7 @@ Business Associate may use PHI solely for:
 - technical or administrative functions
 
 ### 3.2 Prohibited Uses
+
 Business Associate shall not:
 
 - use PHI for its own purposes
@@ -54,6 +63,7 @@ Business Associate shall not:
 ## 4. Safeguards
 
 ### 4.1 Administrative Safeguards
+
 Business Associate shall implement:
 
 - access controls
@@ -62,6 +72,7 @@ Business Associate shall implement:
 - PHI handling policies
 
 ### 4.2 Technical Safeguards
+
 Business Associate shall implement:
 
 - encryption in transit and at rest
@@ -71,6 +82,7 @@ Business Associate shall implement:
 - hardware‑rooted trust mechanisms where applicable
 
 ### 4.3 Physical Safeguards
+
 Business Associate shall ensure:
 
 - secure facilities
@@ -80,6 +92,7 @@ Business Associate shall ensure:
 ## 5. Reporting Obligations
 
 ### 5.1 Security Incidents
+
 Business Associate shall notify the Institution **without undue delay** of any:
 
 - unauthorized access
@@ -89,6 +102,7 @@ Business Associate shall notify the Institution **without undue delay** of any:
 - disclosure of PHI
 
 ### 5.2 Breach Notification
+
 Notification shall include:
 
 - nature of the breach
@@ -97,6 +111,7 @@ Notification shall include:
 - mitigation steps taken
 
 ## 6. Subcontractors
+
 Business Associate shall:
 
 - obtain written approval before using subcontractors
@@ -104,6 +119,7 @@ Business Associate shall:
 - maintain a list of authorized subcontractors
 
 ## 7. Data Subject Rights
+
 Business Associate shall assist the Institution in responding to:
 
 - access requests
@@ -114,6 +130,7 @@ Business Associate shall assist the Institution in responding to:
 Business Associate shall not respond directly to individuals unless authorized.
 
 ## 8. Access to Records
+
 Institution may audit Business Associate’s compliance with this BAA, including:
 
 - PHI handling procedures
@@ -124,6 +141,7 @@ Institution may audit Business Associate’s compliance with this BAA, including
 Audits may be conducted by the Institution or an authorized third party.
 
 ## 9. Sovereign Compliance
+
 Business Associate acknowledges and agrees that:
 
 - certain PHI‑related events may be recorded in sovereign lineage
@@ -134,9 +152,11 @@ Business Associate acknowledges and agrees that:
 ## 10. Term and Termination
 
 ### 10.1 Term
+
 This BAA remains in effect as long as Business Associate processes PHI on behalf of the Institution.
 
 ### 10.2 Termination for Cause
+
 Institution may terminate immediately if Business Associate:
 
 - violates this BAA
@@ -144,6 +164,7 @@ Institution may terminate immediately if Business Associate:
 - compromises PHI integrity or confidentiality
 
 ### 10.3 Effect of Termination
+
 Upon termination, Business Associate shall:
 
 - cease processing PHI
@@ -152,20 +173,24 @@ Upon termination, Business Associate shall:
 - maintain confidentiality obligations indefinitely
 
 ## 11. Governing Law
+
 This BAA is governed by the laws of the **State of Oklahoma**, without regard to conflict‑of‑law principles.
 
 ## 12. Entire Agreement
+
 This BAA constitutes the entire agreement between the parties regarding PHI processing and supersedes all prior discussions.
 
 ## 13. Signatures
 
-### Institution (Freedomlink1):
+### Institution (Freedomlink1)
+
 **Joshua W. Blaz**  
 Founder & Ceremonial Steward
 *Signature:* `SIG(<founder-key>)`  
 *Date:* `2026‑09‑08T20:22:00Z`
 
-### Business Associate:
+### Business Associate
+
 **Name:** __________________________
 **Entity:** __________________________
 **Title:** __________________________

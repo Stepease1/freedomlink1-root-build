@@ -10,6 +10,7 @@ This document defines who may perform which actions within the FreedomLink1 syst
 ## Role Definitions
 
 ### Root Authority
+
 - Full access to all systems
 - Can create/modify governance documents
 - Can authorize new roles
@@ -18,6 +19,7 @@ This document defines who may perform which actions within the FreedomLink1 syst
 - **Count**: 1 (Founding Authority)
 
 ### Council Members
+
 - Can propose amendments
 - Can participate in consensus votes
 - Can create ceremonies
@@ -26,6 +28,7 @@ This document defines who may perform which actions within the FreedomLink1 syst
 - **Count**: 3-7 active members
 
 ### Contributors
+
 - Can propose changes
 - Can participate in votes
 - Can create and document work
@@ -34,6 +37,7 @@ This document defines who may perform which actions within the FreedomLink1 syst
 - **Count**: Unlimited
 
 ### Auditors
+
 - Can verify signatures
 - Can run verification scripts
 - Can access all records
@@ -42,6 +46,7 @@ This document defines who may perform which actions within the FreedomLink1 syst
 - **Count**: 2-5
 
 ### Community
+
 - Can view all public records
 - Can comment on proposals
 - Can request verification
@@ -51,7 +56,7 @@ This document defines who may perform which actions within the FreedomLink1 syst
 ## Action Matrix
 
 | Action | Root | Council | Contributor | Auditor | Community |
-|--------|------|---------|-------------|---------|----------|
+| -------- | ------ | --------- | ------------- | --------- | ---------- |
 | Create amendment | ✓ | ✓ | ✓ | ✗ | ✗ |
 | Approve amendment | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Sign document | ✓ | ✓ | ✓ | ✗ | ✗ |
@@ -66,6 +71,7 @@ This document defines who may perform which actions within the FreedomLink1 syst
 ## Escalation Procedures
 
 Actions requiring higher permission levels must follow escalation:
+
 1. Request from lower-permission role
 2. Approval from higher-permission role
 3. Documentation in ceremony records
@@ -74,16 +80,19 @@ Actions requiring higher permission levels must follow escalation:
 ## Special Permissions
 
 ### Cryptographic Signing
+
 - Requires registered key in contributor registry
 - Must be accompanied by documented ceremony
 - Requires timestamp authority verification
 
 ### Amendment Approval
+
 - Requires supermajority of Council
 - Must be voted and documented
 - Cannot be delegated
 
 ### Sanction Authority
+
 - Root authority with Council approval
 - Requires documented evidence
 - Must be appealable per oversight framework
@@ -91,6 +100,7 @@ Actions requiring higher permission levels must follow escalation:
 ## Permission Revocation
 
 Permissions may be revoked when:
+
 1. Member resigns or withdraws
 2. Sanctions are imposed
 3. System compromise is detected

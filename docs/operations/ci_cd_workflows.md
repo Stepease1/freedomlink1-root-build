@@ -1,7 +1,7 @@
 # CI/CD Workflows and Connections
 
 | Document field | Value |
-|---|---|
+| --- | --- |
 | Classification | Operational Governance Artifact |
 | Status | Repository documentation |
 | Authority | FreedomLink1 Governance Framework |
@@ -12,7 +12,7 @@ This document describes the GitHub Actions workflows and external connections cu
 ## Repository Connections
 
 | Connection | Repository configuration | Workflow impact |
-|---|---|---|
+| --- | --- | --- |
 | GitHub Actions | `.github/workflows/*.yml` | Builds, tests, validation, artifact upload, publication, and pilot deployment tasks |
 | GitHub Pages | `github-pages.yml` | Builds the MkDocs site and deploys it when changes are pushed to `main` |
 | GitHub Actions artifact storage | `actions/upload-artifact@v4` | Stores the root-build verification report for 30 days |
@@ -25,7 +25,7 @@ Secrets are consumed only by the epoch validation workflow for Slack and optiona
 ## Workflow Inventory
 
 | Workflow | Triggers | Primary checks or actions |
-|---|---|---|
+| --- | --- | --- |
 | `Validate MkDocs` | Pull requests; pushes to `main`; manual dispatch | Strict MkDocs build |
 | `Publish Docs to GitHub Pages` | Documentation-related pushes to `main`; manual dispatch | Strict build, Pages setup, artifact upload, and deployment |
 | `Governance Tests` | Pull requests; pushes to `main` | Runs `pytest tests/governance/` |
@@ -65,7 +65,7 @@ Before relying on CI/CD or publication, verify:
 ## Secret and Connection Matrix
 
 | Name | Used for | Required scope | Failure behavior |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `SLACK_WEBHOOK` | Epoch-ledger Slack notification | Epoch validation workflow | If absent, Slack notification is skipped |
 | `SMTP_SERVER` | Optional email notification | Epoch validation workflow | Email action may fail or send no message |
 | `SMTP_PORT` | Optional email notification | Epoch validation workflow | Email action may fail or send no message |
@@ -79,7 +79,7 @@ Before relying on CI/CD or publication, verify:
 ## Permissions and Writes
 
 | Workflow | Declared permissions / write behavior |
-|---|---|
+| --- | --- |
 | MkDocs validation | Read-only repository content |
 | GitHub Pages | `contents: read`, `pages: write`, and `id-token: write` |
 | Proposal validation | Read-only repository content |
@@ -120,7 +120,7 @@ Store relevant run IDs, commit SHAs, artifacts, deployment logs, approval record
 ## Troubleshooting
 
 | Symptom | Check |
-|---|---|
+| --- | --- |
 | Workflow does not start | Confirm trigger, branch, path filters, Actions enablement, and pull-request source restrictions |
 | MkDocs strict build fails | Run `python -m mkdocs build --strict` locally and fix navigation or broken-link warnings |
 | Pages deployment fails | Check repository Pages settings, environment authorization, workflow permissions, and artifact upload |
@@ -148,7 +148,7 @@ npm test
 ## Record Status
 
 | Area | Current repository documentation |
-|---|---|
+| --- | --- |
 | Workflow definitions | Documented |
 | Main-branch and pull-request triggers | Documented |
 | Notification secret names | Documented |
@@ -157,7 +157,7 @@ npm test
 | Slack/SMTP delivery | Secret names documented; live delivery not verified |
 
 | Document field | Value |
-|---|---|
+| --- | --- |
 | Classification | Operational Governance Artifact |
 | Status | Repository documentation |
 | Authority | FreedomLink1 Governance Framework |

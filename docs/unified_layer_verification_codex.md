@@ -1,4 +1,5 @@
 # ✦ Unified Layer Verification Codex
+
 Freedomlink1 Unified Layer • Verification Doctrine
 
 The Unified Layer Verification Codex describes the principles, responsibilities, constraints, and interpretation rules for verification across the Freedomlink1 Institution. It distinguishes local metadata checks from independent evidence and operational testing.
@@ -20,7 +21,7 @@ Verification should be intentional, steward-reviewed, and limited to the evidenc
 
 ---
 
-# ✦ 1. Verification Principles
+## ✦ 1. Verification Principles
 
 Verification under this local Unified Layer doctrine follows eight principles:
 
@@ -58,7 +59,7 @@ Report failed, unknown, and untested conditions alongside passing local checks.
 
 ---
 
-# ✦ 2. Verification Surfaces
+## ✦ 2. Verification Surfaces
 
 ### **Drift Detector**
 
@@ -78,7 +79,7 @@ These surfaces preserve an auditable account of local declarations and checks, n
 
 ---
 
-# ✦ 3. Verification Responsibilities
+## ✦ 3. Verification Responsibilities
 
 Stewards should:
 
@@ -94,7 +95,7 @@ Verification is a steward-reviewed activity; the tools themselves do not provide
 
 ---
 
-# ✦ 4. Verification Constraints
+## ✦ 4. Verification Constraints
 
 The local detector and the surfaces described here have these limits:
 
@@ -128,7 +129,7 @@ Verification does not appoint a steward, establish authorization, or substitute 
 
 ---
 
-# ✦ 5. Verification Interaction with Governance
+## ✦ 5. Verification Interaction with Governance
 
 Verification may support governance by providing scoped local observations and documentation for steward review.
 
@@ -143,7 +144,7 @@ Governance authority depends on the applicable instrument and action-specific ap
 
 ---
 
-# ✦ 6. Verification Interaction with Lineage
+## ✦ 6. Verification Interaction with Lineage
 
 The detector compares selected declared lineage event and epoch fields with a resolved local anchor. This can identify specific metadata mismatches in the checked artifacts.
 
@@ -158,7 +159,7 @@ Lineage records define institutional history within their stated authority and e
 
 ---
 
-# ✦ 7. Verification Interaction with Identity
+## ✦ 7. Verification Interaction with Identity
 
 The detector checks required identity binding fields and a creator-bound marker in the local anchor.
 
@@ -173,7 +174,7 @@ Identity metadata describes declared provenance, not external identity verificat
 
 ---
 
-# ✦ 8. Verification Interaction with Hardware Trust
+## ✦ 8. Verification Interaction with Hardware Trust
 
 The detector checks that hardware binding fields are present and that the resolved lineage anchor contains the expected `bound` marker.
 
@@ -188,7 +189,7 @@ Hardware verification claims must distinguish local metadata review from physica
 
 ---
 
-# ✦ 9. Verification Interaction with Economic Continuity
+## ✦ 9. Verification Interaction with Economic Continuity
 
 The detector checks that the declared economic consistency flag is enabled as part of the cross-layer flags.
 
@@ -203,7 +204,7 @@ Economic metadata describes declared configuration and policy, not runtime econo
 
 ---
 
-# ✦ 10. Verification Interaction with Automation
+## ✦ 10. Verification Interaction with Automation
 
 Automation may run a scoped local check when explicitly initiated and reviewed by a steward. It may produce reports and documented side effects; those outputs must be examined before they are relied upon.
 
@@ -218,7 +219,7 @@ Automation must not be treated as:
 
 ---
 
-# ✦ 11. Verification Interaction with Registries
+## ✦ 11. Verification Interaction with Registries
 
 Verification can compare registry entries with the local references and evidence explicitly checked.
 
@@ -233,7 +234,7 @@ Registries index declared institutional structure; inclusion is not operational 
 
 ---
 
-# ✦ 12. Verification Interaction with Epoch Transitions
+## ✦ 12. Verification Interaction with Epoch Transitions
 
 Local results may inform preparation and review of an epoch transition, alongside the evidence required by the [Epoch Advancement Protocol](https://github.com/Stepease1/freedomlink1-root-build/blob/main/governance/epoch_advancement_protocol.md).
 
@@ -248,7 +249,7 @@ The local drift detector does not block a transition or enforce a freshness thre
 
 ---
 
-# ✦ 13. Verification Conduct
+## ✦ 13. Verification Conduct
 
 Stewards and reviewers should:
 
@@ -266,7 +267,7 @@ Verification is disciplined evidence handling, not a claim broader than the work
 
 ---
 
-# ✦ Closing
+## ✦ Closing
 
 The Unified Layer Verification Codex describes the local verification doctrine of the Freedomlink1 Institution. It supports review across governance, lineage, identity, hardware trust, economic continuity, automation, registries, and epoch transitions while preserving the distinction between local metadata checks and independently verified operational behavior.
 

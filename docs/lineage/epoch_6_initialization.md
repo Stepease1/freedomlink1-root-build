@@ -1,4 +1,5 @@
 # ✦ Epoch 6 Initialization  
+
 Freedomlink1 Sovereign Institution • Continuity Epoch
 
 Epoch 6 marks the beginning of the **Continuity Epoch**, the first epoch dedicated to institutional stability, sovereign continuity, and multi‑root synchronization.  
@@ -78,24 +79,31 @@ This epoch is dedicated to continuity rather than expansion.
 Epoch 6 enforces the following continuity rules:
 
 ### **1. Identity Continuity**  
+
 The institution must maintain a single sovereign identity.
 
 ### **2. Governance Continuity**  
+
 All governance artifacts must remain immutable and lineage‑anchored.
 
 ### **3. Manuscript Continuity**  
+
 Codex entries must remain consistent with lineage anchors.
 
 ### **4. Temporal Continuity**  
+
 Epochs must form an unbroken chain.
 
 ### **5. Hardware Continuity**  
+
 Rootstone‑I must remain the hardware root of trust.
 
 ### **6. Economic Continuity**  
+
 PPTF governance must remain consistent across epochs.
 
 ### **7. Integration Continuity**  
+
 Unified Layer bindings must remain synchronized.
 
 These rules define the Continuity Epoch.

@@ -10,7 +10,9 @@ FreedomLink1 operates under a transparent, decentralized governance system docum
 ## Core Governance Documents
 
 ### 1. Charter (`governance/charter.md`)
+
 The constitutional foundation of FreedomLink1:
+
 - Core principles (transparency, decentralization, immutability, accountability, consensus)
 - Role definitions (Founder Council, Contributors, Community Members, Arbiters)
 - Decision-making processes (quorum, supermajority, simple majority, consensus)
@@ -18,13 +20,16 @@ The constitutional foundation of FreedomLink1:
 - Amendment procedures
 
 **Key Points**:
+
 - No single entity has absolute power
 - Major changes require 66% supermajority
 - All decisions must be documented
 - Contributors have permanent recognition
 
 ### 2. Permissions Matrix (`governance/permissions-matrix.md`)
+
 Defines who can do what:
+
 - **Root Authority** (1): Full access
 - **Council Members** (3-7): Propose, vote, create ceremonies
 - **Contributors** (unlimited): Propose changes, participate, create content
@@ -32,6 +37,7 @@ Defines who can do what:
 - **Community** (unlimited): View, comment, request verification
 
 **Permission Actions**:
+
 - Amendment creation and approval
 - Document signing
 - Ceremony creation
@@ -39,26 +45,33 @@ Defines who can do what:
 - Verification and auditing
 
 ### 3. Amendment Protocol (`governance/amendment-protocol.md`)
+
 How changes are made:
+
 - **Level 1 Amendments**: Clarifications (50%+)
 - **Level 2 Amendments**: Operational changes (66% Council)
 - **Level 3 Amendments**: Governance changes (80% Council + Root)
 
 **Process**:
+
 1. Proposal phase (Days 0-2)
 2. Discussion phase (Days 2-14)
 3. Voting phase (Days 14-21)
 4. Implementation (After approval)
 
 ### 4. Oversight & Appeals (`governance/oversight-appeals-sanctions.md`)
+
 Dispute resolution and accountability:
+
 - **Oversight**: Continuous monitoring, quarterly reviews, transparency
 - **Appeals**: 14-day review, impartial committee
 - **Sanctions**: Warnings, suspension, probation, removal
 - **Restoration**: Path back after sanctions
 
 ### 5. Licensing & IP (`governance/licensing-ip.md`)
+
 Intellectual property rights:
+
 - **License**: MIT + Governance Terms
 - **Contributor Rights**: Retain ownership, grant license to project
 - **Attribution**: Permanent and recognized
@@ -68,6 +81,7 @@ Intellectual property rights:
 ## Governance Roles
 
 ### Root Authority
+
 - **Count**: 1
 - **Powers**: Full governance authority
 - **Election**: Not elected (Founding Authority)
@@ -75,6 +89,7 @@ Intellectual property rights:
 - **Succession**: Planned transition procedures
 
 ### Council Members
+
 - **Count**: 3-7
 - **Powers**: Vote on amendments, propose changes
 - **Selection**: Root authority with community input
@@ -82,6 +97,7 @@ Intellectual property rights:
 - **Duties**: Governance oversight, dispute arbitration
 
 ### Contributors
+
 - **Count**: Unlimited
 - **Powers**: Make contributions, propose changes, vote
 - **Requirements**: GitHub account, signed agreement
@@ -89,6 +105,7 @@ Intellectual property rights:
 - **Responsibilities**: Charter compliance
 
 ### Community
+
 - **Count**: Unlimited
 - **Powers**: Observe, comment, request verification
 - **Access**: All public records
@@ -97,24 +114,28 @@ Intellectual property rights:
 ## Decision-Making Processes
 
 ### Consensus (Preferred)
+
 - All parties agree
 - No formal vote needed
 - Documented as unanimous
 - Faster implementation
 
 ### Supermajority (66%+)
+
 - Required for Level 2+ amendments
 - Binds all parties
 - Formal recording
 - Reversible by same process
 
 ### Simple Majority (50%+)
+
 - Operational decisions
 - Faster process
 - Subject to appeals
 - Can be overridden by higher votes
 
 ### Veto Power
+
 - Root authority can veto Level 1-2
 - Cannot veto Level 3 amendments
 - Must provide justification
@@ -123,11 +144,13 @@ Intellectual property rights:
 ## Current Governance Status
 
 ### Active Governance Bodies
+
 - Root Authority: FreedomLink1 Collective
 - Council: [Pending full establishment]
 - Auditors: [Pending selection]
 
 ### Pending Actions
+
 - First amendment cycle (Sept 2026)
 - Council expansion
 - External auditor appointment
@@ -136,6 +159,7 @@ Intellectual property rights:
 ## Governance Milestones
 
 ### Genesis Epoch (2026-07-02 - 2026-12-31)
+
 - ✓ Charter ratification (2026-07-02)
 - ✓ Governance framework launch (2026-07-02)
 - [ ] First amendment cycle (Sept 2026)
@@ -144,6 +168,7 @@ Intellectual property rights:
 ## Transparency Commitments
 
 ### Public Records
+
 - All governance decisions documented
 - Voting records preserved
 - Amendment proposals published
@@ -151,6 +176,7 @@ Intellectual property rights:
 - Financial records (when applicable) disclosed
 
 ### Cryptographic Verification
+
 - Decisions signed by decision-makers
 - Timestamps verified
 - Blockchain anchored
@@ -179,6 +205,7 @@ Intellectual property rights:
 ## Community Participation
 
 To participate in governance:
+
 1. Read `CONTRIBUTING.md`
 2. Join contributor registry
 3. Propose amendments
@@ -189,6 +216,7 @@ To participate in governance:
 ## Feedback
 
 Governance feedback is always welcome:
+
 - Propose improvements
 - Report governance issues
 - Suggest amendments

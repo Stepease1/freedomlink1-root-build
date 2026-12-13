@@ -1,4 +1,5 @@
 # Sentinel Promotion Ceremony
+
 ## Freedomlink1 — Genesis Epoch
 
 This ceremony governs the promotion of a Governance Sentinel to a higher tier of responsibility.
@@ -14,6 +15,7 @@ This ceremony governs the promotion of a Governance Sentinel to a higher tier of
 ## II. Presentation of the Sentinel
 
 Custodian presents:
+
 - Sentinel ID  
 - Current tier  
 - Proposed tier  
@@ -21,6 +23,7 @@ Custodian presents:
 - Justification for promotion  
 
 Example:
+
 - Sentinel ID: GS-03  
 - Current Tier: Sovereign Safety  
 - Proposed Tier: Sovereign Continuity  
@@ -40,6 +43,7 @@ Sentinel registry updated:
 ## IV. Integration
 
 Custodians:
+
 - Update `lineage/sentinel_registry.json`  
 - Log promotion event via `scripts/update_logbook.py`  
 - Update dashboard  

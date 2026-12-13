@@ -1,4 +1,5 @@
 # 🏛️ Freedomlink1 Agency Charter
+
 Operational Arm of the Freedomlink1 Sovereign Purpose Trust
 EIN 92‑1026132 (Nonprofit Grantor)
 

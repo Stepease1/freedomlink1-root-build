@@ -1,7 +1,7 @@
 # Canonical Inscription Decision Template
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Classification | Governance Decision Record Template |
 | Status | Template — no inscription decision or event is recorded |
 | Decision authority | To be established by a valid, applicable governing instrument |
@@ -18,7 +18,7 @@ This decision record does not itself perform inscription, modify the Canonical E
 ## Decision Record Identity
 
 | Field | Record |
-|---|---|
+| --- | --- |
 | Decision record identifier | ______________________________________________ |
 | Decision date (YYYY-MM-DD) | ______________________________________________ |
 | Governance body or decision-maker | ______________________________________________ |
@@ -30,7 +30,7 @@ This decision record does not itself perform inscription, modify the Canonical E
 Identify the exact artifact proposed for inscription. Do not rely on a title alone.
 
 | Field | Record |
-|---|---|
+| --- | --- |
 | Artifact title and type | ______________________________________________ |
 | Version or revision | ______________________________________________ |
 | Immutable repository or archive reference | ______________________________________________ |
@@ -45,7 +45,7 @@ Identify the exact artifact proposed for inscription. Do not rely on a title alo
 Provide stable references and verification results. A prerequisite is not satisfied merely because a related document exists.
 
 | Prerequisite | Evidence reference | Verification result and scope |
-|---|---|---|
+| --- | --- | --- |
 | Applicable decision authority and procedure | __________________________________ | __________________________________ |
 | Constitutional review record and closed conditions | __________________________________ | __________________________________ |
 | Release record and any required formal approval | __________________________________ | __________________________________ |
@@ -174,7 +174,7 @@ A signed Git commit authenticates that commit under the applicable key; it does 
 Assess evidence against the applicable governing procedure and [EV-027 Constitutional Inscription Verification Criteria](../../compliance/EV-027_CONSTITUTIONAL_INSCRIPTION_VERIFICATION_CRITERIA.md). This section evaluates the decision to authorize or decline inscription; it does not certify that inscription has occurred.
 
 | Finding | Result | Evidence reference and rationale |
-|---|---|---|
+| --- | --- | --- |
 | Authority to decide and authorize inscription | [ ] Sufficient [ ] Insufficient [ ] Unresolved | __________________________________ |
 | Exact artifact identity and integrity | [ ] Sufficient [ ] Insufficient [ ] Unresolved | __________________________________ |
 | Required review, approval, and ratification prerequisites | [ ] Sufficient [ ] Insufficient [ ] Unresolved | __________________________________ |
@@ -208,7 +208,7 @@ Do not mark the decision **VERIFIED** if authority, a required prerequisite, the
 Leave this section uncompleted until an authorized inscription has actually been performed. An authorization decision is not evidence that the event occurred.
 
 | Field | Inscription evidence — complete only after the event |
-|---|---|
+| --- | --- |
 | Inscription result | NOT RECORDED |
 | Responsible authority | PENDING |
 | Event date (YYYY-MM-DD) | PENDING |

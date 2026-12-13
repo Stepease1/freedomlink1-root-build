@@ -1,4 +1,5 @@
 # Rootstone-I Hardware Governance — Continuity Index
+
 **Freedomlink1 Unified Layer — Constitutional Continuity Registry**  
 **Epoch:** 6
 **Subsystem:** Rootstone-I Hardware Governance
@@ -8,6 +9,7 @@
 **Fingerprint:** `9C607FCB9EB4901C3F8A074B2C5599A6E7720198`
 
 ## **1. Purpose**
+
 This index binds the Rootstone-I Seal and Explorer Entry into a recorded Epoch 6 lineage chain. It prepares an epoch transition, aligns continuity surfaces, records continuity events, and acknowledges lineage anchors.
 
 ## **2. Lineage Chain**
@@ -18,11 +20,13 @@ This index binds the Rootstone-I Seal and Explorer Entry into a recorded Epoch 6
 | Rootstone-I Explorer Entry | `22edba9` | Good signature from the listed key | Applied |
 
 ## **3. Continuity Rules**
+
 The Rootstone-I Seal requires continuity and references Editorial, Treasury, Agency, and SCL. This index preserves those declared dependencies and the Seal-to-Explorer lineage; it does not establish that the dependent subsystem records are complete.
 
 For this entry, **Epoch 6** means the governance period declared by the Epoch 6 Seal. Hardware trust invocation records declared hardware identity and physical sovereignty binding; Rootstone-I identity is declared, not attested.
 
 ## **4. Sovereign Verification**
+
 Both commits pass local GPG signature verification with:
 
 - **Primary Key:** RSA-4096

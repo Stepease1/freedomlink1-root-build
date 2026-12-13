@@ -1,7 +1,7 @@
 # FreedomLink1 Access Control Policy
 
 | Document field | Value |
-|---|---|
+| --- | --- |
 | Version | 1.0 |
 | Status | Draft for approval |
 | Policy owner | Access Control Owner (to be assigned) |

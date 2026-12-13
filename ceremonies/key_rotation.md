@@ -1,4 +1,5 @@
 # Sovereign Key Rotation Ceremony
+
 ## Freedomlink1 — Genesis Epoch
 
 This ceremony governs the rotation of the steward’s sovereign signing key.
@@ -14,6 +15,7 @@ This ceremony governs the rotation of the steward’s sovereign signing key.
 ## II. Presentation of the New Key
 
 Custodian presents:
+
 - New public key  
 - Key fingerprint  
 - Key lineage entry  
@@ -33,6 +35,7 @@ Old key is moved to:
 ## IV. Activation of New Key
 
 Steward signs:
+
 - `merkle_root.txt`  
 - `hash_manifest.json`  
 - `epoch_ledger.json`
@@ -45,6 +48,7 @@ New key stored in:
 ## V. Publication
 
 Custodians publish:
+
 - Updated proof master  
 - Updated lineage  
 - Updated governance logbook  

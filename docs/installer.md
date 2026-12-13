@@ -26,6 +26,7 @@ curl -fsSL https://raw.githubusercontent.com/Freedomlink1/root-build/main/instal
 - `install/run_poc_tests.sh` — POC verification runner
 
 ## Lineage integration
+
 Installer actions update:
 
 - `lineage/device_registry.json`

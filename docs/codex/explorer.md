@@ -1,4 +1,5 @@
 # ✦ Freedomlink1 Codex Explorer  
+
 Sovereign Digital Institution • Manuscript Continuity Layer
 
 The Sovereign Codex is the manuscript of Freedomlink1 — the binding layer that unifies institutional artifacts, lineage anchors, and governance clauses across epochs. This explorer provides a structured interface for viewing Codex entries, bindings, clauses, and sovereign inscriptions.
@@ -20,6 +21,7 @@ Together, these form the manuscript backbone of the institution.
 ## 🜁 Codex Entries
 
 ### *Institutional Suite Binding Page*
+
 **Path:** `docs/codex/Codex_Binding_Institutional_Suite.md`  
 **Purpose:** Documents the binding of the Institutional Suite into the Codex.  
 **Status:** Active  
@@ -36,6 +38,7 @@ This entry formally recognizes the Institutional Suite as a sovereign artifact a
 ## 🜂 Codex Bindings (JSON)
 
 ### *Codex Bindings File*
+
 **Path:** `docs/codex/codex.bindings.json`  
 **Purpose:** Machine‑readable bindings for Codex entries.  
 **Status:** Active  
@@ -85,6 +88,7 @@ These clauses ensure the Codex remains sovereign, consistent, and tamper‑resis
 Inscriptions are human‑readable declarations embedded in Codex entries.
 
 ### *Institutional Suite Inscription*
+
 Bound in Epoch 5, this inscription declares:
 
 - the Institutional Suite as a sovereign artifact  

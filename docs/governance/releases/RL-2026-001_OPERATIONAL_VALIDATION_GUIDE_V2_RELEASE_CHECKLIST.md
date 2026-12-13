@@ -3,7 +3,7 @@
 ## RL-2026-001
 
 | Record field | Value |
-|---|---|
+| --- | --- |
 | Release | Operational Validation Guide v2.0 |
 | Classification | Release Governance Record |
 | Status | Technical Review Complete; Formal Approval Pending |
@@ -14,7 +14,7 @@
 ## Release Metadata
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Release name | Operational Validation Guide v2.0 |
 | Release identifier | RL-2026-001 |
 | Branch | `governance-router-hardening` |
@@ -30,7 +30,7 @@ This record documents repository inspection and local validation. It is not a si
 ### Constitutional Status
 
 | Check | Result | Evidence / notes |
-|---|---|---|
+| --- | --- | --- |
 | Release lineage represented in repository history | PASS, limited | Governance Router changes have supporting commits listed below; this release record itself is not committed |
 | Current governance status reflected | PASS | Master Codex v1.1 and CR-2026-001 record the Constitutional Assembly Candidate status |
 | Codex references independently verified | NOT VERIFIED | No complete Codex lineage audit was performed for this release |
@@ -60,7 +60,7 @@ The 2026-11-30 review statement above concerns the Epoch 7 advancement-seal JSON
 ### Documentation Build
 
 | Validation field | Value |
-|---|---|
+| --- | --- |
 | Command | `python -m mkdocs build --strict` |
 | Location | Repository root |
 | Result | PASS |
@@ -88,7 +88,7 @@ No claim is made here that a public release has been published.
 ### Compilation
 
 | Validation field | Value |
-|---|---|
+| --- | --- |
 | Command | `npm run compile` |
 | Location | `freedomlink1-root` |
 | Result | PASS |
@@ -98,7 +98,7 @@ Hardhat compilation completed successfully on 2026-11-30; the output reported th
 ### Test Validation
 
 | Validation field | Value |
-|---|---|
+| --- | --- |
 | Command | `npm test` |
 | Location | `freedomlink1-root` |
 | Result | PASS — 21/21 tests |
@@ -170,7 +170,7 @@ These artifacts are version controlled and subject to their stated approval stat
 The Operational Validation Guide v2.0 records the verified repository state, build and test commands, results, and known limitations.
 
 | Validation | Result | Evidence |
-|---|---|---|
+| --- | --- | --- |
 | MkDocs strict build | PASS | Exit code 0; guide page generated |
 | Hardhat compilation | PASS | `npm run compile` completed |
 | Contract tests | PASS | `npm test`; 21/21 passing |
@@ -194,7 +194,7 @@ The Operational Validation Guide v2.0 records the verified repository state, bui
 **Result: DEFERRED**
 
 | Deployment check | Status |
-|---|---|
+| --- | --- |
 | Deployment Validation | NOT PERFORMED |
 | Production Deployment | NOT VERIFIED |
 
@@ -220,7 +220,7 @@ The referenced Governance Router hardening, deployment address ordering, Safe-li
 ## IX. Release Review Outcome
 
 | Decision field | Status |
-|---|---|
+| --- | --- |
 | Technical validation | PASS WITH CONDITIONS |
 | Formal release decision | PENDING authorized approval |
 | Release state | Review Candidate |
@@ -236,7 +236,7 @@ Conditions for any later release approval:
 ## Release Attestation
 
 | Attestation field | Value |
-|---|---|
+| --- | --- |
 | Reviewer attestation | Not supplied |
 | Review date | 2026-11-30 (repository and local validation review) |
 | Decision authority | No formal approval recorded by this document |
@@ -244,7 +244,7 @@ Conditions for any later release approval:
 This record is evidence of the checks and review scope stated above. It must not be represented as a signature or approval on behalf of Joshua W. Blaz or another governance authority.
 
 | Record field | Value |
-|---|---|
+| --- | --- |
 | Classification | Release Governance Record |
 | Authority | FreedomLink1 Governance Framework |
 | Motto | VERITAS • SECURITAS • AEQUITAS — Truth • Security • Equity |

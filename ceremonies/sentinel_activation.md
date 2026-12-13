@@ -1,4 +1,5 @@
 # Sentinel Activation Ceremony
+
 ## Freedomlink1 — Genesis Epoch
 
 This ceremony marks the activation of a new Governance Sentinel within the Root Build.
@@ -14,6 +15,7 @@ This ceremony marks the activation of a new Governance Sentinel within the Root 
 ## II. Presentation of the Sentinel
 
 Custodian presents:
+
 - Sentinel ID  
 - Purpose  
 - Trigger conditions  
@@ -21,6 +23,7 @@ Custodian presents:
 - Notification channels  
 
 Example:
+
 - Sentinel ID: GS-03  
 - Purpose: Root Build Integrity Monitoring  
 - Scope: Lineage baseline, corruption detection, drift detection  
@@ -40,6 +43,7 @@ Sentinel status updated to:
 ## IV. Integration
 
 Custodians:
+
 - Add sentinel to Governance Sentinel Registry  
 - Publish activation event to governance_logbook.json  
 - Update integrity dashboard  

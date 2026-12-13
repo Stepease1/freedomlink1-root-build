@@ -1,4 +1,5 @@
 # ✦ Root Build Economic Continuity Charter
+
 Freedomlink1 Root Build • Sovereign Economic Constitution
 
 The Root Build Economic Continuity Charter describes the policy requirements and verification boundaries for economic continuity within the Freedomlink1 Institution. It covers declared economic rules across governance, lineage, identity, hardware, treasury, and Unified Layer concerns.
@@ -20,7 +21,7 @@ Economic continuity is the governed preservation of economic policy, approvals, 
 
 ---
 
-# ✦ 1. Economic Sovereignty Principles
+## ✦ 1. Economic Sovereignty Principles
 
 The following are policy requirements for economic actions:
 
@@ -50,7 +51,7 @@ Local drift and integrity artifacts may support review of declared metadata. The
 
 ---
 
-# ✦ 2. Economic Continuity Components
+## ✦ 2. Economic Continuity Components
 
 Economic continuity review considers:
 
@@ -82,7 +83,7 @@ These components form a policy and evidence model; their inclusion here does not
 
 ---
 
-# ✦ 3. Root Build Economic Role
+## ✦ 3. Root Build Economic Role
 
 The Root Build provides or references:
 
@@ -98,7 +99,7 @@ See the [FL1-C Treasury Integration Rules](governance/FL1C-treasury-integration.
 
 ---
 
-# ✦ 4. Economic Continuity Rules
+## ✦ 4. Economic Continuity Rules
 
 The following are policy requirements. Their satisfaction must be supported by relevant governance and operational evidence; a local metadata match alone is insufficient.
 
@@ -128,7 +129,7 @@ Review the latest local report and relevant documentation, while preserving the 
 
 ---
 
-# ✦ 5. Economic Continuity Verification
+## ✦ 5. Economic Continuity Verification
 
 ### **Drift Detector**
 
@@ -154,7 +155,7 @@ Verification is limited to the artifacts and scope explicitly reviewed. It does 
 
 ---
 
-# ✦ 6. Economic Continuity Constraints
+## ✦ 6. Economic Continuity Constraints
 
 Under applicable policy, stewards should not declare an economic action or transition fully reviewed when required evidence is missing or unresolved, including:
 
@@ -170,7 +171,7 @@ The local drift detector does not enforce these constraints or prevent an econom
 
 ---
 
-# ✦ 7. Policy Gaps and Steward Obligations
+## ✦ 7. Policy Gaps and Steward Obligations
 
 Two existing automation behaviors require explicit stewardship:
 
@@ -188,7 +189,7 @@ Stewards must account for these behaviors when reviewing continuity evidence; th
 
 ---
 
-# ✦ 8. Steward Responsibilities
+## ✦ 8. Steward Responsibilities
 
 Stewards should:
 
@@ -206,7 +207,7 @@ Stewardship requires accurate representation of both policy and implementation.
 
 ---
 
-# ✦ 9. Economic Continuity Across Epochs
+## ✦ 9. Economic Continuity Across Epochs
 
 Economic continuity across epochs requires a governed review of:
 
@@ -221,7 +222,7 @@ Epoch advancement must follow the [Epoch Advancement Protocol](https://github.co
 
 ---
 
-# ✦ Closing
+## ✦ Closing
 
 The Root Build Economic Continuity Charter defines policy expectations and evidence boundaries for economic continuity within Freedomlink1. It supports coherent stewardship across governance, lineage, identity, hardware, treasury, and Unified Layer concerns while distinguishing declarations from implemented and independently verified behavior.
 

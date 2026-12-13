@@ -1,12 +1,12 @@
 # Governance State Register
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Classification | Governance Record |
 | Status | Active repository snapshot; subordinate to supporting records |
 | Authority | FreedomLink1 Governance Framework (as stated; independent authority not established by this register) |
 | Snapshot date | 2026-12-10 |
-| Evidence baseline | Commit `5ee239c` on `governance-router-hardening`; this snapshot also records the CAA-2026-001 intake and subsequent wording clarification |
+| Evidence baseline | Commit `8b87a69` on `governance-router-hardening`; this snapshot also records EV-035 and its open evidence status |
 | Standard | [Governance State Register Standard](GOVERNANCE_STATE_REGISTER_STANDARD.md) |
 | Steward | Not designated in reviewed repository evidence |
 
@@ -15,7 +15,7 @@
 ## Current Governance Position
 
 | Area | Status | Current evidence and scope |
-|---|---|---|
+| --- | --- | --- |
 | Epoch 7 activation | **VERIFIED — ledger entry only** | `lineage/epoch-ledger.md` and `lineage/epoch_ledger.json` record Epoch 7 as active. This does not establish constitutional ratification or inscription. |
 | Constitutional review | **REPORTED** | [CR-2026-001](reviews/CR-2026-001_MASTER_CODEX_v1.1_REVIEW_RECORD.md) records a reported outcome of APPROVED WITH CONDITIONS. Reviewer authority and attestation details were not supplied; condition closure is not verified. |
 | Release | **PENDING** | [RL-2026-001](releases/RL-2026-001_OPERATIONAL_VALIDATION_GUIDE_V2_RELEASE_CHECKLIST.md) records technical review and local validation as complete, but formal release approval remains pending. |
@@ -28,7 +28,7 @@
 ## Active Governance Records
 
 | Stage | Record | Current status |
-|---|---|---|
+| --- | --- | --- |
 | Review | [CR-2026-001 — Master Codex v1.1 Review Record](reviews/CR-2026-001_MASTER_CODEX_v1.1_REVIEW_RECORD.md) | Reported conditional review outcome; authority and condition closure unverified |
 | Release | [RL-2026-001 — Operational Validation Guide v2.0](releases/RL-2026-001_OPERATIONAL_VALIDATION_GUIDE_V2_RELEASE_CHECKLIST.md) | Technical review complete; formal approval pending |
 | Seal | [Epoch 7 Seal Record](epochs/EPOCH_7_SEAL_RECORD.md) and [signature record](epochs/EPOCH_7_SEAL_SIGNATURE_RECORD.md) | `SEAL-E7-001` text payload signature verified locally; distinct advancement-seal JSON remains pending |
@@ -39,8 +39,8 @@
 ## Active Holds
 
 | Hold | Status | Supporting reference | Evidence required to clear |
-|---|---|---|---|
-| **H-001 — Authority evidence unresolved** | **PENDING** | [EV-025](../compliance/EV-025_CONSTITUTIONAL_AUTHORITY_VERIFICATION_REPORT.md); [EV-031](../compliance/EV-031_AUTHORITY_SOURCE_VERIFICATION_PACKAGE.md) | Identify and verify an effective governing instrument, its scope, adoption, applicability, and the authority holder for the claimed approval and any inscription decision. |
+| --- | --- | --- | --- |
+| **H-001 — Authority evidence unresolved** | **PENDING** | [EV-025](../compliance/EV-025_CONSTITUTIONAL_AUTHORITY_VERIFICATION_REPORT.md); [EV-031](../compliance/EV-031_AUTHORITY_SOURCE_VERIFICATION_PACKAGE.md); [EV-035](../compliance/EV-035_APPROVAL_AUTHORITY_EVIDENCE_DOCKET.md) | Identify and verify an effective governing instrument, its scope, adoption, applicability, and the authority holder for the claimed approval and any inscription decision. |
 | **H-002 — Approval attestation incomplete** | **PENDING** | [CAR-2026-002](approvals/CAR-2026-002_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_RECORD.md); [CAA-2026-001](approvals/CAA-2026-001_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_ATTESTATION_RECORD.md) | Provide and review evidence for authority, decision, exact artifact, required ratification, and signatures; complete CAA-2026-001 only when evidence supports a result. A completed form alone is not sufficient. |
 | **H-003 — Inscription authorization not established** | **DEFERRED** | [CID-2026-001](inscriptions/CID-2026-001_MASTER_CODEX_v1.1_INSCRIPTION_DECISION_RECORD.md) | Resolve applicable authority and prerequisite holds, then obtain a separate inscription decision from verified authority that identifies the exact artifact and scope. Deferral is not authorization. |
 | **H-004 — Ratification and final artifact evidence incomplete** | **PENDING** | [EV-026](../compliance/EV-026_CONSTITUTIONAL_RATIFICATION_EVIDENCE_PACKAGE.md); [CID-2026-001](inscriptions/CID-2026-001_MASTER_CODEX_v1.1_INSCRIPTION_DECISION_RECORD.md) | Verify required ratification or establish by governing provision that it is not required; identify and preserve the exact final artifact, immutable reference, hash, and applicable constitutional signatures. |
@@ -50,7 +50,7 @@
 ## Current Deferrals
 
 | Deferral | Subject | Status | Supporting record | Reason |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | **D-001** | Master Codex v1.1 canonical inscription | **DEFERRED** | [CID-2026-001](inscriptions/CID-2026-001_MASTER_CODEX_v1.1_INSCRIPTION_DECISION_RECORD.md) | Authority and approval decision evidence are unresolved; ratification, final target identity, and required signatures are not verified. No inscription is authorized. |
 
 ## Seal-Status Reconciliation
@@ -67,9 +67,10 @@
 ## State Update and Review Log
 
 | Date | Reviewer | Scope and records checked | Change or result |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 2026-12-10 | Repository-scoped review; individual steward not designated | Evidence records and status claims listed above, through baseline commit `14f0d84` | Initial register snapshot created. Authority and decision evidence remain unresolved; CID-2026-001 remains DEFERRED. |
 | 2026-12-10 | Repository-scoped update; individual steward not designated | Evidence source baseline commit `5ee239c`; this snapshot adds CAA-2026-001 and the wording reconciliation | CAA-2026-001 opened with no outcome; historical seal wording clarified; H-006 resolved as a wording discrepancy only. Advancement-seal JSON remains pending. |
+| 2026-12-10 | Repository-scoped update; individual steward not designated | Baseline commit `8b87a69`; EV-035 docket and linked records | EV-035 opened as an evidence docket; CAA remains open with no outcome; authority and decision evidence remain unresolved. |
 
 ## Constitutional Notice
 

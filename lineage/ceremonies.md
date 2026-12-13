@@ -7,6 +7,7 @@
 ## What is a Ceremony?
 
 A ceremony is a formally documented, witnessed event involving:
+
 - Cryptographic signing
 - Governance decisions
 - Amendment votes
@@ -44,15 +45,18 @@ notes: [additional details]
 **Status**: Complete  
 
 **Participants**:
+
 - FreedomLink1 Collective (Root Authority)
 
 **Witnesses**:
+
 - Community (recorded for audit)
 
 **Purpose**:
 Formal ratification of FreedomLink1 governance charter and establishment of founding records.
 
 **Actions Taken**:
+
 1. ✓ Charter formally ratified
 2. ✓ Permissions matrix established
 3. ✓ Amendment protocol adopted
@@ -65,6 +69,7 @@ Formal ratification of FreedomLink1 governance charter and establishment of foun
 10. ✓ Genesis seal created
 
 **Documents Signed**:
+
 - `governance/charter.md`
 - `governance/permissions-matrix.md`
 - `governance/amendment-protocol.md`
@@ -73,6 +78,7 @@ Formal ratification of FreedomLink1 governance charter and establishment of foun
 - `PROCLAMATION.md`
 
 **Blockchain Anchor**:
+
 - Network: Ethereum Mainnet
 - Status: Pending transaction
 - Transaction Hash: [pending]
@@ -81,6 +87,7 @@ Formal ratification of FreedomLink1 governance charter and establishment of foun
 **Merkle Root**: [computed and verified]
 
 **Signatures**:
+
 - Root Authority: [signature pending]
 
 **Notes**:
@@ -100,6 +107,7 @@ Genesis ceremony marks official launch of FreedomLink1 system. All records creat
 Establishment of official repository and initial code push.
 
 **Actions Taken**:
+
 1. ✓ Repository `freedomlink1-root-build` created
 2. ✓ All documentation added
 3. ✓ Initial commit: 72 objects
@@ -107,7 +115,7 @@ Establishment of official repository and initial code push.
 5. ✓ Pushed to GitHub
 
 **Repository**:
-https://github.com/Stepease1/freedomlink1-root-build
+<https://github.com/Stepease1/freedomlink1-root-build>
 
 **Initial Commit Hash**:
 [recorded in git log]
@@ -119,24 +127,28 @@ https://github.com/Stepease1/freedomlink1-root-build
 ## Ceremony Categories
 
 ### Governance Ceremonies
+
 - Charter ratification
 - Amendment approvals
 - Election ceremonies
 - Major policy changes
 
 ### Technical Ceremonies
+
 - Key generation
 - Hash computation
 - Blockchain anchoring
 - Verification confirmations
 
 ### Milestone Ceremonies
+
 - Epoch transitions
 - Version releases
 - Anniversary celebrations
 - Major anniversaries
 
 ### Dispute Ceremonies
+
 - Appeal decisions
 - Sanction decisions
 - Arbitration results
@@ -145,11 +157,13 @@ https://github.com/Stepease1/freedomlink1-root-build
 ## Future Ceremonies (Projected)
 
 ### Q3 2026
+
 - First amendment period (September)
 - Contributor onboarding (ongoing)
 - Verification ceremony (August)
 
 ### Q4 2026
+
 - Epoch conclusion ceremony (December 31)
 - Annual review ceremony (December)
 - Genesis epoch seal (December 31)
@@ -157,6 +171,7 @@ https://github.com/Stepease1/freedomlink1-root-build
 ## Ceremony Archival
 
 All ceremonies are:
+
 1. Recorded in ceremony log
 2. Documented with signatures
 3. Archived in git repository
@@ -167,6 +182,7 @@ All ceremonies are:
 ## Witness Requirements
 
 ### For Critical Ceremonies
+
 - Minimum 2 independent witnesses
 - At least 1 external auditor
 - Public announcement of ceremony
@@ -174,6 +190,7 @@ All ceremonies are:
 - Recording for audit trail
 
 ### For Routine Ceremonies
+
 - Self-documentation acceptable
 - Internal logging sufficient
 - Community notification
@@ -182,6 +199,7 @@ All ceremonies are:
 ## Cryptographic Certification
 
 Each ceremony includes:
+
 - Participant signatures
 - Witness attestations
 - Merkle tree hash
@@ -192,6 +210,7 @@ Each ceremony includes:
 ## Ceremony Amendment
 
 Ceremonies cannot be modified after conclusion, but can be:
+
 - Corrected via amendment ceremony
 - Reversed via rollback ceremony
 - Supplemented with follow-up ceremony
@@ -200,6 +219,7 @@ Ceremonies cannot be modified after conclusion, but can be:
 ## Access and Verification
 
 This log is:
+
 - Publicly accessible
 - Cryptographically verifiable
 - Community auditable

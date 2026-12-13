@@ -1,4 +1,5 @@
 # 🜁 Rootstone‑I Identity Page  
+
 Hardware Sovereignty Anchor • Freedomlink1 Institution
 
 Rootstone‑I is the hardware root of trust for the Freedomlink1 sovereign institution.  

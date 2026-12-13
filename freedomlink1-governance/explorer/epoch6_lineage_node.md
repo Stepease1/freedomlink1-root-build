@@ -1,4 +1,5 @@
 # Epoch 6 — Lineage Node
+
 **Freedomlink1 Unified Layer — Constitutional Lineage Graph**  
 **Epoch:** 6
 **Graph Identity:** `freedomlink1/epoch/6`
@@ -9,6 +10,7 @@
 **Fingerprint:** `9C607FCB9EB4901C3F8A074B2C5599A6E7720198`
 
 ## **1. Node Purpose**
+
 This node records the Epoch 6 Seal, Explorer Entry, and Continuity Index as a linked epoch-level lineage chain. It prepares an epoch transition, aligns continuity surfaces, records continuity events, and acknowledges lineage anchors.
 
 For this entry, **Epoch 6** means the period declared by the Epoch 6 Seal following Epoch 5. The graph identity `freedomlink1/epoch/6` identifies this node within the Freedomlink1 epoch lineage graph.
@@ -22,6 +24,7 @@ For this entry, **Epoch 6** means the period declared by the Epoch 6 Seal follow
 | Epoch 6 Continuity Index | `9f5b584` | GPG signature verified |
 
 ## **3. Sovereign Verification**
+
 All three commits pass local GPG verification with the same key:
 
 - **Primary Key:** RSA-4096
@@ -37,6 +40,7 @@ git show --show-signature 9f5b584
 Verification is limited to the cryptographic validity of the commit signatures. Local GPG does not certify that the key belongs to the named signer; confirm the fingerprint through a trusted channel when signer identity must be established.
 
 ## **4. Epoch Binding**
+
 The Epoch 6 Seal declares Epoch 5 as the previous epoch, Epoch 6 as the new epoch, and continuity as required. Subsystem binding requires traceable Epoch 6 artifacts for Editorial, Treasury, Agency, SCL, Rootstone-I, and the Unified Layer Charter.
 
 This node records the epoch-level chain only and does not assert that every subsystem lineage chain is complete. The Epoch 6 Merkle root and integrity snapshot are recorded separately. The seal JSON's `seal_status` is `finalized`; its `signature_status` remains `unsigned` because the JSON payload is not individually signed.

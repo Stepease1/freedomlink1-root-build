@@ -1,4 +1,5 @@
 # ✦ Freedomlink1 Proposal Submission Portal  
+
 Sovereign Digital Institution • Governance Intake Layer
 
 This portal provides the official interface for submitting governance proposals to the Freedomlink1 institution. All proposals must comply with the Sovereign Codex, Unified Layer bindings, and lineage continuity rules.
@@ -27,31 +28,40 @@ These requirements ensure proposals integrate cleanly into the institution.
 ## ✦ Proposal Template
 
 Submitters must use the following template:
-# Proposal: <Title>
+
+## Proposal: [Title]
 
 ## Summary
-<Brief description of the proposal>
+
+[Brief description of the proposal]
 
 ## Rationale
-<Why this proposal is necessary>
+
+[Why this proposal is necessary]
 
 ## Codex Compliance
-<Relevant Codex clauses and bindings>
+
+[Relevant Codex clauses and bindings]
 
 ## Lineage Impact
-<Epoch references, anchors, seals, continuity implications>
+
+[Epoch references, anchors, seals, continuity implications]
 
 ## Treasury Impact
-<Financial or PPTF implications, if any>
+
+[Financial or PPTF implications, if any]
 
 ## Implementation Plan
-<Steps required to enact the proposal>
+
+[Steps required to enact the proposal]
 
 ## Amendment Requirements
-<If modifying existing artifacts, specify changes>
+
+[If modifying existing artifacts, specify changes]
 
 ## Attachments
-<List any supporting documents>
+
+[List any supporting documents]
 
 This template ensures sovereign consistency across all proposals.
 

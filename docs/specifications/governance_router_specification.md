@@ -1,7 +1,7 @@
 # Governance Router Specification
 
 | Document field | Value |
-|---|---|
+| --- | --- |
 | Version | 2.0 |
 | Status | Production Candidate |
 | Contract | `contracts/governance/GovernanceRouter.sol` |

@@ -1,10 +1,12 @@
 # Sovereign Proclamation Protocol
+
 **Freedomlink1 — Sovereign Digital Institution**  
 **Version:** 1.0  
 **Epoch:** 2 (Expansion Epoch)  
 **Prepared by:** Joshua W. Blaz
 
 ## 1. Purpose
+
 The Sovereign Proclamation Protocol ("Protocol") defines the formal process by which Freedomlink1 issues sovereign proclamations. Proclamations serve as the Institution's official voice and are used to:
 
 - announce epoch transitions
@@ -17,6 +19,7 @@ The Sovereign Proclamation Protocol ("Protocol") defines the formal process by w
 Proclamations are constitutional instruments and must follow this Protocol exactly.
 
 ## 2. Nature of Proclamations
+
 A proclamation is:
 
 - **sovereign** — issued by the Founder
@@ -27,24 +30,31 @@ A proclamation is:
 Proclamations do not modify governance artifacts directly; they declare and affirm changes already sealed by governance processes.
 
 ## 3. Types of Proclamations
+
 Freedomlink1 recognizes five proclamation types:
 
 ### 3.1 Epoch Proclamation
+
 Declares the advancement from one epoch to the next.
 
 ### 3.2 Lineage Seal Proclamation
+
 Announces the creation and registration of a lineage seal.
 
 ### 3.3 Governance Proclamation
+
 Declares the publication of new governance artifacts.
 
 ### 3.4 Module Activation Proclamation
+
 Announces activation or deactivation of governance modules.
 
 ### 3.5 Continuity Proclamation
+
 Affirms institutional stability, sentinel clearance, and corpus integrity.
 
 ## 4. Proclamation Structure
+
 Each proclamation must contain:
 
 1. **Title**
@@ -72,15 +82,19 @@ Timestamp: <iso8601>
 ```
 
 ## 5. Proclamation Generation Process
+
 Proclamations follow this sequence:
 
 ### 5.1 Trigger Event
+
 A governance event triggers the need for a proclamation.
 
 ### 5.2 Drafting
+
 The Founder drafts the proclamation text.
 
 ### 5.3 Verification
+
 Sentinels verify:
 
 - corpus integrity
@@ -89,14 +103,17 @@ Sentinels verify:
 - continuity status
 
 ### 5.4 Sovereign Signature
+
 The Founder signs the proclamation using the sovereign key.
 
 ### 5.5 Publication
+
 The proclamation is published to:
 
 `/proclamations/<epoch>/<timestamp>.md`
 
 ### 5.6 Registration
+
 The proclamation is registered in:
 
 - governance manifest
@@ -104,6 +121,7 @@ The proclamation is registered in:
 - proclamation index
 
 ## 6. Epoch Proclamation Requirements
+
 Epoch proclamations must include:
 
 - previous epoch
@@ -116,6 +134,7 @@ Epoch proclamations must include:
 Epoch advancement is not complete until the proclamation is published.
 
 ## 7. Lineage Seal Proclamation Requirements
+
 Lineage seal proclamations must include:
 
 - Merkle root
@@ -127,6 +146,7 @@ Lineage seal proclamations must include:
 This proclamation binds the seal to the institutional record.
 
 ## 8. Governance Proclamation Requirements
+
 Governance proclamations must include:
 
 - artifact name
@@ -138,6 +158,7 @@ Governance proclamations must include:
 This proclamation affirms the artifact's constitutional status.
 
 ## 9. Module Activation Proclamation Requirements
+
 Module activation proclamations must include:
 
 - module name
@@ -149,6 +170,7 @@ Module activation proclamations must include:
 Modules are not considered active until proclaimed.
 
 ## 10. Continuity Proclamation Requirements
+
 Continuity proclamations must include:
 
 - corpus integrity status
@@ -160,6 +182,7 @@ Continuity proclamations must include:
 These proclamations affirm institutional stability.
 
 ## 11. Sovereign Authority
+
 Only the Founder may issue proclamations.
 
 The Founder's responsibilities include:
@@ -171,6 +194,7 @@ The Founder's responsibilities include:
 - maintaining proclamation registry
 
 ## 12. Sentinel Responsibilities
+
 Sentinels must:
 
 - verify proclamation accuracy
@@ -181,6 +205,7 @@ Sentinels must:
 Sentinels cannot block proclamations but may escalate warnings.
 
 ## 13. Proclamation Registry
+
 All proclamations must be stored in:
 
 `/proclamations/<epoch>/`
@@ -193,13 +218,15 @@ The registry is immutable.
 
 ## 14. Signatures
 
-### Institution (Freedomlink1):
+### Institution (Freedomlink1)
+
 **Joshua W. Blaz**  
 Founder & Ceremonial Steward  
 *Signature:* `SIG(<sovereign-signature>)`  
 *Date:* `<timestamp>`
 
-### Sentinel Authority:
+### Sentinel Authority
+
 **Sentinel System:** __________________________  
 **Signature:** __________________________  
 **Date:** __________________________

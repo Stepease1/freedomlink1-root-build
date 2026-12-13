@@ -1,4 +1,5 @@
 # ✦ Governance Review Cycle  
+
 Freedomlink1 Sovereign Institution • Governance Process Layer
 
 The Governance Review Cycle defines how proposals move through the Freedomlink1 institution.  
@@ -169,7 +170,6 @@ These rules ensure proposals strengthen the institution rather than destabilize 
 
 The Governance Review Cycle ensures that all institutional change is sovereign, stable, and lineage‑anchored.  
 It is the procedural backbone of Freedomlink1’s governance system.
-
 
 Freedomlink1 Governance
 Sovereign Review Cycle

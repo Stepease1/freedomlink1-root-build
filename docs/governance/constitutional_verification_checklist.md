@@ -1,7 +1,7 @@
 # Constitutional Verification Checklist
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Document ID | CVC-2026-001 |
 | Version | 1.0 |
 | Classification | Governance Verification Artifact |
@@ -18,7 +18,7 @@ Completing the checklist does not establish authority or approval. It records ve
 ## Verification Outcome Scale
 
 | Status | Meaning |
-|---|---|
+| --- | --- |
 | **VERIFIED** | Evidence fully supports the claim within the documented review scope. |
 | **PARTIALLY VERIFIED** | Some evidence exists, but material gaps remain. |
 | **UNVERIFIED** | Evidence has not been independently validated. |
@@ -30,7 +30,7 @@ For general evidence and governance statuses, use the [Evidence Status Legend](a
 ## Review Record
 
 | Field | Entry |
-|---|---|
+| --- | --- |
 | Reviewer | NOT RECORDED |
 | Reviewer role and authority reference | NOT RECORDED |
 | Review date | NOT RECORDED |
@@ -55,9 +55,7 @@ For general evidence and governance statuses, use the [Evidence Status Legend](a
 
 **Reviewer Notes:**
 
-
 **Evidence References:**
-
 
 ## Section 2 — Authority Source Verification
 
@@ -75,7 +73,6 @@ For general evidence and governance statuses, use the [Evidence Status Legend](a
 
 **Evidence References:**
 
-
 ## Section 3 — Review Authority Verification
 
 - [ ] Review authority identified
@@ -88,7 +85,6 @@ For general evidence and governance statuses, use the [Evidence Status Legend](a
 **Verification Status:** NOT REVIEWED
 
 **Evidence References:**
-
 
 ## Section 4 — Constitutional Review Verification
 
@@ -103,7 +99,6 @@ For general evidence and governance statuses, use the [Evidence Status Legend](a
 **Verification Status:** NOT REVIEWED
 
 **Evidence References:**
-
 
 ## Section 5 — Assembly Decision Verification
 
@@ -121,7 +116,6 @@ For general evidence and governance statuses, use the [Evidence Status Legend](a
 
 **Evidence References:**
 
-
 ## Section 6 — Ratification Verification
 
 - [ ] Ratifying authority identified
@@ -135,7 +129,6 @@ For general evidence and governance statuses, use the [Evidence Status Legend](a
 **Verification Status:** NOT REVIEWED
 
 **Evidence References:**
-
 
 ## Section 7 — Signature Verification
 
@@ -151,7 +144,6 @@ For general evidence and governance statuses, use the [Evidence Status Legend](a
 
 **Evidence References:**
 
-
 ## Section 8 — Inscription Verification
 
 - [ ] Inscription authority identified
@@ -166,7 +158,6 @@ For general evidence and governance statuses, use the [Evidence Status Legend](a
 
 **Evidence References:**
 
-
 ## Section 9 — Canonical Status Verification
 
 - [ ] Canonical record identified
@@ -180,7 +171,6 @@ For general evidence and governance statuses, use the [Evidence Status Legend](a
 
 **Evidence References:**
 
-
 ## Section 10 — Ledger Verification
 
 - [ ] Ledger authority established
@@ -193,7 +183,6 @@ For general evidence and governance statuses, use the [Evidence Status Legend](a
 **Verification Status:** NOT REVIEWED
 
 **Evidence References:**
-
 
 ## Section 11 — Evidence Sufficiency Assessment
 
@@ -242,27 +231,21 @@ For general evidence and governance statuses, use the [Evidence Status Legend](a
 
 **Rationale and material gaps:**
 
-
 ## Section 12 — Reviewer Certification
 
 **Reviewer:**
 
-
 **Role:**
-
 
 **Review Date:**
 
-
 **Scope:**
-
 
 **Statement:**
 
 > I certify that this verification was performed using the evidence available within the documented review scope. Findings apply only to reviewed evidence and do not imply authority, approval, legitimacy, or status beyond what the evidence supports.
 
 **Signature Reference:**
-
 
 ## Constitutional Verification Principle
 

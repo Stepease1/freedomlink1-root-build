@@ -1,7 +1,7 @@
 # Governance Router Hardening
 
 | Document field | Value |
-|---|---|
+| --- | --- |
 | Classification | Governance Hardening Release |
 | Artifact | Governance Router v2.0 |
 | Status | Production Candidate |

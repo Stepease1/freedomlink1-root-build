@@ -1,4 +1,5 @@
 # ✦ Unified Layer Stewardship Charter
+
 Freedomlink1 Unified Layer • Stewardship Charter
 
 The Unified Layer Stewardship Charter describes the steward role, responsibilities, constraints, and authority boundaries within the Freedomlink1 Institution. Stewards support institutional continuity, verification, governance records, lineage integrity, hardware trust references, economic alignment, and Unified Layer coherence.
@@ -21,7 +22,7 @@ Stewards are responsible for maintaining accurate institutional records across l
 
 ---
 
-# ✦ 1. Definition of a Steward
+## ✦ 1. Definition of a Steward
 
 A steward is a person assigned responsibilities under applicable institutional governance instruments. Within the scope of those responsibilities, a steward may:
 
@@ -37,7 +38,7 @@ The binding's GovernanceRouter and AccessControl fields are declarations; they d
 
 ---
 
-# ✦ 2. Steward Authority
+## ✦ 2. Steward Authority
 
 Within applicable governance instruments and recorded approvals, stewards may have responsibilities to:
 
@@ -74,7 +75,7 @@ This charter does not confer autonomous authority. Each action remains subject t
 
 ---
 
-# ✦ 3. Steward Responsibilities
+## ✦ 3. Steward Responsibilities
 
 Stewards should:
 
@@ -120,7 +121,7 @@ Keep cross-layer documents consistent while preserving the verification scope of
 
 ---
 
-# ✦ 4. Steward Constraints
+## ✦ 4. Steward Constraints
 
 Stewards are constrained by the following requirements:
 
@@ -158,7 +159,7 @@ Record hardware metadata and attestation separately. A Rootstone-I reference alo
 
 ---
 
-# ✦ 5. Steward Interaction with Institutional Layers
+## ✦ 5. Steward Interaction with Institutional Layers
 
 ### **Governance Layer**
 
@@ -186,7 +187,7 @@ Stewards maintain verification reports, continuity documents, registries, and na
 
 ---
 
-# ✦ 6. Steward Verification Duties
+## ✦ 6. Steward Verification Duties
 
 ### **Run Drift Detection When Appropriate**
 
@@ -217,7 +218,7 @@ Verification remains subject to steward review and applicable governance approva
 
 ---
 
-# ✦ 7. Steward Continuity Duties
+## ✦ 7. Steward Continuity Duties
 
 Stewards should:
 
@@ -232,7 +233,7 @@ Continuity work must not convert descriptive documents into substitutes for auth
 
 ---
 
-# ✦ 8. Steward Governance Duties
+## ✦ 8. Steward Governance Duties
 
 Use the FL1-C Governance Ceremony when required by the applicable process. The ceremony provides a structured record for:
 
@@ -245,7 +246,7 @@ It does not itself establish authorization, perform attestations, execute action
 
 ---
 
-# ✦ 9. Steward Documentation Duties
+## ✦ 9. Steward Documentation Duties
 
 Stewards should:
 
@@ -259,7 +260,7 @@ Documentation records institutional claims; it does not independently prove them
 
 ---
 
-# ✦ 10. Steward Conduct
+## ✦ 10. Steward Conduct
 
 Stewards should:
 
@@ -275,7 +276,7 @@ Stewardship requires both care for institutional continuity and candor about wha
 
 ---
 
-# ✦ Closing
+## ✦ Closing
 
 The Unified Layer Stewardship Charter describes the steward role and its boundaries within the Freedomlink1 Institution. It supports governance, lineage, identity, hardware-trust, economic-continuity, and Unified Layer stewardship while distinguishing responsibility from authority and documentation from independently verified operation.
 

@@ -3,7 +3,7 @@
 ## CAR-2026-001
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Subject | FreedomLink1 Constitution v1.0 |
 | Epoch context | 7 |
 | Record status | Proposed resolution; decision not recorded |
@@ -27,7 +27,7 @@ This motion is proposed for consideration. No mover, seconder, vote, or decision
 ## Authority and Procedure
 
 | Required information | Record |
-|---|---|
+| --- | --- |
 | Instrument establishing the assembly's authority | PENDING |
 | Authorized assembly or decision-maker | PENDING |
 | Applicable notice and eligibility requirements | PENDING |
@@ -44,7 +44,7 @@ See the [Constitutional Decision Framework](constitutional_decision_framework.md
 ## Decision Record
 
 | Field | Record |
-|---|---|
+| --- | --- |
 | Outcome | NOT RECORDED |
 | Status | PENDING |
 | Decision date | PENDING |
@@ -76,7 +76,7 @@ A separate ratification decision and any later inscription require their own aut
 No attestation is made by this template.
 
 | Field | Record |
-|---|---|
+| --- | --- |
 | Authorized representative | PENDING |
 | Role and authority | PENDING |
 | Signature reference | PENDING |

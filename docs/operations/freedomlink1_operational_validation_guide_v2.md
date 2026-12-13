@@ -1,7 +1,7 @@
 # Operational Validation Guide
 
 | Document field | Value |
-|---|---|
+| --- | --- |
 | Classification | Operational Governance Artifact |
 | Maintainer | Joshua W. Blaz |
 | Institution | FreedomLink1 |
@@ -17,7 +17,7 @@ This guide describes repository, documentation, governance, contract, deployment
 The following statements are supported by repository records or validation runs performed on 2026-11-30. They describe only the checked-in repository and this local validation; they are not claims of production deployment or independent audit.
 
 | Area | Repository-recorded status |
-|---|---|
+| --- | --- |
 | Governance status | Constitutional Assembly Candidate |
 | Current epoch | Epoch 7 — Active in the canonical ledger |
 | Epoch authority | Canonical Epoch Ledger (`lineage/epoch-ledger.md`) |
@@ -231,7 +231,7 @@ Rootstone-I remains under active development. Current documentation reflects arc
 Results from local validation performed on 2026-11-30:
 
 | Check | Status | Command / location | Result |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Documentation | PASS | Repository root: `python -m mkdocs build --strict` | Succeeded; exit code 0 |
 | MkDocs navigation | PASS | Generated site: `site/operations/freedomlink1_operational_validation_guide_v2/index.html` | Guide page generated from configured navigation |
 | Contract compilation | PASS | `freedomlink1-root`: `npm run compile` | Hardhat compile command succeeded; nothing needed recompilation |
@@ -259,7 +259,7 @@ The executed review record for this guide release candidate is [RL-2026-001](../
 ## Quick Reference
 
 | Quick reference | Status |
-|---|---|
+| --- | --- |
 | Root Build | FreedomLink1 Root Build v1.2 |
 | Governance Status | Constitutional Assembly Candidate |
 | Epoch Status | Active (Epoch 7; advancement-seal JSON pending; separate `SEAL-E7-001` text payload signed and locally verified) |
@@ -275,7 +275,7 @@ npm test
 ## Sign-Off
 
 | Sign-off field | Value |
-|---|---|
+| --- | --- |
 | Maintainer | Joshua W. Blaz |
 | Institution | FreedomLink1 |
 | Authority | FreedomLink1 Governance Framework |

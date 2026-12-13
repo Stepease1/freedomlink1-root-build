@@ -1,4 +1,5 @@
 # Lineage Drift Protocol
+
 ## Freedomlink1 — Genesis Epoch
 
 This protocol defines the required actions when lineage drift is detected by the Integrity Monitor.
@@ -8,6 +9,7 @@ This protocol defines the required actions when lineage drift is detected by the
 ## I. Definition of Drift
 
 Lineage drift occurs when:
+
 - Epoch ledger changes unexpectedly  
 - Module registry changes without ceremony  
 - POC registry changes without graduation  
@@ -18,9 +20,11 @@ Lineage drift occurs when:
 ## II. Detection
 
 Triggered by:
-```
+
+```text
 python3 scripts/lineage_diff.py
 ```
+
 If any field reports `YES`, drift is present.
 
 ---
@@ -39,16 +43,19 @@ If any field reports `YES`, drift is present.
 ## IV. Drift Classification
 
 ### Type A — Benign Drift  
+
 - Expected module activation  
 - Expected POC graduation  
 - Expected epoch advancement  
 
 ### Type B — Suspicious Drift  
+
 - Unexpected registry changes  
 - Missing lineage entries  
 - Hash mismatch  
 
 ### Type C — Critical Drift  
+
 - Corruption  
 - Malformed lineage  
 - Signature mismatch  
@@ -58,15 +65,20 @@ If any field reports `YES`, drift is present.
 ## V. Drift Resolution
 
 ### Step 1 — Reconcile lineage
-```
+
+```text
 python3 scripts/verify_lineage.py lineage/
 ```
+
 ### Step 2 — Regenerate snapshot
-```
+
+```text
 python3 scripts/lineage_diff.py
 ```
+
 ### Step 3 — Log resolution
-```
+
+```text
 python3 scripts/update_logbook.py "Lineage Drift Resolved"
 ```
 

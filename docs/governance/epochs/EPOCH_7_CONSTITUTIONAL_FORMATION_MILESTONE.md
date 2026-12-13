@@ -1,7 +1,7 @@
 # Epoch 7 Constitutional Formation Milestone
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Classification | Epoch Governance Milestone Record |
 | Status | Informational; records repository documentation state |
 | Epoch | 7 |

@@ -54,6 +54,7 @@ This entry defines the editorial scope for future institutional artifacts. It do
 ## ✦ Editorial Subsystem Declaration
 
 > I declare the following Editorial Subsystem components for institutional reference:
+>
 > - [Sovereign Editorial Charter](../freedomlink1_institutional_style_guide.md)
 > - [Style Guide Enforcement Checklist](../freedomlink1_style_guide_enforcement_checklist.md)
 > - [Style Guide Linting Ruleset](../style_guide_linting_ruleset.md)
@@ -65,6 +66,7 @@ This entry defines the editorial scope for future institutional artifacts. It do
 ## ✦ Multi-Surface Recording
 
 > I record this Codex entry across all required institutional surfaces:
+>
 > - governance surfaces
 > - continuity surfaces
 > - verification surfaces

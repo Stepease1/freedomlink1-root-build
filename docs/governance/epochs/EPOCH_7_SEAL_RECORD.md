@@ -3,7 +3,7 @@
 ## FreedomLink1 Epoch Governance Record
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Classification | Governance Record |
 | Status | Signed |
 | Authority | Canonical Epoch Ledger |
@@ -22,7 +22,7 @@ Authority for Epoch 7 derives from the Canonical Epoch Ledger and not from this 
 ## Epoch 7 Governance State
 
 | Item | Status |
-|---|---|
+| --- | --- |
 | Epoch Activation | VERIFIED |
 | Canonical Ledger | VERIFIED |
 | Lineage Reconciliation | VERIFIED |
@@ -45,7 +45,7 @@ Authority for Epoch 7 derives from the Canonical Epoch Ledger and not from this 
 ### Ledger References
 
 | Ledger reference | Path |
-|---|---|
+| --- | --- |
 | Primary Authority | `lineage/epoch-ledger.md` |
 | Machine-Readable Ledger | `lineage/epoch_ledger.json` |
 
@@ -98,7 +98,7 @@ The seal serves as a governance milestone marking completion of Epoch 7 record p
 ## Seal Metadata
 
 | Item | Value |
-|---|---|
+| --- | --- |
 | Epoch Identifier | `EPOCH-007` |
 | Seal Identifier | `SEAL-E7-001` |
 | Seal Hash | `A2EF06E141552FD41066F7C54DAEDC107408290CCD768C8B53AC9C9148FAD6CD` |
@@ -109,7 +109,7 @@ The seal serves as a governance milestone marking completion of Epoch 7 record p
 ## Seal Execution Record
 
 | Item | Value |
-|---|---|
+| --- | --- |
 | Current Status | SIGNED |
 | Execution Date | 2026-12-08 |
 | Signing Authority | Joshua W. Blaz |
@@ -152,14 +152,14 @@ This artifact records the sealing process only.
 Attestation for the signed seal payload:
 
 | Item | Value |
-|---|---|
+| --- | --- |
 | Authority | Joshua W. Blaz |
 | Signature | `epoch7_seal_payload.txt.asc` |
 | Date | 2026-12-08 |
 | Verification | VERIFIED |
 
 | Record field | Value |
-|---|---|
+| --- | --- |
 | Classification | Governance Record |
 | Status | Signed |
 | Authority | Canonical Epoch Ledger |

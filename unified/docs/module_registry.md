@@ -1,4 +1,5 @@
 # ✦ Unified Layer Module Registry
+
 Freedomlink1 Unified Layer • Institutional Module Index
 
 The Unified Layer Module Registry is the index of institutional modules represented in the Freedomlink1 Unified Layer. Modules cover governance, lineage, identity, hardware, economic, and Unified Layer concerns, including components documented during Epoch 6 continuity.
@@ -20,7 +21,7 @@ Local verification statements below are limited to the checks described in the [
 
 ---
 
-# ✦ Registered Institutional Modules
+## ✦ Registered Institutional Modules
 
 The following modules and documentation surfaces are currently represented in local Unified Layer metadata or documentation.
 
@@ -180,7 +181,7 @@ See the [Unified Layer Continuity Report](unified_layer_continuity.md).
 
 ---
 
-# ✦ Registry Structure
+## ✦ Registry Structure
 
 Each module entry includes:
 
@@ -195,7 +196,7 @@ This structure keeps declared integration distinct from independently verified o
 
 ---
 
-# ✦ Registry Expansion
+## ✦ Registry Expansion
 
 Future entries may include:
 
@@ -211,7 +212,7 @@ Before listing a new module, record its declared configuration and supporting do
 
 ---
 
-# ✦ Closing
+## ✦ Closing
 
 The Unified Layer Module Registry indexes modules represented in local Freedomlink1 metadata and documentation. It supports visibility and review across governance, lineage, identity, hardware, economic, and Unified Layer concerns without implying that listed systems are deployed or operational.
 

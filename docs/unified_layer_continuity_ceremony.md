@@ -1,4 +1,5 @@
 # ✦ Unified Layer Sovereign Continuity Ceremony
+
 Freedomlink1 Unified Layer • Epoch Transition Review
 
 This template records steward review while preparing an epoch transition. It does not grant authority, verify runtime behavior, validate chain state, or perform the epoch transition. Complete it with evidence actually reviewed; ceremonial language is not a substitute for approval, signatures, or authoritative records.
@@ -22,7 +23,7 @@ This ceremony documents a review and its evidence references. It is not the auth
 
 ---
 
-# ✦ 1. Ceremony Invocation
+## ✦ 1. Ceremony Invocation
 
 The steward may open by stating:
 
@@ -30,7 +31,7 @@ The steward may open by stating:
 
 ---
 
-# ✦ 2. Authority Evidence Review
+## ✦ 2. Authority Evidence Review
 
 Record the applicable authority and approval evidence:
 
@@ -47,7 +48,7 @@ Do not proceed to an authoritative transition while required authorization or si
 
 ---
 
-# ✦ 3. Lineage Continuity Review
+## ✦ 3. Lineage Continuity Review
 
 **Authoritative Epoch Record:** `lineage/epoch_ledger.json`  
 **Relevant Anchors / Events:** `[paths and event identifiers]`  
@@ -62,7 +63,7 @@ Follow the Epoch Advancement Protocol for required lineage, module, proof-of-con
 
 ---
 
-# ✦ 4. Identity Provenance Review
+## ✦ 4. Identity Provenance Review
 
 **Identity Evidence Reference:** `[applicable evidence for responsible actors]`  
 **Review Result:** `[confirmed under applicable process / pending / not assessed]`
@@ -75,7 +76,7 @@ FL1-C creator metadata or a ceremony affirmation does not attest the identity or
 
 ---
 
-# ✦ 5. Hardware Trust Review
+## ✦ 5. Hardware Trust Review
 
 **Declared Hardware Reference:** Rootstone-I  
 **Evidence Reference:** `[metadata or separately collected attestation]`  
@@ -89,7 +90,7 @@ This ceremony does not invoke hardware or perform attestation.
 
 ---
 
-# ✦ 6. Economic Continuity Review
+## ✦ 6. Economic Continuity Review
 
 **Policy Reference:** [Root Build Economic Continuity Charter](root_build_economic_continuity_charter.md)  
 **Treasury Policy / Approval Reference:** `[applicable PPTF record]`  
@@ -101,7 +102,7 @@ The steward may state:
 
 ---
 
-# ✦ 7. Unified Layer Verification Review
+## ✦ 7. Unified Layer Verification Review
 
 ### **Run Drift Detection When Appropriate**
 
@@ -127,7 +128,7 @@ The steward may state:
 
 ---
 
-# ✦ 8. Continuity Action Declaration
+## ✦ 8. Continuity Action Declaration
 
 Record the proposed continuity action in specific, human-readable terms:
 
@@ -137,7 +138,7 @@ Examples include preparing a transition record, reviewing epoch metadata, or upd
 
 ---
 
-# ✦ 9. Continuity and Recordkeeping
+## ✦ 9. Continuity and Recordkeeping
 
 Identify authoritative records and supporting documents that actually require an update:
 
@@ -158,7 +159,7 @@ Update supporting surfaces only when their content is affected and evidence is a
 
 ---
 
-# ✦ 10. Ceremony Closure
+## ✦ 10. Ceremony Closure
 
 The steward may close by stating:
 
@@ -166,7 +167,7 @@ The steward may close by stating:
 
 ---
 
-# ✦ Steward Responsibilities
+## ✦ Steward Responsibilities
 
 Stewards using this template should:
 
@@ -181,7 +182,7 @@ Stewards using this template should:
 
 ---
 
-# ✦ Closing
+## ✦ Closing
 
 The Unified Layer Sovereign Continuity Ceremony provides a structured record for steward review while preparing an epoch transition. It supports continuity and transparency while preserving the distinction between ceremony, authority, execution, authoritative records, and independently verified evidence.
 

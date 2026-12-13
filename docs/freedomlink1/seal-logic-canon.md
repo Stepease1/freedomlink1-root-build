@@ -4,13 +4,16 @@ layout: default
 permalink: /freedomlink1/seal-logic-canon
 ---
 
-# Freedomlink1 Seal Logic & Cryptographic Canon
+## Freedomlink1 Seal Logic & Cryptographic Canon
+
 ## Hashing, Signing, Preimages, and Verification
 
 ### Overview
+
 The Seal Logic Canon defines how Freedomlink1 produces canonical artifacts that represent institutional continuity, lineage, and ceremony.
 
 It specifies:
+
 - cryptographic primitives  
 - seal formats  
 - preimage construction rules  
@@ -30,6 +33,7 @@ It specifies:
 ## Seal format
 
 A canonical seal artifact includes:
+
 - seal type  
 - seal counter  
 - epoch/cycle metadata  
@@ -45,6 +49,7 @@ All seals are serialized in a deterministic format and anchored to the Merkle Fo
 ## Preimage rules
 
 Preimages are assembled from:
+
 - ceremony time state  
 - artifact lineage roots  
 - steward identities  
@@ -58,6 +63,7 @@ Preimages are loaded into Rootstone-I and consumed by the Seal Engine.
 ## Verification
 
 Verification consists of:
+
 1. Recomputing the seal hash from the preimage  
 2. Validating the signature against the expected public key  
 3. Confirming the seal counter and epoch/cycle metadata  

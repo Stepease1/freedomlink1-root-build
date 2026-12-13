@@ -1,7 +1,7 @@
 # EV-030 Constitutional Formation Status Report
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Evidence ID | EV-030 |
 | Document ID | CFSR-2026-001 |
 | Version | 1.0 |
@@ -21,7 +21,7 @@ The Epoch 7 repository position includes a Constitution candidate and proposed a
 This suite establishes documentation and traceability frameworks. It does not establish constitutional authority, ratification, inscription, or canonical status.
 
 | Area | Repository state | Constitutional finding |
-|---|---|---|
+| --- | --- | --- |
 | Governance evidence framework | PRESENT | Framework presence only |
 | Authority provenance framework | PRESENT | Authority not established |
 | Authority source inventory | COMPLETE | EV-031 identified five candidate source groups; inventory completion is not source verification |
@@ -44,7 +44,7 @@ This suite establishes documentation and traceability frameworks. It does not es
 The following are repository milestones supported by the presence of the cited artifacts:
 
 | Milestone | Repository evidence | Supported status |
-|---|---|---|
+| --- | --- | --- |
 | Constitutional candidate created | [FREEDOMLINK1 Constitution v1.0](../governance/FREEDOMLINK1_CONSTITUTION_v1.0.md) | PRESENT AS CANDIDATE |
 | Review framework established | [Constitutional Verification Checklist](../governance/constitutional_verification_checklist.md) | PRESENT AS PROPOSED FRAMEWORK |
 | Decision framework established | [Constitutional Decision Framework](../governance/constitutional_decision_framework.md) | PRESENT AS PROPOSED FRAMEWORK |
@@ -58,7 +58,7 @@ The following are repository milestones supported by the presence of the cited a
 ## 3. Evidence Inventory
 
 | Artifact | Role | Current status |
-|---|---|---|
+| --- | --- | --- |
 | EV-021 Constitution v1.0 activation package | Candidate constitution and proposed support templates | Candidate; not ratified, signed, or inscribed |
 | EV-022 Constitutional Decision Framework | Proposed decision and evidence framework | Proposed; not approved authority instrument |
 | EV-023 Authority Provenance Record | Proposed authority audit template | Proposed; review not completed |
@@ -94,7 +94,7 @@ The strict MkDocs build verifies documentation navigation and generated pages on
 EV-025 identifies the evidence needed to assess governing authority, but does not independently verify an external instrument or completed constitutional act.
 
 | Authority question | Result |
-|---|---|
+| --- | --- |
 | Candidate text present | VERIFIED within repository scope |
 | Governing authority instrument | NOT ESTABLISHED |
 | Authority scope and effective status | NOT ESTABLISHED |
@@ -109,7 +109,7 @@ EV-025 identifies the evidence needed to assess governing authority, but does no
 EV-026 identifies the required evidence but supplies no completed ratification finding. The following items remain unresolved:
 
 | Required ratification evidence | Status |
-|---|---|
+| --- | --- |
 | Authority instrument | NOT PROVIDED |
 | Decision record | NOT PROVIDED |
 | Voting evidence | NOT PROVIDED |
@@ -125,7 +125,7 @@ EV-026 identifies the required evidence but supplies no completed ratification f
 EV-027 defines criteria for a future inscription claim but does not record or establish an inscription.
 
 | Inscription category | Repository status |
-|---|---|
+| --- | --- |
 | Authority verification | NOT VERIFIED |
 | Ratification verification | NOT VERIFIED |
 | Artifact integrity verification | NOT VERIFIED |
@@ -142,7 +142,7 @@ EV-027 defines criteria for a future inscription claim but does not record or es
 EV-028 provides future validation criteria. It does not designate an artifact as canonical or establish authority.
 
 | Canonical authority category | Repository status |
-|---|---|
+| --- | --- |
 | Governing authority | NOT VERIFIED |
 | Ratification authority | NOT ESTABLISHED |
 | Inscription evidence | NOT VERIFIED |
@@ -177,7 +177,7 @@ Mark an item complete only after the precise evidence reference, method, scope, 
 ## EV-025 Through EV-031 Coverage Audit
 
 | Artifact | Required purpose | Coverage in EV-030 | Unsupported conclusion to avoid |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | EV-025 | Assess currently available authority evidence within a stated scope | Covered in authority, verification, and evidence inventory sections | EV-030 must not treat preliminary repository verification as constitutional authority |
 | EV-026 | Identify required ratification evidence | Covered in ratification assessment and outstanding checklist | EV-030 must not describe package presence or submission as ratification |
 | EV-027 | Define evidence requirements for a future inscription claim | Covered in inscription assessment | EV-030 must not infer inscription from document, commit, or publication presence |

@@ -3,7 +3,7 @@
 ## Candidate: FreedomLink1 Constitution v1.0
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Record status | Template — inscription not performed |
 | Constitution status | Candidate |
 | Epoch context | 7 |
@@ -18,7 +18,7 @@ No inscription declaration is made. Complete this section only after an authoriz
 ## Constitutional Status Transition
 
 | Status field | Current verified state | Future state, only if authorized |
-|---|---|---|
+| --- | --- | --- |
 | Previous status | Candidate | Candidate |
 | Ratification | Not evidenced | Pending authorized decision |
 | Inscription | Not performed | Pending verified inscription |
@@ -28,7 +28,7 @@ No inscription declaration is made. Complete this section only after an authoriz
 ## Required Inscription Evidence
 
 | Evidence | Reference |
-|---|---|
+| --- | --- |
 | Approved constitutional revision and hash | PENDING |
 | Ratification decision | PENDING |
 | Authority instrument | PENDING |
@@ -40,7 +40,7 @@ No inscription declaration is made. Complete this section only after an authoriz
 ## Inscription Result
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Result | NOT PERFORMED |
 | Inscribing authority | PENDING |
 | Inscription date | PENDING |

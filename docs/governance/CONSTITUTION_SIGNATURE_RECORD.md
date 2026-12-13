@@ -3,7 +3,7 @@
 ## Candidate: FreedomLink1 Constitution v1.0
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Record status | Reserved template — no constitutional signature recorded |
 | Constitution status | Candidate; not ratified or inscribed |
 | Signature status | PENDING |
@@ -19,7 +19,7 @@ Upon a properly authorized process, the signer must affirm only the actions actu
 ## Signature Block
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Institution | FreedomLink1 |
 | Role and authority instrument | PENDING |
 | Signer name | PENDING |

@@ -1,4 +1,5 @@
 # ✦ Unified Layer Sovereign Automation Specification
+
 Freedomlink1 Unified Layer • Automation Governance Charter
 
 The Unified Layer Sovereign Automation Specification defines the governance boundaries for automation operating within the Freedomlink1 Institution. Automation may assist stewards only within approved scope, with reviewable changes and explicit verification limits.
@@ -20,7 +21,7 @@ The local binding names GovernanceRouter and other governance components, but th
 
 ---
 
-# ✦ 1. Sovereign Automation Principles
+## ✦ 1. Sovereign Automation Principles
 
 Automation operating under this specification must follow these principles:
 
@@ -50,7 +51,7 @@ Automation may prepare or check evidence, but must not claim to enforce runtime,
 
 ---
 
-# ✦ 2. Automation Scope
+## ✦ 2. Automation Scope
 
 When explicitly requested by a steward, automation may assist with:
 
@@ -87,7 +88,7 @@ Automation must not perform or claim to perform:
 
 ---
 
-# ✦ 3. Automation Constraints
+## ✦ 3. Automation Constraints
 
 ### **1. Explicit Initiation**
 
@@ -121,7 +122,7 @@ Bindings are governance-sensitive. The current `unified/scripts/drift_detector.p
 
 ---
 
-# ✦ 4. Automation Interaction with Institutional Layers
+## ✦ 4. Automation Interaction with Institutional Layers
 
 ### **Governance Layer**
 
@@ -149,7 +150,7 @@ Automation may prepare dashboard, integrity, registry, and continuity-document c
 
 ---
 
-# ✦ 5. Automation Safety Rules
+## ✦ 5. Automation Safety Rules
 
 Automation must:
 
@@ -166,7 +167,7 @@ Before accepting automated changes, stewards review the exact file list and diff
 
 ---
 
-# ✦ 6. Automation Logging Requirements
+## ✦ 6. Automation Logging Requirements
 
 For material automation work, the steward's review record should identify:
 
@@ -181,7 +182,7 @@ Commit messages and documentation updates may reference the work, but are not by
 
 ---
 
-# ✦ 7. Automation Example Workflow
+## ✦ 7. Automation Example Workflow
 
 ### **Steward Request**
 
@@ -207,7 +208,7 @@ Automation supports preparation and review; it does not replace steward decision
 
 ---
 
-# ✦ Closing
+## ✦ Closing
 
 The Unified Layer Sovereign Automation Specification defines the intended boundaries for automation across governance, lineage, identity, hardware, economic, and Unified Layer work. It requires steward initiation, reviewable changes, and honest audit scope, while identifying existing tooling that does not yet satisfy these constraints.
 

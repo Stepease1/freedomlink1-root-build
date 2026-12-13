@@ -7,6 +7,7 @@ This dashboard displays the real‑time integrity status of the Freedomlink1 Roo
 ---
 
 ## 🔹 Root Build Integrity
+
 ![Root Build Integrity](./badges/integrity.svg)
 
 Status: **Verified**
@@ -14,8 +15,9 @@ Status: **Verified**
 ---
 
 ## 🔹 Governance Checks
+
 | Check | Status |
-|------|--------|
+| ------ | -------- |
 | Smoke Tests | ✔ Passed |
 | Canonicalization | ✔ Passed |
 | Hash Verification | ✔ Passed |
@@ -28,6 +30,7 @@ Status: **Verified**
 ---
 
 ## 🔹 Lineage Overview
+
 - Epochs: `epoch-1`  
 - Modules: `mod-0001` → `mod-0004`  
 - POCs: `poc-0001` → `poc-0007`  
@@ -36,6 +39,7 @@ Status: **Verified**
 ---
 
 ## 🔹 Recent Governance Events
+
 - Module Activation Ceremony #2  
 - POC Graduation Ceremony #1  
 - Epoch Advancement Ceremony  
@@ -43,22 +47,25 @@ Status: **Verified**
 ---
 
 ## 🔹 CI/CD Pipeline Status
+
 Latest run: **Success**  
 Pipeline: `root-governance-pipeline.yml`
 
 ---
 
 ## 🔹 Installer Status
+
 Internal Pilot Installer: **Verified**  
 Device Sovereignty: **Active**
 
 ---
 
-# ## 🛰️ Integrity Monitor
+## ## 🛰️ Integrity Monitor
 
 ![Integrity Monitor](./badges/integrity-monitor.svg)
 
 ### Status: **Active**
+
 ### Sentinel: **Governance Sentinel 03**
 
 The Integrity Monitor runs:
@@ -68,6 +75,7 @@ The Integrity Monitor runs:
 - On manual dispatch
 
 ### Recent Runs
+
 - ✔ Integrity Monitor Run — Logged in lineage/governance_logbook.json
 - ✔ Lineage baseline verified
 - ✔ No corruption detected
@@ -75,4 +83,4 @@ The Integrity Monitor runs:
 > The Integrity Monitor acts as the Root Build’s autonomous guardian.
 This makes the monitor visible in your public governance dashboard.
 
-# This dashboard is automatically updated by GitHub Actions.
+## This dashboard is automatically updated by GitHub Actions

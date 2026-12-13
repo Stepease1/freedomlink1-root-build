@@ -12,18 +12,21 @@ Thank you for your interest in contributing to Freedomlink! This document outlin
 ## Contribution Types
 
 ### Documentation
+
 - Governance documents and policy updates
 - Technical specifications and design docs
 - Ceremony records and milestone documentation
 - Process improvements and best practices
 
 ### Code & Scripts
+
 - Cryptographic verification tools
 - Hash and merkle tree implementations
 - Integration scripts and automation
 - Testing and validation utilities
 
 ### Governance Participation
+
 - Amendment proposals
 - Appeals and dispute resolution
 - Permissions and authorization reviews
@@ -32,30 +35,35 @@ Thank you for your interest in contributing to Freedomlink! This document outlin
 ## Contribution Process
 
 ### 1. Preparation
+
 - Create a branch with a descriptive name
 - Document your changes clearly
 - Ensure compliance with our governance standards
 - Update relevant registries if applicable
 
 ### 2. Development
+
 - Follow TypeScript conventions (see `tsconfig.json`)
 - Write cryptographically sound code
 - Include verification capabilities
 - Document your work thoroughly
 
 ### 3. Verification
+
 - Run all verification scripts (see [VERIFY.md](VERIFY.md))
 - Ensure hash consistency
 - Validate digital signatures
 - Check governance compliance
 
 ### 4. Review & Consensus
+
 - Submit your contribution for community review
 - Participate in the governance approval process
 - Address feedback and concerns
 - Obtain required approvals per [governance/permissions-matrix.md](governance/permissions-matrix.md)
 
 ### 5. Merge & Recording
+
 - Merge approved changes
 - Update ceremony records in [lineage/ceremonies.md](lineage/ceremonies.md)
 - Record contributor roles in [lineage/contributor-registry.md](lineage/contributor-registry.md)
@@ -74,12 +82,14 @@ All contributions must:
 ## Technical Standards
 
 ### Code Style
+
 - TypeScript with strict mode enabled
 - Clear, documented functions
 - Cryptographic best practices
 - No hardcoded secrets or keys
 
 ### Verification
+
 ```bash
 # Verify your changes
 npm run build
@@ -89,6 +99,7 @@ python scripts/merkle-tree.py --verify
 ```
 
 ### Documentation
+
 - Clear markdown formatting
 - Links to related documents
 - Examples where helpful
@@ -97,7 +108,8 @@ python scripts/merkle-tree.py --verify
 ## Commit Message Standards
 
 Format commit messages as:
-```
+
+```text
 [Type] Brief description
 
 Detailed explanation of changes. Reference relevant governance documents
@@ -122,6 +134,7 @@ If there are concerns about a contribution:
 ## Contributor Recognition
 
 All contributors are recognized in:
+
 - [lineage/contributor-registry.md](lineage/contributor-registry.md)
 - Commit histories and signatures
 - Ceremony records in [lineage/ceremonies.md](lineage/ceremonies.md)
@@ -140,6 +153,7 @@ Your contribution becomes part of the permanent, immutable record.
 ## Questions?
 
 Consult:
+
 - [onboarding/governance-primer.md](onboarding/governance-primer.md)
 - [governance/charter.md](governance/charter.md)
 - Contributor registry contacts in [lineage/contributor-registry.md](lineage/contributor-registry.md)

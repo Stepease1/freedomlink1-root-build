@@ -1,7 +1,7 @@
 # Governance State Register Standard
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Classification | Governance Specification |
 | Status | Active as a repository-maintenance standard |
 | Authority | FreedomLink1 Governance Framework (as stated; this document does not independently establish authority) |
@@ -20,7 +20,7 @@ The register summarizes evidence; it does not create authority, make decisions, 
 Use the following states consistently:
 
 | Status | Meaning | Example |
-|---|---|---|
+| --- | --- | --- |
 | **REPORTED** | A source records or a person reports a claim, but the claim has not been independently verified within the stated scope. | Reported approval; reported authority |
 | **PENDING** | An event or decision has not occurred, or evidence required to determine its status remains outstanding. | Pending formal approval; pending verification |
 | **DEFERRED** | A scoped review is complete, but advancement is withheld until explicit evidence or conditions are satisfied. Deferral is not approval, denial, or authorization. | Deferred inscription; deferred approval |
@@ -47,7 +47,7 @@ Preserve prior states in version history. Correct an entry by publishing an upda
 Every register entry must satisfy:
 
 | Rule | Requirement |
-|---|---|
+| --- | --- |
 | **V-1 — Supporting artifact exists** | The cited artifact is present in the repository or its external location is explicitly identified. |
 | **V-2 — Artifact identifier is recorded** | Record the artifact's stable identifier, title, version, or other applicable reference. |
 | **V-3 — Status matches supporting artifact** | The register's status and scope accurately reflect the source; distinguish reported claims from verified findings. |

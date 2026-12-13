@@ -60,6 +60,7 @@ This ceremony applies to governance, continuity, verification, hardware trust, e
 ## ✦ Multi-Surface Recording
 
 > I record this action across all required institutional surfaces:
+>
 > - governance surfaces
 > - continuity surfaces
 > - verification surfaces

@@ -3,7 +3,7 @@
 ## FreedomLink1 Epoch Governance Record
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Classification | Governance Record |
 | Status | Signed |
 | Authority | Canonical Epoch Ledger |
@@ -20,7 +20,7 @@ This seal does not activate Epoch 7. Activation authority derives from the Canon
 ## Epoch Summary
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Epoch | 7 |
 | Status | Active |
 | Authority | Canonical Epoch Ledger |
@@ -76,7 +76,7 @@ The Canonical Epoch Ledger records Epoch 7 as active. The separate Epoch 7 advan
 Supporting governance hardening commits:
 
 | Commit | Description |
-|---|---|
+| --- | --- |
 | `c368d1a` | Harden GovernanceRouter with multisig authority model |
 | `846a2e3` | Fix GovernanceRouter deployment address ordering |
 | `497fe6e` | Test governance flows through Safe-like authority |
@@ -91,7 +91,7 @@ The signed `SEAL-E7-001` payload records Epoch 7, signed status, the Canonical E
 ## Epoch 7 Seal Metadata
 
 | Item | Value |
-|---|---|
+| --- | --- |
 | Epoch Identifier | `EPOCH-007` |
 | Seal Identifier | `SEAL-E7-001` |
 | Seal Hash | `A2EF06E141552FD41066F7C54DAEDC107408290CCD768C8B53AC9C9148FAD6CD` |
@@ -110,7 +110,7 @@ The following remain open and are not represented as completed by this record:
 ## Seal Execution
 
 | Item | Value |
-|---|---|
+| --- | --- |
 | Status | SIGNED |
 | Execution Date | 2026-12-08 |
 | Signing Authority | Joshua W. Blaz |
@@ -132,7 +132,7 @@ This record does not:
 Authority for Epoch 7 derives exclusively from the Canonical Epoch Ledger.
 
 | Record field | Value |
-|---|---|
+| --- | --- |
 | Classification | Governance Record |
 | Status | Signed |
 | Authority | Canonical Epoch Ledger |

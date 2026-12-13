@@ -1,4 +1,5 @@
 # Unified Layer Charter — Explorer Entry
+
 **Freedomlink1 Unified Layer — Constitutional Governance Registry**  
 **Epoch:** 6
 **Seal Type:** Unified Layer Charter Seal
@@ -10,6 +11,7 @@
 **Function:** Constitutional governance, subsystem integration, epoch continuity, sovereign framework enforcement
 
 ## **1. Purpose of the Unified Layer Charter**
+
 The Unified Layer Charter defines the constitutional structure of Freedomlink1.
 It binds all sovereign subsystems into a single governance framework and ensures:
 
@@ -22,6 +24,7 @@ It binds all sovereign subsystems into a single governance framework and ensures
 This is the foundational document of the institution.
 
 ## **2. Artifact Signed**
+
 **File:** `freedomlink1-governance/seals/unified_layer_charter_seal.json`  
 **Role:** Defines the constitutional governance boundaries of the Unified Layer.
 
@@ -34,6 +37,7 @@ This is the foundational document of the institution.
 - **Verification:** Local `git verify-commit` reports a good signature
 
 ## **4. Sovereign Key Details**
+
 **Primary Key:**
 
 - RSA‑4096
@@ -41,6 +45,7 @@ This is the foundational document of the institution.
 - Capabilities: `[SC]`
 
 ## **5. Epoch Anchoring**
+
 This Explorer Entry anchors the Unified Layer Charter into **Epoch 6**, establishing:
 
 - constitutional governance stability
@@ -59,10 +64,15 @@ This Explorer Entry anchors the Unified Layer Charter into **Epoch 6**, establ
 ```sh
 git show --show-signature e133954
 ```
+
 The seal JSON records `seal_status: applied` and `signature_status: unsigned`; its GPG commit signature does not individually sign the JSON payload.
+
 ## **8. Lineage Continuity Statement**
+
 The Unified Layer Charter Seal for Epoch 6 is hereby recognized as the authoritative constitutional anchor for all governance actions within the Freedomlink1 Unified Layer.
+
 ## **9. Lineage Follow-Up**
+
 The Continuity Index and Lineage Node record the Charter Seal and Explorer commit chain.
 
 This entry records the stated signature verification but does not independently verify the signature or itself grant authority. Governance approval remains subject to the applicable institutional process. Verification is limited to the stated GitHub status and referenced commit; this entry does not validate runtime behavior and does not perform autonomous action.

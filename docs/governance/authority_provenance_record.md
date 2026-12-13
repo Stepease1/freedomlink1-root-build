@@ -3,7 +3,7 @@
 ## Governance Evidence Record
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Record ID | APR-2026-001 |
 | Version | 1.0 |
 | Classification | Governance Audit Artifact |
@@ -24,7 +24,7 @@ It does not claim that any authority exists, approve or ratify an instrument, va
 Use these terms consistently when recording evidence and governance status. A status applies only to the evidence and scope actually reviewed.
 
 | Status | Meaning |
-|---|---|
+| --- | --- |
 | **ESTABLISHED** | Supported by sufficient evidence and verified within the documented review scope. |
 | **PARTIALLY ESTABLISHED** | Some evidence is present, but material gaps remain; further verification is required. |
 | **UNDER REVIEW** | Evidence is being assessed; no final determination has been made. |
@@ -59,7 +59,7 @@ Use these terms consistently when recording evidence and governance status. A st
 These are default interpretations for the repository artifacts identified below; they do not represent a new review or determination.
 
 | Artifact or claim | Default status | Scope note |
-|---|---|---|
+| --- | --- | --- |
 | Constitution v1.0 document | CANDIDATE | A candidate file exists in the repository; local generation is not proof of live public publication. |
 | Constitutional Decision Framework | PROPOSED | It does not confer authority or record a decision. |
 | CAR-2026-001 | NO DECISION RECORDED | Proposed resolution text exists; no assembly decision is recorded. |
@@ -93,7 +93,7 @@ Complete each category separately. One authority does not imply another. For eve
 **Claim being assessed:** Authority to convene, conduct, or certify constitutional review.
 
 | Field | Entry |
-|---|---|
+| --- | --- |
 | Claimed source instrument and version | NOT RECORDED |
 | Source location and immutable reference | NOT RECORDED |
 | Adoption and effective-status evidence | NOT RECORDED |
@@ -109,7 +109,7 @@ Complete each category separately. One authority does not imply another. For eve
 **Claim being assessed:** Authority to make binding constitutional decisions or assembly resolutions.
 
 | Field | Entry |
-|---|---|
+| --- | --- |
 | Claimed source instrument and version | NOT RECORDED |
 | Source location and immutable reference | NOT RECORDED |
 | Adoption and effective-status evidence | NOT RECORDED |
@@ -126,7 +126,7 @@ Complete each category separately. One authority does not imply another. For eve
 **Claim being assessed:** Authority and procedure to ratify or adopt a constitution.
 
 | Field | Entry |
-|---|---|
+| --- | --- |
 | Claimed ratifying instrument and version | NOT RECORDED |
 | Source location and immutable reference | NOT RECORDED |
 | Ratifying authority | NOT RECORDED |
@@ -143,7 +143,7 @@ Complete each category separately. One authority does not imply another. For eve
 **Claim being assessed:** Authority to sign, attest to, witness, or verify a constitutional action.
 
 | Field | Entry |
-|---|---|
+| --- | --- |
 | Claimed source instrument and version | NOT RECORDED |
 | Authorized signer or attestor and role | NOT RECORDED |
 | Evidence of appointment or delegated authority | NOT RECORDED |
@@ -159,7 +159,7 @@ Complete each category separately. One authority does not imply another. For eve
 **Claim being assessed:** Authority to inscribe an approved constitutional instrument in a designated canonical record.
 
 | Field | Entry |
-|---|---|
+| --- | --- |
 | Claimed source instrument and version | NOT RECORDED |
 | Authorized inscription actor or body | NOT RECORDED |
 | Inscription criteria and preconditions | NOT RECORDED |
@@ -175,7 +175,7 @@ Complete each category separately. One authority does not imply another. For eve
 **Claim being assessed:** Authority to designate an instrument or record as canonical.
 
 | Field | Entry |
-|---|---|
+| --- | --- |
 | Claimed source instrument and version | NOT RECORDED |
 | Authorized designating authority | NOT RECORDED |
 | Designation criteria and procedure | NOT RECORDED |
@@ -191,7 +191,7 @@ Complete each category separately. One authority does not imply another. For eve
 **Claim being assessed:** Authority to create, amend, verify, or publish a Canonical Epoch Ledger entry.
 
 | Field | Entry |
-|---|---|
+| --- | --- |
 | Claimed source instrument and version | NOT RECORDED |
 | Ledger(s) in scope and controlling version | NOT RECORDED |
 | Authorized updater or approving authority | NOT RECORDED |
@@ -207,7 +207,7 @@ Complete each category separately. One authority does not imply another. For eve
 **Claim being assessed:** Which instrument governs where authority sources conflict, expire, are superseded, or lack a clear successor.
 
 | Field | Entry |
-|---|---|
+| --- | --- |
 | Instruments or claims compared | NOT RECORDED |
 | Conflict, precedence, or succession rule | NOT RECORDED |
 | Evidence that the rule was validly adopted | NOT RECORDED |
@@ -220,7 +220,7 @@ Complete each category separately. One authority does not imply another. For eve
 ## Provenance Matrix
 
 | Authority claim | Claimed source | Evidence located | Evidence missing or conflicting | Status |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Constitutional review | NOT IDENTIFIED | No supporting authority evidence recorded in this template | Authorizing instrument, adoption/effectiveness, reviewer mandate, procedure | NOT YET ESTABLISHED |
 | Constitutional decision | NOT IDENTIFIED | CAR-2026-001 proposed resolution exists | Verified decision authority, procedure, quorum, vote, decision record | NO DECISION RECORDED |
 | Ratification | NOT IDENTIFIED | Ratification record template exists | Ratifying authority, procedure, completed decision, evidence and signatures | PENDING |

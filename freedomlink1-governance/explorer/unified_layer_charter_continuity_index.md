@@ -1,4 +1,5 @@
 # Unified Layer Charter — Continuity Index Entry
+
 **Freedomlink1 Unified Layer — Constitutional Continuity Registry**  
 **Epoch:** 6
 **Subsystem:** Unified Layer Charter
@@ -9,6 +10,7 @@
 **Fingerprint:** `9C607FCB9EB4901C3F8A074B2C5599A6E7720198`
 
 ## **1. Purpose of the Continuity Index**
+
 The Continuity Index records the sovereign lineage of constitutional activation events.
 It ensures:
 
@@ -30,6 +32,7 @@ It prepares an epoch transition, aligns continuity surfaces, records continuity 
 | Explorer Entry | `5a854a3` | Good signature from the listed key | Applied |
 
 ## **3. Sovereign Verification**
+
 Both commits pass local GPG signature verification with:
 
 - **Primary Key:** RSA-4096
@@ -46,6 +49,7 @@ Verification is limited to the cryptographic validity of the commit signatures. 
 The signatures recorded here are Git commit signatures. The Charter Seal JSON records `seal_status: applied` and `signature_status: unsigned`; the commit signature does not individually sign the JSON payload.
 
 ## **4. Epoch Anchoring**
+
 This Continuity Index records the Unified Layer Charter lineage in **Epoch 6**, establishing a reference for:
 For this entry, **Epoch 6** means the institutional period anchored by the listed Charter Seal and Explorer Entry commits.
 

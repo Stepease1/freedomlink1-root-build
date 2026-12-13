@@ -1,4 +1,5 @@
 # Rootstone-I Hardware Governance — Lineage Node
+
 **Freedomlink1 Unified Layer — Constitutional Lineage Graph**  
 **Epoch:** 6
 **Subsystem:** Rootstone-I Hardware Governance
@@ -10,6 +11,7 @@
 **Fingerprint:** `9C607FCB9EB4901C3F8A074B2C5599A6E7720198`
 
 ## **1. Node Purpose**
+
 This node records Rootstone-I's Epoch 6 presence in the Freedomlink1 lineage graph. It prepares an epoch transition, aligns continuity surfaces, records continuity events, and acknowledges lineage anchors.
 
 For this entry, **Epoch 6** means the governance period declared by the Epoch 6 Seal. The graph identity names the Rootstone-I node within that period.
@@ -23,6 +25,7 @@ For this entry, **Epoch 6** means the governance period declared by the Epoch 6 
 | Rootstone-I Continuity Index | `acc3b87` | Good signature from the listed key | Applied |
 
 ## **3. Sovereign Verification**
+
 All listed commits pass local GPG verification with:
 
 - **Primary Key:** RSA-4096
@@ -38,6 +41,7 @@ git show --show-signature acc3b87
 Verification is limited to the cryptographic validity of commit signatures. Local GPG does not certify that the key belongs to the named signer; confirm the fingerprint through a trusted channel when signer identity must be established. Commit-signature verification is not physical hardware attestation.
 
 ## **4. Hardware Identity and Scope**
+
 The node records the declared Rootstone-I hardware-governance scope and dependencies. Hardware trust invocation records declared hardware identity and physical sovereignty binding; Rootstone-I identity is declared, not attested.
 
 ## **5. Scope and Authority Boundaries**

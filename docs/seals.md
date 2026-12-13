@@ -7,6 +7,7 @@
 ## Seal Purpose
 
 Seals provide cryptographic and visual authentication of:
+
 - Document authenticity
 - Official governance actions
 - Ceremony completion
@@ -16,12 +17,14 @@ Seals provide cryptographic and visual authentication of:
 ## Root Seal
 
 ### SVG Version
+
 **File**: `visuals/root-seal.svg`  
 **Format**: Vector (scalable)  
 **Use**: Web, documents, digital display  
 **Status**: Genesis (2026-07-02)  
 
 ### PNG Version
+
 **File**: `visuals/root-seal.png`  
 **Format**: Raster (pixel)  
 **Use**: Screenshots, printing  
@@ -30,6 +33,7 @@ Seals provide cryptographic and visual authentication of:
 ## Visual Design
 
 ### Design Elements
+
 - **Shape**: Circular seal
 - **Color**: Dual-tone (light/dark variants)
 - **Center**: FreedomLink1 symbol
@@ -40,12 +44,14 @@ Seals provide cryptographic and visual authentication of:
 ### Variants
 
 **Light Theme** (`light-dark-variants.md`)
+
 - Primary: Navy blue
 - Accent: Gold
 - Background: White
 - Text: Navy
 
 **Dark Theme**
+
 - Primary: Light gold
 - Accent: Cyan
 - Background: Dark navy
@@ -54,6 +60,7 @@ Seals provide cryptographic and visual authentication of:
 ## Official Use
 
 ### When to Use Seals
+
 - Official governance documents
 - Amendment approvals
 - Ceremony completions
@@ -84,6 +91,7 @@ Seals provide cryptographic and visual authentication of:
 ## Seal Validation
 
 ### Authentic Seals
+
 - Match official repository version
 - Dated within active epoch
 - Signed by Root Authority
@@ -104,6 +112,7 @@ grep 'seal.*hash' artifacts/hash-manifest.json
 ## Seal Versions
 
 ### Version 1.0 - Genesis (2026-07-02)
+
 - Initial design
 - Two color variants
 - SVG and PNG formats
@@ -112,6 +121,7 @@ grep 'seal.*hash' artifacts/hash-manifest.json
 ## Glyph System
 
 ### Available Glyphs (`visuals/glyphs.md`)
+
 - Governance: Charter, amendment, vote
 - Security: Lock, key, signature
 - Verification: Check, verified, audit
@@ -121,6 +131,7 @@ grep 'seal.*hash' artifacts/hash-manifest.json
 - Archive: Archive, permanent, eternal
 
 ### Glyph Usage
+
 - Documentation headers
 - Icon sets
 - Web interface
@@ -130,6 +141,7 @@ grep 'seal.*hash' artifacts/hash-manifest.json
 ## Design Guidelines
 
 ### Logo Use
+
 - Never modify proportions
 - Never change colors (use variants only)
 - Never rotate or distort
@@ -140,12 +152,14 @@ grep 'seal.*hash' artifacts/hash-manifest.json
 ### Color Codes
 
 **Light Theme**
+
 - Primary: #1a2651 (Navy)
 - Accent: #d4af37 (Gold)
 - Background: #ffffff (White)
 - Text: #1a2651 (Navy)
 
 **Dark Theme**
+
 - Primary: #d4af37 (Gold)
 - Accent: #00bfff (Cyan)
 - Background: #0d1b2a (Navy)
@@ -154,12 +168,14 @@ grep 'seal.*hash' artifacts/hash-manifest.json
 ## Accessibility
 
 ### High Contrast
+
 - Navy on white: WCAG AA compliant
 - Gold on dark: WCAG AA compliant
 - Avoid pure black/white
 - Use recommended color palette
 
 ### Text Alternatives
+
 - Alt text: "FreedomLink1 Genesis Seal"
 - Description: "Circular governance seal with charter text"
 - Filename: `root-seal-genesis-v1.svg`
@@ -167,12 +183,14 @@ grep 'seal.*hash' artifacts/hash-manifest.json
 ## Future Seal Designs
 
 ### Epoch 2 Seals (2027)
+
 - Growth epoch mark
 - Updated design
 - Expanded glyph set
 - Additional variants
 
 ### Epoch 3 Seals (2027)
+
 - Optimization seal
 - Refined design
 - Community voting on design
@@ -180,6 +198,7 @@ grep 'seal.*hash' artifacts/hash-manifest.json
 ## Seal Authentication
 
 ### How Seals Are Authenticated
+
 1. Compare visual to official version
 2. Check cryptographic hash
 3. Verify blockchain anchor
@@ -187,6 +206,7 @@ grep 'seal.*hash' artifacts/hash-manifest.json
 5. Validate signature
 
 ### Reporting Seal Issues
+
 - Invalid seal detected?
 - File issue on GitHub
 - Provide evidence
@@ -195,12 +215,14 @@ grep 'seal.*hash' artifacts/hash-manifest.json
 ## Brand Guidelines
 
 ### Official Assets
+
 - Repository: `visuals/`
 - Download: GitHub repository
 - License: MIT + Governance
 - Attribution: "FreedomLink1"
 
 ### Prohibited Uses
+
 - Political advertising
 - Commercial endorsement
 - Unauthorized modification
@@ -217,6 +239,7 @@ grep 'seal.*hash' artifacts/hash-manifest.json
 ## Questions?
 
 For seal usage questions:
+
 - Check governance charter
 - Review license terms
 - Contact governance council

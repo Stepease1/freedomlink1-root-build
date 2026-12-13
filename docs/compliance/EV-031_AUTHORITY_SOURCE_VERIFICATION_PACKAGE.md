@@ -1,7 +1,7 @@
 # EV-031 Authority Source Verification Package
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Evidence ID | EV-031 |
 | Document ID | ASVP-2026-001 |
 | Version | 1.0 |
@@ -42,7 +42,7 @@ Each claimed authority must be verified separately. Verifying one category does 
 ## Concise EV-031 Status
 
 | Workstream | Current status | Basis |
-|---|---|---|
+| --- | --- | --- |
 | Framework construction | COMPLETE | EV-031 evidence package structure and five-source inventory are recorded |
 | Candidate source inventory | COMPLETE | Governance Charter, Genesis Constitution, Master Codex references, Epoch records, and founding instruments identified |
 | Authority source verification | IN PROGRESS | Repository presence is recorded; provenance and effectiveness remain unresolved |
@@ -53,7 +53,7 @@ Each claimed authority must be verified separately. Verifying one category does 
 ## 3. Governing Authority Inventory
 
 | Candidate source | Exact instrument and provision | Immutable reference | Source owner | Status |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Candidate governing instrument | NOT IDENTIFIED | NOT PROVIDED | NOT ASSIGNED | NOT REVIEWED |
 | Constitution v1.0 | [Candidate](../governance/FREEDOMLINK1_CONSTITUTION_v1.0.md); any purported authority must be supported by the instrument that adopted or empowered it | NOT PROVIDED | NOT ASSIGNED | CANDIDATE |
 | Governance Charter | NOT VERIFIED; a ratification claim in repository text must be independently evidenced | NOT PROVIDED | NOT ASSIGNED | UNRESOLVED |
@@ -67,7 +67,7 @@ The table is an inventory, not a finding that any candidate is controlling or va
 The following inventory is based on repository presence and is not an authority finding. “Present” means a repository candidate was located. “Authentic,” “effective,” “applicable,” and “independent verification” require evidence outside document presence.
 
 | Candidate source | Repository evidence | Present | Authentic | Effective | Applicable | Independent verification available |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Source A — Governance Charter | `governance/charter.md` claims adoption and ratification effective 2026-07-02 and identifies Founding Council and Community Consensus | YES | NOT VERIFIED | NOT VERIFIED | UNRESOLVED | NO; quorum, vote, adoption, signer, and external record evidence not supplied |
 | Source B — Genesis Constitution | `governance/constitution_genesis.md`; Genesis / root governance constitution | YES | NOT VERIFIED | NOT VERIFIED | UNRESOLVED | NO; adoption, competent authority, signatures, and effective-date evidence not supplied |
 | Source C — Master Codex References | [Master Codex v1.1](../codex/FREEDOMLINK1_MASTER_CODEX_v1.1.md); [Constitution v1.0 candidate](../governance/FREEDOMLINK1_CONSTITUTION_v1.0.md) | YES | NOT VERIFIED AS AUTHORITY; candidate text is present | NO; both records expressly remain candidates or pending | NO as an authority source; the texts state they do not confer authority | NO external independent authority attestation supplied |
@@ -128,7 +128,7 @@ The following inventory is based on repository presence and is not an authority 
 ## 4. Required Evidence Items
 
 | Evidence item | Submitted | Evidence reference | Verification status | Owner | Deadline |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | Exact governing instrument and provision | [ ] | NOT PROVIDED | PENDING | NOT ASSIGNED | NOT ASSIGNED |
 | Exact version and immutable reference | [ ] | NOT PROVIDED | PENDING | NOT ASSIGNED | NOT ASSIGNED |
 | Adoption record | [ ] | NOT PROVIDED | PENDING | NOT ASSIGNED | NOT ASSIGNED |
@@ -196,7 +196,7 @@ Inventory evidence outside the repository, including original instruments, minut
 Independent review is required before any authority outcome changes. A reviewer must be independent of the evidence custodian and package owner for the finding under review.
 
 | Criterion | Required review practice |
-|---|---|
+| --- | --- |
 | Independence | Reviewer must have no conflicting decision, financial, signing, or appointment interest in the outcome |
 | Identity and role | Reviewer identity, authority, appointment or engagement, and qualifications must be recorded |
 | Scope | Included evidence, excluded evidence, time period, systems, and jurisdiction must be stated |
@@ -216,7 +216,7 @@ Reviewer independence is satisfied only when the criteria in [EV-029](EV-029_CON
 ### 6A. EV-031 Repository-Scoped Review Record
 
 | Review field | Entry |
-|---|---|
+| --- | --- |
 | Review type | Reproducible repository-document review |
 | Reviewer identity | NOT AN INDEPENDENT EXTERNAL REVIEWER; repository evidence review performed by the drafting process |
 | Review date | 2026-12-06 |
@@ -227,7 +227,7 @@ Reviewer independence is satisfied only when the criteria in [EV-029](EV-029_CON
 #### Review Findings
 
 | Candidate source | Repository review result | Evidence limitation |
-|---|---|---|
+| --- | --- | --- |
 | Source A — Governance Charter | PRESENT; authenticity and effectiveness unverified; applicability unresolved | Charter claims adoption and ratification but no completed ratification evidence package was supplied |
 | Source B — Genesis Constitution | PRESENT; authenticity, effectiveness, adoption, and applicability unverified | No adoption or effective-status evidence was supplied |
 | Source C — Master Codex and Constitution candidates | PRESENT; candidate status confirmed | Neither text establishes its own authority or completed ratification |
@@ -271,7 +271,7 @@ This review does not:
 ## 7. Verification Outcomes
 
 | Outcome | Requirements |
-|---|---|
+| --- | --- |
 | AUTHORITY SOURCE VERIFIED | Governing instrument, adoption, effective status, scope, procedure, and exact authority provision pass independent review |
 | PARTIALLY VERIFIED | Some evidence passes review, but material authority gaps remain |
 | NOT YET ESTABLISHED | Submitted evidence does not demonstrate the claimed authority |
@@ -283,7 +283,7 @@ The outcome applies only to the authority category and review scope documented i
 ## 8. Evidence Owner and Deadline Register
 
 | Responsibility | Required owner function | Assigned owner | Target deadline | Status |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Package administration | Maintains evidence index and submission log | NOT ASSIGNED | NOT ASSIGNED | PENDING |
 | Source instrument custodian | Provides governing documents and immutable evidence | NOT ASSIGNED | NOT ASSIGNED | PENDING |
 | Adoption and effective-status evidence | Supplies adoption, amendment, succession, and effectiveness records | NOT ASSIGNED | NOT ASSIGNED | PENDING |
@@ -300,7 +300,7 @@ Owner assignment and deadlines require an authorized record. These fields must n
 ## 9. Delivery Gates
 
 | Gate | Requirement | Permitted result |
-|---|---|---|
+| --- | --- | --- |
 | G-1 Source identified | Exact instrument and provision are identified | Source may enter review |
 | G-2 Provenance preserved | Version, immutable reference, custody, and adoption evidence are preserved | Provenance may enter review |
 | G-3 Authority scope verified | Authorized body or office, procedure, and limitations are supported | Scope may enter review |
@@ -385,7 +385,7 @@ EV-031 may be closed only after:
 ## 10A. EV-025 Through EV-030 Finding Map
 
 | EV-031 finding | EV-025 effect | EV-026 effect | EV-027 effect | EV-028 effect | EV-029 effect | EV-030 effect |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | No authority source identified within scope | EV-025 may retain or strengthen NOT YET ESTABLISHED | EV-026 remains pending; no ratification authority may proceed | EV-027 remains a future-claim standard; no inscription finding may be inferred | EV-028 remains pending; canonical authority not established | EV-029 adds the unresolved dependency and evidence result | EV-030 records authority verification unresolved |
 | One or more sources identified, but not independently verified | EV-025 remains preliminary or becomes partially updated only after review | EV-026 may collect evidence but must not mark ratification complete | EV-027 may assess only an actual claim and exact artifact | EV-028 remains unresolved until prerequisites are verified | EV-029 records status as under review, not verified | EV-030 records source verification in progress |
 | Governing instrument and adoption verified | EV-025 may document verified authority evidence and scope | EV-026 may proceed to ratification procedure and evidence review | EV-027 may proceed only after ratification evidence is complete | EV-028 remains dependent on later inscription and designation evidence | EV-029 records a verified EV-031 dependency only | EV-030 summarizes the updated authority evidence, not ratification or inscription |

@@ -28,7 +28,7 @@ The binding records cross-layer consistency flags as true. A local drift check m
 ### Cross-Layer Configuration
 
 | Layer | Declared Configuration | Verification Status |
-|-------|------------------------|---------------------|
+| ------- | ------------------------ | --------------------- |
 | Governance | Authorization and epoch rules are specified | Not independently verified |
 | Lineage | Genesis event and anchor path are specified | Not independently verified |
 | Identity | Creator provenance binding is specified | Not independently verified |
@@ -41,7 +41,7 @@ The binding describes the intended FL1-C integration. Deployment and operational
 ## Governance System Integrity
 
 | System | Declared Role | Verification Status |
-|--------|---------------|---------------------|
+| -------- | --------------- | --------------------- |
 | GovernanceRouter | Sovereign authorization and governance flow control | Not independently verified |
 | EpochManager | Epoch-aware token operations | Not independently verified |
 | LineageRegistry | Genesis event and lineage registration | Not independently verified |
@@ -52,7 +52,7 @@ The binding names these systems but does not demonstrate that they are deployed 
 ## Identity System Integrity
 
 | System | Declared Role | Verification Status |
-|--------|---------------|---------------------|
+| -------- | --------------- | --------------------- |
 | CreatorIdentityRegistry | Creator provenance and sovereign identity binding | Not independently verified |
 
 The creator binding is specified in metadata; identity attestation has not been checked.
@@ -60,7 +60,7 @@ The creator binding is specified in metadata; identity attestation has not been 
 ## Hardware Trust Integrity
 
 | System | Declared Role | Verification Status |
-|--------|---------------|---------------------|
+| -------- | --------------- | --------------------- |
 | RootstoneBinding | Hardware identity binding | Not independently verified |
 | Rootstone-I | Trust anchor | Not independently verified |
 
@@ -69,7 +69,7 @@ The hardware binding is specified in metadata; no hardware attestation evidence 
 ## Economic System Integrity
 
 | System | Declared Role | Verification Status |
-|--------|---------------|---------------------|
+| -------- | --------------- | --------------------- |
 | PPTF Treasury Governance | Treasury and economic alignment | Not independently verified |
 | Minting Policy | Governance-controlled; non-inflationary unless authorized | Not independently verified |
 

@@ -36,7 +36,7 @@ Below is the list of sovereign assets currently recognized by the Unified Layer.
 #### Cross-Layer Bindings
 
 | Layer | Integration |
-|-------|-------------|
+| ------- | ------------- |
 | Governance | GovernanceRouter, EpochManager, AccessControl |
 | Lineage | FL1C Token Genesis (anchor file: `lineage/FL1C_anchor.json`) |
 | Identity | CreatorIdentityRegistry (creator provenance bound) |
@@ -57,7 +57,7 @@ FL1-C is fully recognized as a sovereign institutional asset.
 ## Governance Systems
 
 | System | Description |
-|--------|-------------|
+| -------- | ------------- |
 | **GovernanceRouter** | Sovereign authorization and governance flow control |
 | **EpochManager** | Epoch advancement and temporal governance |
 | **LineageRegistry** | Lineage anchoring and continuity tracking |
@@ -68,7 +68,7 @@ These systems form the governance backbone of the Unified Layer.
 ## Identity Systems
 
 | System | Description |
-|--------|-------------|
+| -------- | ------------- |
 | **CreatorIdentityRegistry** | Creator provenance and sovereign identity binding |
 
 Identity systems ensure institutional provenance and creator authenticity.
@@ -76,7 +76,7 @@ Identity systems ensure institutional provenance and creator authenticity.
 ## Hardware Trust Systems
 
 | System | Description |
-|--------|-------------|
+| -------- | ------------- |
 | **RootstoneBinding** | Hardware identity binding and Rootstone-I trust anchor |
 
 Hardware trust ensures physical sovereignty and hardware-rooted identity.
@@ -84,7 +84,7 @@ Hardware trust ensures physical sovereignty and hardware-rooted identity.
 ## Economic Systems
 
 | System | Description |
-|--------|-------------|
+| -------- | ------------- |
 | **PPTF Treasury Governance** | Sovereign treasury rules and economic continuity |
 
 Economic systems ensure financial sovereignty and treasury alignment.

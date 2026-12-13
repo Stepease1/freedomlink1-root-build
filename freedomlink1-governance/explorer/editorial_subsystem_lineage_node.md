@@ -1,4 +1,5 @@
 # Editorial Subsystem — Lineage Node
+
 **Freedomlink1 Unified Layer — Constitutional Lineage Graph**  
 **Epoch:** 6
 **Subsystem:** Editorial
@@ -10,6 +11,7 @@
 **Fingerprint:** `9C607FCB9EB4901C3F8A074B2C5599A6E7720198`
 
 ## **1. Node Purpose**
+
 This node records the Editorial Subsystem's Epoch 6 presence in the Freedomlink1 lineage graph. It prepares an epoch transition, aligns continuity surfaces, records continuity events, and acknowledges lineage anchors.
 
 For this entry, **Epoch 6** means the governance period declared by the Epoch 6 Seal. The graph identity names the Editorial Subsystem node within that period.
@@ -23,6 +25,7 @@ For this entry, **Epoch 6** means the governance period declared by the Epoch 6 
 | Editorial Continuity Index | `a26495b` | Good signature from the listed key | Applied |
 
 ## **3. Sovereign Verification**
+
 All listed commits pass local GPG verification with:
 
 - **Primary Key:** RSA-4096
@@ -38,6 +41,7 @@ git show --show-signature a26495b
 Verification is limited to the cryptographic validity of commit signatures. Local GPG does not certify that the key belongs to the named signer; confirm the fingerprint through a trusted channel when signer identity must be established.
 
 ## **4. Editorial Identity and Scope**
+
 The Editorial Subsystem records the governance scope, semantic continuity rules, style and linting controls, and component artifacts declared by its seal. The node records the declared Epoch 6 anchor `editorial_subsystem_epoch6`; approval evidence remains subject to the applicable governance process.
 
 ## **5. Scope and Authority Boundaries**

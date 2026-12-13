@@ -1,9 +1,11 @@
 # Ceremony Checklist Template
+
 Purpose: Standard checklist to record procedures, artifacts, and verification for governance ceremonies (activation, promotion, retirement, succession, epoch advancement).
 
 Audience: Steward, Custodians, Sentinel operators, Recorders.
 
 Checklist
+
 1. Preparation
    - Confirm ceremony type and justification
    - Notify custodians and sentinels (Slack + Email)
@@ -47,12 +49,14 @@ Checklist
    - Publish governance_logbook entry and link to PR
 
 Example commands
-```
+
+```text
 python3 scripts/lineage_diff.py
 python3 scripts/update_logbook.py "Sentinel GS-03 Activated by Steward"
 git add lineage/* artifacts/* && git commit -m "Ceremony: Activate GS-03" && git push
 ```
 
 Notes
+
 - Preserve manual signature steps as human actions — they must remain auditable.
 - Keep this checklist inside the PR so auditors can verify ceremony compliance.

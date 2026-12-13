@@ -1,7 +1,7 @@
 # FreedomLink1 Risk Register
 
 | Document field | Value |
-|---|---|
+| --- | --- |
 | Classification | Governance Record |
 | Status | Template |
 | Authority | [Risk Management Framework](risk_management_framework.md) |
@@ -52,7 +52,7 @@ Risk score is calculated as:
 ### Likelihood
 
 | Value | Rating | Description |
-|---|---|---|
+| --- | --- | --- |
 | 1 | Low | Unlikely under current conditions or with no evidence of recurring occurrence. |
 | 2 | Medium | Plausible based on exposure, known weaknesses, or prior evidence. |
 | 3 | High | Likely under current conditions, recurring, or expected from known exposure. |
@@ -60,7 +60,7 @@ Risk score is calculated as:
 ### Impact
 
 | Value | Rating | Description |
-|---|---|---|
+| --- | --- | --- |
 | 1 | Low | Limited operational or institutional effect that is readily reversible. |
 | 2 | Medium | Meaningful disruption, cost, confidentiality, integrity, or governance impact requiring corrective action. |
 | 3 | High | Severe operational loss, significant unauthorized disclosure, governance disruption, constitutional risk, or long-lasting integrity impact. |
@@ -68,7 +68,7 @@ Risk score is calculated as:
 ### Risk Levels
 
 | Score | Level |
-|---|---|
+| --- | --- |
 | 1-2 | Low |
 | 3-4 | Medium |
 | 6 | High |
@@ -79,7 +79,7 @@ Scores of 5, 7, and 8 are not assigned under this simplified register. The risk 
 ## 4. Risk Register Summary
 
 | ID | Category | Risk Description | Likelihood | Impact | Score | Level | Owner | Treatment | Status | Review Date |
-|---|---|---|---:|---:|---:|---|---|---|---|---|
+| --- | --- | --- | ---: | ---: | ---: | --- | --- | --- | --- | --- |
 | R-001 | Example | Placeholder entry; not an assessed institutional risk | 2 | 2 | 4 | Medium | TBD | Mitigate | Open | YYYY-MM-DD |
 
 The summary table is an index only. Each active risk shall have a complete record using the template below.
@@ -275,7 +275,7 @@ Do not cite a control as implemented unless evidence supports that conclusion.
 For each mitigation, record the action, owner, target date, validation method, and expected residual risk.
 
 | Action | Owner | Target Date | Validation | Residual Risk |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | [Action] | [Owner] | [YYYY-MM-DD] | [Method] | [Score / Level] |
 
 **Additional mitigation notes:** [Description]
@@ -355,7 +355,7 @@ Risk acceptance must be time-limited where practical and approved by the designa
 ## 15. Review History
 
 | Date | Reviewer | Rating / Status Change | Decision | Evidence | Follow-up |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | [YYYY-MM-DD] | [Name or role] | [Previous to current] | [Decision] | [Reference] | [Action or none] |
 
 Preserve prior ratings and decisions rather than overwriting the history of a risk.

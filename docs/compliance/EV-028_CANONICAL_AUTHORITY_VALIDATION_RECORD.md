@@ -1,7 +1,7 @@
 # EV-028 Canonical Authority Validation Record
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Evidence ID | EV-028 |
 | Document ID | CAVR-2026-002 |
 | Version | 1.0 |
@@ -75,7 +75,7 @@ Verify that all supporting evidence is sufficient for independent review, reprod
 ## Validation Outcomes
 
 | Outcome | Requirements |
-|---|---|
+| --- | --- |
 | CANONICAL AUTHORITY VERIFIED | All required categories pass and authority is supported by documented competent authority |
 | PARTIALLY VALIDATED | Evidence exists, but one or more categories remain unresolved |
 | CANONICAL AUTHORITY NOT VERIFIED | Insufficient evidence exists to support canonical authority |
@@ -84,7 +84,7 @@ Verify that all supporting evidence is sufficient for independent review, reprod
 ## Initial Epoch 7 Assessment
 
 | Assessment | Initial status |
-|---|---|
+| --- | --- |
 | Authority source | NOT VERIFIED |
 | Ratification | NOT ESTABLISHED |
 | Inscription | NOT VERIFIED |
@@ -97,7 +97,7 @@ These are proposed initial statuses. They are not evidence that no external gove
 ## Required Evidence Record
 
 | Validation item | Evidence reference | Verification status | Reviewer notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Governing authority instrument | NOT PROVIDED | PENDING | |
 | Ratification evidence | NOT PROVIDED | PENDING | |
 | Inscription record | NOT PROVIDED | PENDING | |

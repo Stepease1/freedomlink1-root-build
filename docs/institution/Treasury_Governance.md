@@ -1,4 +1,5 @@
 # 🪙 Freedomlink1 Crypto‑Treasury Governance Specification
+
 Treasury Rules for the Trust
 
 ## PREAMBLE

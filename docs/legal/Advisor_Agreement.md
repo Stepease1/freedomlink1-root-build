@@ -238,14 +238,14 @@ This Agreement may be amended only through:
 
 ## 14. Signatures
 
-### Institution (Freedomlink1):
+### Institution (Freedomlink1)
 
 **Joshua W. Blaz**  
 Founder & Ceremonial Steward  
 *Signature:* `SIG(<founder-key>)`  
 *Date:* `2026-03-08T21:44:00Z`
 
-### Advisor:
+### Advisor
 
 **Name:** __________________________  
 **Entity:** __________________________  

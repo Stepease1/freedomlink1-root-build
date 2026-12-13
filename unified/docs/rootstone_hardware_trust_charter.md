@@ -1,4 +1,5 @@
 # ✦ Rootstone-I Hardware Trust Charter
+
 Freedomlink1 Unified Layer • Hardware Trust Charter
 
 The Rootstone-I Hardware Trust Charter describes the declared role of hardware identity within the Freedomlink1 Institution. It sets policy expectations for hardware-related metadata, stewardship, and evidence across governance, lineage, identity, economic, and Unified Layer concerns.
@@ -21,7 +22,7 @@ Hardware trust is an institutional policy concept supported by declared metadata
 
 ---
 
-# ✦ 1. Definition of Rootstone-I
+## ✦ 1. Definition of Rootstone-I
 
 Rootstone-I is the institution's declared hardware identity reference. The workspace includes a Rootstone identity artifact at [`artifacts/rootstone-identity.json`](../../artifacts/rootstone-identity.json), which contains a public key, signature field, manifest, and hardware flags. The FL1-C binding names `RootstoneBinding`, `rootstone.bind(msg.sender)`, and Rootstone-I; the local FL1-C lineage anchor records `rootstone: "bound"`.
 
@@ -29,7 +30,7 @@ These artifacts describe the intended hardware relationship. This charter does n
 
 ---
 
-# ✦ 2. Hardware Trust Principles
+## ✦ 2. Hardware Trust Principles
 
 The following are policy requirements for hardware-related claims:
 
@@ -59,7 +60,7 @@ Verification reports must state exactly which local fields and artifacts were ex
 
 ---
 
-# ✦ 3. Hardware Trust Components
+## ✦ 3. Hardware Trust Components
 
 ### **Hardware Identity Artifact**
 
@@ -83,7 +84,7 @@ Continuity and integrity documents may reference hardware metadata and review st
 
 ---
 
-# ✦ 4. Hardware Trust Invocation
+## ✦ 4. Hardware Trust Invocation
 
 When required by a governance process, a steward may record the following acknowledgment with its evidence reference:
 
@@ -93,7 +94,7 @@ Use the [FL1-C Governance Ceremony](fl1c_governance_ceremony.md) to document the
 
 ---
 
-# ✦ 5. Hardware Trust Verification
+## ✦ 5. Hardware Trust Verification
 
 ### **Local Metadata Review**
 
@@ -115,7 +116,7 @@ All verification claims are limited to the specific evidence reviewed. Local met
 
 ---
 
-# ✦ 6. Hardware Trust Constraints
+## ✦ 6. Hardware Trust Constraints
 
 ### **1. No Runtime Attestation Claim**
 
@@ -143,7 +144,7 @@ Economic actions require their applicable treasury and governance evidence; hard
 
 ---
 
-# ✦ 7. Hardware Trust Interaction with Institutional Layers
+## ✦ 7. Hardware Trust Interaction with Institutional Layers
 
 ### **Governance Layer**
 
@@ -167,7 +168,7 @@ Bindings, drift reports, integrity documents, and continuity documents provide s
 
 ---
 
-# ✦ 8. Steward Hardware Duties
+## ✦ 8. Steward Hardware Duties
 
 Stewards should:
 
@@ -184,7 +185,7 @@ Hardware stewardship requires accurate scope statements, not merely the presence
 
 ---
 
-# ✦ 9. Hardware Trust Across Epochs
+## ✦ 9. Hardware Trust Across Epochs
 
 For an epoch transition, applicable governance may require review of:
 
@@ -200,7 +201,7 @@ The Epoch Advancement Protocol remains authoritative. A passing local hardware-m
 
 ---
 
-# ✦ Closing
+## ✦ Closing
 
 The Rootstone-I Hardware Trust Charter defines the intended role of hardware identity references within Freedomlink1 and the evidence boundaries for claims made about them. It supports governance, lineage, identity, economic continuity, and Unified Layer review without equating local metadata with physical or runtime attestation.
 

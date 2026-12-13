@@ -5,7 +5,7 @@ This section provides the FreedomLink1 compliance, validation, and constitutiona
 ## Evidence Entry Points
 
 | Entry point | Purpose | Current status |
-|---|---|---|
+| --- | --- | --- |
 | [Evidence Matrix](evidence_matrix.md) | Central repository evidence and validation register | Active |
 | [EV-025 Authority Verification Report](EV-025_CONSTITUTIONAL_AUTHORITY_VERIFICATION_REPORT.md) | Repository-scoped assessment of claimed constitutional authority | Preliminary; partially verified |
 | [EV-026 Ratification Evidence Package](EV-026_CONSTITUTIONAL_RATIFICATION_EVIDENCE_PACKAGE.md) | Evidence container for future ratification assessment | Pending; evidence incomplete |
@@ -16,6 +16,7 @@ This section provides the FreedomLink1 compliance, validation, and constitutiona
 | [Verification-Phase Roadmap](CONSTITUTIONAL_VERIFICATION_PHASE_ROADMAP.md) | Planned evidence and independent-review sequence for future constitutional phases | Proposed; not authorization or implementation evidence |
 | [EV-031 Authority Source Verification Package](EV-031_AUTHORITY_SOURCE_VERIFICATION_PACKAGE.md) | Evidence package for identifying and verifying claimed authority sources | Proposed; no authority established |
 | [EV-031-001 Authority Candidate Review 001](EV-031_AUTHORITY_CANDIDATE_REVIEW_001.md) | Repository-scoped review of the Governance Charter candidate | Review complete within scope; authority determination pending |
+| [EV-035 Approval Authority Evidence Docket](EV-035_APPROVAL_AUTHORITY_EVIDENCE_DOCKET.md) | Repository-scoped evidence docket for the authority behind the approval reported in CAR-2026-002 | Open; authority evidence and independent review remain unresolved |
 | [CAR-2026-002 Constitutional Approval Record](../governance/approvals/CAR-2026-002_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_RECORD.md) | Record of requester-reported approval of the Master Codex v1.1 candidate | Approval reported; authority and decision evidence not supplied; not independently verified |
 
 ## Constitutional Evidence Chain
@@ -35,10 +36,30 @@ EV-028 Canonical Authority Validation
 
 EV-029 indexes and EV-030 summarizes the chain. The arrows describe review dependencies, not success or completion. EV-029 or EV-030 does not convert a pending, proposed, or unverified artifact into verified evidence.
 
+## Approval Authority Evidence Path
+
+```text
+EV-025 Authority Verification
+  |
+  v
+EV-031 Authority Source Verification
+  |
+  v
+EV-035 Approval Authority Evidence Docket
+  |
+  v
+CAA-2026-001 Approval Attestation
+  |
+  v
+CID-2026-001 Inscription Decision
+```
+
+This is an evidence-review path, not a finding that authority or approval is verified. EV-025 is limited to its stated review scope; EV-035 records unresolved evidence gaps and does not authorize inscription.
+
 ## Current Epoch 7 Assessment
 
 | Claim | Result |
-|---|---|
+| --- | --- |
 | Constitutional authority | NOT YET ESTABLISHED |
 | Constitutional ratification | NOT ESTABLISHED |
 | Constitutional inscription | NOT VERIFIED |
@@ -50,7 +71,7 @@ These findings are limited to the evidence and scope recorded by the linked arti
 ## Repository-Wide Epoch 7 Status Table
 
 | Area | Repository status | Constitutional finding |
-|---|---|---|
+| --- | --- | --- |
 | Governance Evidence Framework | PRESENT | Framework exists; framework presence does not establish a constitutional act |
 | Authority Provenance Framework | PRESENT | Authority evidence is documented; authority is not established |
 | Verification Framework | PRESENT | Criteria exist; completed constitutional verification is pending |

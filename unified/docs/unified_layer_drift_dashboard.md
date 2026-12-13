@@ -1,4 +1,5 @@
 # ✦ Unified Layer Drift Dashboard
+
 Freedomlink1 Unified Layer • Drift Status & Verification Surface
 
 The Unified Layer Drift Dashboard provides visibility into drift detection results, the last recorded check, cross-layer consistency indicators, and verification status for sovereign assets recognized by the Unified Layer.
@@ -24,7 +25,7 @@ The displayed report timestamp predates the Epoch 7 ledger activation. This hist
 
 ---
 
-# ✦ Sovereign Asset Drift Status
+## ✦ Sovereign Asset Drift Status
 
 The following status summarizes the FL1-C checks recorded in the latest local drift report.
 
@@ -41,7 +42,7 @@ The following status summarizes the FL1-C checks recorded in the latest local dr
 ### **Drift Summary**
 
 | Check | Result | Notes |
-|-------|--------|-------|
+| ------- | -------- | ------- |
 | Binding Present | Pass | Binding JSON found |
 | Lineage Anchor Present | Pass | Anchor resolved to the local lineage artifact |
 | Lineage Event Match | Pass | Declared event matches the anchor event |
@@ -60,12 +61,12 @@ This result does not establish runtime, deployment, legal, treasury-operation, o
 
 ---
 
-# ✦ Cross-Layer Consistency Indicators
+## ✦ Cross-Layer Consistency Indicators
 
 These indicators distinguish declared configuration from the detector's local checks. A passing metadata check is not proof of deployed or operational behavior.
 
 | Layer | Declared | Verified Locally | Scope Note |
-|-------|----------|------------------|------------|
+| ------- | ---------- | ------------------ | ------------ |
 | Governance | Yes | Bindings declared; lineage event matches | Contract-level authorization enforcement not assessed |
 | Lineage | Yes | Anchor resolved; event and epoch match | On-disk anchor metadata only |
 | Identity | Yes | Binding fields and creator-bound marker match | Identity registry and attestation not assessed |
@@ -75,7 +76,7 @@ These indicators distinguish declared configuration from the detector's local ch
 
 ---
 
-# ✦ Drift Report Reference
+## ✦ Drift Report Reference
 
 The machine-readable report is stored at [`unified/reports/fl1c_drift_report.json`](../reports/fl1c_drift_report.json). It records:
 
@@ -90,7 +91,7 @@ The detector also updates `unified_layer.drift_detection.last_check` in the FL1-
 
 ---
 
-# ✦ Verification Scope
+## ✦ Verification Scope
 
 The Unified Layer Drift Dashboard reports checks of:
 
@@ -113,13 +114,13 @@ This scope keeps the dashboard aligned with the artifacts the detector actually 
 
 ---
 
-# ✦ Continuity Alignment
+## ✦ Continuity Alignment
 
 When run, the drift detector records the check timestamp in the FL1-C binding and writes the machine-readable drift report. These artifacts support local metadata coherence and continuity review; they do not imply runtime or deployment verification.
 
 ---
 
-# ✦ Closing
+## ✦ Closing
 
 The Unified Layer Drift Dashboard provides a clear, verification-scoped view of local drift detection and cross-layer metadata checks. It reflects only the state supported by the available on-disk artifacts.
 

@@ -34,7 +34,7 @@ Entries are listed after their binding and supporting integration references are
 #### Cross-Layer Recognition
 
 | Layer | Declared Integration | Local Check Result |
-|-------|----------------------|--------------------|
+| ------- | ---------------------- | -------------------- |
 | Governance | GovernanceRouter, EpochManager, LineageRegistry, AccessControl | Binding declarations present; governance lineage event matches |
 | Lineage | FL1C Token Genesis; epoch 6 | Event and epoch match the resolved anchor |
 | Identity | CreatorIdentityRegistry; `identity.bindCreator(msg.sender)`; sovereign-creator-attested | Binding declarations present; anchor records `creator-bound` |

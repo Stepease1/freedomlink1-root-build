@@ -139,8 +139,8 @@ The repository currently contains automated verification and integrity workflows
 Use or copy this table into the organization's controlled evidence register. Do not record credentials or sensitive evidence directly in this public repository.
 
 | Control / checklist item | Owner | Status | Evidence location | Last performed | Exception / remediation |
-|---|---|---|---|---|---|
-|  |  | Not started / In progress / Operating / Not applicable |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| | | Not started / In progress / Operating / Not applicable | | | |
 
 ## References
 

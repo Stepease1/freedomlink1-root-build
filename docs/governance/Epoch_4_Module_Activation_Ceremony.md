@@ -1,10 +1,12 @@
 # Epoch 4 Module Activation Ceremony  
+
 Freedomlink1 — Sovereign Digital Institution  
 **Ascension Epoch Module Activation**
 
 This ceremony affirms the activation of all governance modules for Epoch 4.
 
 ## Activated Modules
+
 - Governance Module  
 - Rights & Duties Module  
 - Epoch Module  
@@ -13,6 +15,7 @@ This ceremony affirms the activation of all governance modules for Epoch 4.
 - Proclamation Module  
 
 ## Declaration
+
 By this ceremony, the Institution acknowledges the readiness of all modules for Epoch 4 operations and confirms their authority within the Ascension Epoch.
 
 **Signed,**  

@@ -1,7 +1,7 @@
 # FreedomLink1 Incident Response Plan
 
 | Document field | Value |
-|---|---|
+| --- | --- |
 | Version | 1.0 |
 | Status | Draft for approval |
 | Plan owner | Incident Response Owner (to be assigned) |
@@ -125,7 +125,7 @@ Material incidents may include:
 The incident owner must assign response roles based on the scope and severity of the incident. Roles may be combined only when separation of duties remains practicable.
 
 | Role | Responsibility |
-|---|---|
+| --- | --- |
 | Incident owner | Coordinates response, assigns tasks, maintains the incident record, and escalates decisions. |
 | Executive or governance authority | Approves major containment, recovery, public, or governance actions. |
 | System owner | Provides system knowledge, implementation authority, and recovery decisions. |

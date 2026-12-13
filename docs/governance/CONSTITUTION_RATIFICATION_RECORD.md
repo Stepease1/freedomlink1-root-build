@@ -3,7 +3,7 @@
 ## Candidate: FreedomLink1 Constitution v1.0
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Record ID | CRR-2026-001 (provisional; assign only through the authorized records process) |
 | Epoch context | 7 |
 | Record status | Template — no ratification decision recorded |
@@ -18,7 +18,7 @@ No ratification statement is made by this template. Complete this record only af
 ## Scope
 
 | Field | Entry |
-|---|---|
+| --- | --- |
 | Constitution reviewed | [FreedomLink1 Constitution v1.0](FREEDOMLINK1_CONSTITUTION_v1.0.md) |
 | Exact revision or commit | Pending |
 | Artifact hash and algorithm | Pending |
@@ -39,7 +39,7 @@ Before recording an outcome, attach or reference:
 ## Decision
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Outcome | NOT RECORDED |
 | Decision date | PENDING |
 | Ratifying authority | PENDING |
@@ -51,7 +51,7 @@ Before recording an outcome, attach or reference:
 ## Attestation
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Authorized representative | PENDING |
 | Role and authority reference | PENDING |
 | Signature | PENDING |

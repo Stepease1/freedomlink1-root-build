@@ -1,7 +1,7 @@
 # Constitutional Approval Attestation Record Template
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Record identifier | CAA-YYYY-NNN |
 | Classification | Governance Record Template |
 | Record status | Template — no decision or verification is attested |
@@ -21,7 +21,7 @@ An approval attestation does not itself perform or authorize canonical inscripti
 ## Record Identity and Subject
 
 | Field | Record |
-|---|---|
+| --- | --- |
 | CAA record identifier (CAA-YYYY-NNN) | ______________________________________________ |
 | Record date (YYYY-MM-DD) | ______________________________________________ |
 | Subject artifact and title | ______________________________________________ |
@@ -255,7 +255,7 @@ ________________________________________________________________________
 ## Evidence Register
 
 | # | Artifact/reference and location | Claim supported | Verification status and limitations |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | __________________________________ | ______________________________ | ______________________________ |
 | 2 | __________________________________ | ______________________________ | ______________________________ |
 | 3 | __________________________________ | ______________________________ | ______________________________ |
@@ -266,7 +266,7 @@ ________________________________________________________________________
 Select one **approval-attestation verification outcome**. This outcome concerns only whether the reported approval is supported by evidence; it is not an inscription outcome.
 
 | Outcome | Apply when |
-|---|---|
+| --- | --- |
 | **VERIFIED** | I-1, I-3, I-4, and I-5 are verified; I-2 is verified when ratification is required, or a verified governing provision establishes it is not required; the verifier supports the attestation within the stated scope; and no material conflict or unresolved condition remains. The attested decision outcome must match the source evidence. If no completed inscription claim is assessed, I-8 is recorded as not yet applicable. |
 | **PARTIALLY VERIFIED** | Relevant evidence supports some material elements, but one or more required elements remain pending, partial, or unresolved and no decisive contradiction invalidates the claim. Do not describe the approval as verified. |
 | **NOT VERIFIED** | Evidence is absent, insufficient, materially conflicting, or fails to support a required authority, artifact, decision, ratification, or signature element. |

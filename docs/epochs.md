@@ -42,6 +42,7 @@ Genesis is no longer the active epoch; its historical role remains recorded in t
 ## Epoch Properties
 
 Each epoch includes:
+
 - **Defined Period**: Start and end dates
 - **Root Hash**: Merkle state at start
 - **Seal**: Cryptographic epoch seal
@@ -54,6 +55,7 @@ Each epoch includes:
 ## Epoch Lifecycle
 
 ### 1. Initiation
+
 - Previous epoch concluded
 - New root hash computed
 - Epoch parameters set
@@ -61,6 +63,7 @@ Each epoch includes:
 - Ceremony conducted
 
 ### 2. Active Period
+
 - Contributors work
 - Amendments proposed
 - Ceremonies held
@@ -68,6 +71,7 @@ Each epoch includes:
 - Verification ongoing
 
 ### 3. Conclusion
+
 - Final 30 days: wrap-up
 - Compute final hash
 - Prepare summary
@@ -75,6 +79,7 @@ Each epoch includes:
 - Archive records
 
 ### 4. Transition
+
 - No service interruption
 - Continuity maintained
 - New epoch begins
@@ -85,6 +90,7 @@ Each epoch includes:
 **Status**: Historical; not the active epoch
 
 ### Key Dates
+
 - **Start**: 2026-07-02
 - **Duration**: 183 days
 - **End (projected)**: 2026-12-31
@@ -93,6 +99,7 @@ Each epoch includes:
 ### Milestones
 
 **Q3 2026 (July-September)**
+
 - ✓ Charter ratification (July 2)
 - ✓ Repository launch (July 2)
 - [ ] Infrastructure complete (July 15)
@@ -100,6 +107,7 @@ Each epoch includes:
 - [ ] First amendment cycle (September)
 
 **Q4 2026 (October-December)**
+
 - [ ] Community expansion (October-November)
 - [ ] Protocol refinements (November)
 - [ ] Verification audit (December)
@@ -107,6 +115,7 @@ Each epoch includes:
 - [ ] Annual report (December 31)
 
 ### Genesis Goals
+
 1. ✓ Establish governance framework
 2. ✓ Create core documentation
 3. ✓ Set up cryptographic systems
@@ -115,6 +124,7 @@ Each epoch includes:
 6. [ ] Plan Epoch 2 improvements
 
 ### Genesis Statistics
+
 - Documents: 25+
 - Governance pages: 8
 - Scripts: 5
@@ -128,6 +138,7 @@ Each epoch includes:
 **Merkle Root**: `ec8ba39cf291dd95e02004f50bed946019bf1116f49e0fabf1ba3bb9f57bcb41`
 
 ### Focus Areas
+
 - Community expansion
 - Protocol maturation
 - Ecosystem development
@@ -135,6 +146,7 @@ Each epoch includes:
 - Security hardening
 
 ### Recorded Planning Priorities
+
 - Expand to 5-10 active contributors
 - Establish external auditor program
 - Deploy blockchain contracts
@@ -149,6 +161,7 @@ Each epoch includes:
 **Status**: Planned
 
 ### Focus Areas
+
 - Performance optimization
 - Governance refinement
 - Security enhancements
@@ -158,17 +171,20 @@ Each epoch includes:
 ## Epoch Characteristics
 
 ### Duration
+
 - **Standard**: 180 days (6 months)
 - **Flexible**: Can be extended or shortened
 - **Transition**: 1-2 day handover period
 
 ### Ceremony Frequency
+
 - **Epoch Start**: Inauguration ceremony
 - **Midway**: Progress review ceremony
 - **Epoch End**: Conclusion ceremony
 - **Ad-hoc**: As needed for amendments
 
 ### Record-Keeping
+
 - All actions documented
 - Cryptographic hashes computed
 - Ceremonies recorded
@@ -178,12 +194,14 @@ Each epoch includes:
 ## Epoch Transition Procedures
 
 ### 60 Days Before End
+
 - Planning for next epoch begins
 - Community input solicited
 - Goals for next period defined
 - Amendment proposals reviewed
 
 ### 30 Days Before End
+
 - Finalize pending items
 - Prepare epoch summary
 - Compute final hash
@@ -191,6 +209,7 @@ Each epoch includes:
 - Archive documentation
 
 ### Epoch End
+
 1. Final ceremonies conducted
 2. Hash verified and signed
 3. Blockchain anchor created
@@ -198,6 +217,7 @@ Each epoch includes:
 5. New epoch officially begins
 
 ### Epoch Start
+
 1. New root hash computed
 2. Milestone goals set
 3. Contributors aligned
@@ -207,6 +227,7 @@ Each epoch includes:
 ## Epoch Metrics
 
 ### Tracked
+
 - Contributions per contributor
 - Amendments enacted
 - Ceremonies held
@@ -215,6 +236,7 @@ Each epoch includes:
 - Community growth
 
 ### Reported
+
 - Annual epoch report (end of each epoch)
 - Milestone achievement
 - Governance effectiveness
@@ -224,6 +246,7 @@ Each epoch includes:
 ## Epoch Archive
 
 At conclusion, each epoch:
+
 - Is finalized with complete record
 - Is cryptographically sealed
 - Is committed to permanent storage
@@ -234,12 +257,14 @@ At conclusion, each epoch:
 ## Modifying Epochs
 
 ### Changing Duration
+
 - Requires amendment process
 - 30-day notice period
 - Community vote
 - Cannot affect current epoch
 
 ### Emergency Epoch Termination
+
 - Root authority decision
 - Immediate ceremony
 - Community notification
@@ -247,6 +272,7 @@ At conclusion, each epoch:
 - New epoch starts
 
 ### Epoch Extensions
+
 - Max 30 days extension
 - Requires council approval
 - Community notification
@@ -261,7 +287,7 @@ At conclusion, each epoch:
 
 ## Timeline View
 
-```
+```text
 Epoch 1  Genesis          Historical foundation
 Epoch 2  Consolidation    Finalized
 Epoch 3  Optimization    Finalized seal; active anchor

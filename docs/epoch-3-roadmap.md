@@ -1,4 +1,5 @@
 # Expansion Epoch Roadmap  
+
 **Freedomlink1 — Epoch 3: Expansion & Autonomy**
 
 Epoch 3 marks the transition from foundational identity and governance into active institutional expansion.  
@@ -23,6 +24,7 @@ Epoch 3 is where Freedomlink1 begins operating as a sovereign digital institutio
 ## Pillars of Expansion
 
 ### **1. Autonomy Systems Activation**
+
 Modules planned for activation:
 
 - Sentinel Intent Mapping  
@@ -36,6 +38,7 @@ These systems enable Freedomlink1 to operate with guided autonomy.
 ---
 
 ### **2. Lineage Expansion**
+
 The Codex will grow beyond GENESIS-0 through:
 
 - Codex Node #1 (post-genesis)  
@@ -48,6 +51,7 @@ Each node will reference GENESIS-0 and maintain sovereign continuity.
 ---
 
 ### **3. Hardware Sovereignty Development**
+
 Rootstone-I will be extended through:
 
 - hardware governance policies  
@@ -60,6 +64,7 @@ Rootstone-I remains the physical anchor of Epoch 3.
 ---
 
 ### **4. Economic Governance Pathways**
+
 PPTF will expand through:
 
 - governance modules  
@@ -72,6 +77,7 @@ This establishes Freedomlink1's economic autonomy.
 ---
 
 ### **5. Public Institutional Infrastructure**
+
 New public documentation surfaces:
 
 - Codex Lineage Explorer  
@@ -87,6 +93,7 @@ These pages form the public face of the institution.
 ## Milestones
 
 ### **Completed**
+
 - Rootstone-I Identity Embed  
 - PPTF Identity Anchor  
 - Codex Genesis Node  
@@ -96,6 +103,7 @@ These pages form the public face of the institution.
 - Lineage Explorer  
 
 ### **Upcoming**
+
 - Codex Node #1  
 - Autonomy Module Activation Spec  
 - Sovereign Codex Page  

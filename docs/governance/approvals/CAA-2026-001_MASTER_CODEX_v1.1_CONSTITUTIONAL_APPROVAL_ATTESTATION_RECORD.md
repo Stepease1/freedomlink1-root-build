@@ -1,7 +1,7 @@
 # CAA-2026-001 — Master Codex v1.1 Constitutional Approval Attestation Record
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Record identifier | CAA-2026-001 |
 | Record date | 2026-12-10 |
 | Subject | Master Codex v1.1 Constitutional Assembly Candidate |
@@ -21,7 +21,7 @@ The assessment below is limited to repository records available through commit `
 ## Subject Artifact
 
 | Field | Current evidence |
-|---|---|
+| --- | --- |
 | Source artifact | [Master Codex v1.1](../../codex/FREEDOMLINK1_MASTER_CODEX_v1.1.md) |
 | Source commit reviewed | `5ee239c95dd2a0318ee8e9e2471f50a71c852c47` |
 | Source SHA-256 (Git blob content at source commit) | `1E2E948CBE36B654FE81AF2023652F16718FCD38D70C4773A1F9A1A9F889DE9B` |
@@ -35,7 +35,7 @@ The source path, commit, and hash identify the file examined for this intake. Th
 CAR-2026-002 records an **APPROVED** outcome reported by the requester, dated 2026-12-08. That record also states that the approving authority and decision evidence were not supplied and that the approval has not been independently verified.
 
 | Decision evidence field | Current record |
-|---|---|
+| --- | --- |
 | Decision-making body/person | Reported as Joshua W. Blaz; authority not verified |
 | Decision method | Not supplied |
 | Decision minutes or signed resolution | Not supplied |
@@ -56,6 +56,7 @@ CAR-2026-002 records an **APPROVED** outcome reported by the requester, dated 20
 - [EV-026 Constitutional Ratification Evidence Package](../../compliance/EV-026_CONSTITUTIONAL_RATIFICATION_EVIDENCE_PACKAGE.md)
 - [EV-027 Constitutional Inscription Verification Criteria](../../compliance/EV-027_CONSTITUTIONAL_INSCRIPTION_VERIFICATION_CRITERIA.md)
 - [EV-031 Authority Source Verification Package](../../compliance/EV-031_AUTHORITY_SOURCE_VERIFICATION_PACKAGE.md)
+- [EV-035 Approval Authority Evidence Docket](../../compliance/EV-035_APPROVAL_AUTHORITY_EVIDENCE_DOCKET.md)
 - [CID-2026-001 Inscription Decision Record](../inscriptions/CID-2026-001_MASTER_CODEX_v1.1_INSCRIPTION_DECISION_RECORD.md)
 
 ## EV-027 Evidence Intake
@@ -63,7 +64,7 @@ CAR-2026-002 records an **APPROVED** outcome reported by the requester, dated 20
 The category names below match EV-027. This CAA reviews an approval claim, not a completed inscription. I-6 and I-7 are post-inscription categories; no inscription event or canonical entry is claimed by this record.
 
 | EV-027 category | Intake status | Evidence gap / next evidence required |
-|---|---|---|
+| --- | --- | --- |
 | **I-1 — Authority Verification** | **NOT VERIFIED** | EV-025 and EV-031 state that authority is not established by reviewed repository evidence. Provide the governing instrument, effective status, scope, applicability, and authority-holder evidence. |
 | **I-2 — Ratification Verification** | **PENDING — NOT ESTABLISHED** | EV-026 remains pending. Determine from verified authority whether ratification is required; if required, provide the decision, procedure, evidence package, and verification. |
 | **I-3 — Artifact Integrity Verification** | **PARTIAL — SOURCE IDENTIFIED ONLY** | The source file, commit, and hash are recorded above. The reported approval is not tied to that immutable revision, and the final approved target is not established. |
@@ -78,7 +79,7 @@ These intake statuses are not the final EV-027 determination for a completed ins
 ## Open Evidence Requests
 
 | Hold | Requested evidence | Current status |
-|---|---|---|
+| --- | --- | --- |
 | **H-001 — Authority** | Effective authority instrument, adoption/effectiveness evidence, decision-maker scope, and applicability | OPEN |
 | **H-002 — Decision** | Signed decision or equivalent primary record, method, date, outcome, scope, and applicable notice/quorum/vote evidence | OPEN |
 | **H-003 — Artifact binding** | Evidence tying the decision and any required ratification/signature to the exact approved revision and hash | OPEN |

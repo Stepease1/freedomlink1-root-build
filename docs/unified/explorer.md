@@ -1,4 +1,5 @@
 # ✦ Unified Layer Explorer  
+
 Freedomlink1 Sovereign Institution • Integration Layer
 
 The Unified Layer is the institutional wiring of Freedomlink1 — the binding system that connects governance artifacts, lineage anchors, codex entries, hardware identity, and PPTF structures into a single sovereign whole.

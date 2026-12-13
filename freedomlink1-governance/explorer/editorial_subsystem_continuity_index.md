@@ -1,4 +1,5 @@
 # Editorial Subsystem — Continuity Index
+
 **Freedomlink1 Unified Layer — Constitutional Continuity Registry**  
 **Epoch:** 6
 **Subsystem:** Editorial
@@ -8,6 +9,7 @@
 **Fingerprint:** `9C607FCB9EB4901C3F8A074B2C5599A6E7720198`
 
 ## **1. Purpose**
+
 This index binds the Editorial Subsystem Seal and Explorer Entry into a recorded Epoch 6 lineage chain. It prepares an epoch transition, aligns continuity surfaces, records continuity events, and acknowledges lineage anchors.
 
 ## **2. Lineage Chain**
@@ -18,11 +20,13 @@ This index binds the Editorial Subsystem Seal and Explorer Entry into a recorded
 | Editorial Explorer Entry | `340b786` | Good signature from the listed key | Applied |
 
 ## **3. Continuity Rules**
+
 The Editorial Seal declares the `editorial_subsystem_epoch6` anchor and requires continuity. Editorial governance artifacts must retain traceable lineage to Epoch 6 and the declared component set: the Editorial Charter, enforcement checklist, linting ruleset, linter, quick-reference sheet, and Document Creation Ceremony.
 
 For this entry, **Epoch 6** means the governance period declared by the Epoch 6 Seal. This index records the Editorial Seal and Explorer commits; approval evidence and runtime behavior are outside its scope.
 
 ## **4. Sovereign Verification**
+
 Both commits pass local GPG signature verification with the same RSA-4096 key:
 
 - **Fingerprint:** `9C607FCB9EB4901C3F8A074B2C5599A6E7720198`

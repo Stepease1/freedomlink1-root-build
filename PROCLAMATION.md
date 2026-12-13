@@ -9,19 +9,25 @@
 We, the participants in this Freedomlink initiative, do hereby proclaim:
 
 ### 1. Commitment to Transparency
+
 All records, decisions, and artifacts created within this system shall be permanently archived, cryptographically verified, and accessible for independent verification by any stakeholder.
 
 ### 2. Decentralized Governance
+
 Authority derives from the collective agreement of contributors and stakeholders, documented in our Charter and Amendment Protocol. No single entity holds exclusive control.
 
 ### 3. Immutable Record-Keeping
+
 Through blockchain anchoring, timestamping, and merkle tree proofs, all canonical records remain tamper-evident and permanently verifiable.
 
 ### 4. Contributor Equality
+
 All contributors, regardless of role or involvement period, retain permanent documentation in our Contributor Registry and are credited in lineage records.
 
 ### 5. Open Verification
+
 The complete technical and governance infrastructure enables any external party to independently verify:
+
 - Cryptographic integrity of all records
 - Temporal proof and chain of custody
 - Compliance with governance policies
@@ -47,12 +53,14 @@ This system is built upon:
 ## Rights and Responsibilities
 
 ### Rights of Contributors
+
 - Access to complete records and documentation
 - Voice in governance decisions
 - Protection of contributed intellectual property
 - Transparent attribution and credit
 
 ### Responsibilities of Stakeholders
+
 - Respect for the governance charter
 - Adherence to cryptographic standards
 - Good faith participation in consensus processes
@@ -61,6 +69,7 @@ This system is built upon:
 ## Verification Commitment
 
 We commit to:
+
 1. Maintaining permanent, immutable records
 2. Providing tools and documentation for independent verification
 3. Resolving disputes through established governance procedures
@@ -70,6 +79,7 @@ We commit to:
 ## Future Governance
 
 This Proclamation establishes the foundational principles. Future governance decisions and amendments will:
+
 - Follow procedures documented in `governance/amendment-protocol.md`
 - Maintain backward compatibility with this declaration
 - Preserve all prior records and decisions

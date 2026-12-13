@@ -1,4 +1,5 @@
 # 🏛️ Freedomlink1 Agency Charter
+
 Operational Arm of the Trust
 
 ## PREAMBLE

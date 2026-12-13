@@ -1,7 +1,7 @@
 # EV-031-001 Authority Candidate Review 001
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Review ID | Authority Candidate Review 001 |
 | Parent Package | EV-031 Authority Source Verification Package |
 | Source | Governance Charter |
@@ -28,7 +28,7 @@ These statements are repository text. They require independent evidence before t
 ## Assessment
 
 | Review dimension | Status | Repository finding |
-|---|---|---|
+| --- | --- | --- |
 | Present | VERIFIED | A repository file exists at `governance/charter.md` |
 | Authentic | NOT YET ESTABLISHED | No independently verified original, custody record, or adoption evidence is supplied |
 | Effective | NOT YET ESTABLISHED | The 2026-07-02 statement is not independently verified as valid or continuing effectiveness |
@@ -39,7 +39,7 @@ These statements are repository text. They require independent evidence before t
 ## Evidence Located
 
 | Evidence | Repository reference | Result and limitation |
-|---|---|---|
+| --- | --- | --- |
 | Governance Charter text | `governance/charter.md` | Present; claimed adoption and ratification are assertions requiring corroboration |
 | Governance decision framework | [Constitutional Decision Framework](../governance/constitutional_decision_framework.md) | Proposed framework; does not confer authority or record a decision |
 | Authority provenance record | [Authority Provenance Record](../governance/authority_provenance_record.md) | Audit template; no completed authority determination |
@@ -99,7 +99,7 @@ These statements are repository text. They require independent evidence before t
 The following record may be issued only after an independent reviewer completes the EV-031 review:
 
 | Independent result | Permitted status |
-|---|---|
+| --- | --- |
 | Governing instrument, adoption, effectiveness, scope, and authority provision verified | AUTHORITY SOURCE VERIFIED |
 | Material evidence passes review but gaps remain | PARTIALLY VERIFIED |
 | Evidence does not demonstrate the claimed authority | NOT YET ESTABLISHED |
@@ -111,7 +111,7 @@ The independent result must identify exact evidence, method, scope, findings, co
 ## Relationship to Downstream Records
 
 | Downstream record | Permitted effect of this review |
-|---|---|
+| --- | --- |
 | EV-025 | May be updated only to reflect verified source evidence and scope; current finding remains unresolved |
 | EV-026 | Charter evidence may inform the ratification package; it does not establish ratification |
 | EV-027 | Charter authority may not be inferred as inscription authority |

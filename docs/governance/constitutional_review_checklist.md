@@ -108,12 +108,9 @@ Select one outcome only after the authorized review is complete:
 
 > Record evidence-based findings, including unresolved disagreements. Do not leave this section blank for a completed review.
 
-
 **Required actions, conditions, and responsible parties:**
 
-
 **Review summary:**
-
 
 ## IX. Inscription Authority
 
@@ -140,11 +137,8 @@ Complete and sign only after conducting the review. This template does not make 
 
 **Reviewer name and role:**
 
-
 **Date:**
 
-
 **Signature reference and verification method:**
-
 
 **Attestation record location:**

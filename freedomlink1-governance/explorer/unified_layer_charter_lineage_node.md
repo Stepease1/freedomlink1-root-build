@@ -1,4 +1,5 @@
 # Unified Layer Charter — Lineage Node
+
 **Freedomlink1 Unified Layer — Constitutional Lineage Graph**  
 **Epoch:** 6
 **Subsystem:** Unified Layer Charter
@@ -10,6 +11,7 @@
 **Fingerprint:** `9C607FCB9EB4901C3F8A074B2C5599A6E7720198`
 
 ## **1. Node Purpose**
+
 This Lineage Node establishes the Unified Layer Charter's presence in the sovereign lineage graph.
 It provides:
 
@@ -31,6 +33,7 @@ This node binds the Charter Seal, Explorer Entry, and Continuity Index into one 
 | Continuity Index | `14f6576` | Good signature from the listed key | Applied |
 
 ## **3. Sovereign Verification**
+
 All listed commits pass local GPG signature verification with:
 
 - **Primary Key:** RSA-4096
@@ -48,6 +51,7 @@ Verification is limited to the cryptographic validity of the commit signatures. 
 The Charter Seal JSON records `seal_status: applied` and `signature_status: unsigned`. This node records the GPG commit signatures; it does not individually sign the JSON payload.
 
 ## **4. Constitutional Identity**
+
 The Unified Layer Charter defines responsibilities concerning:
 
 - constitutional structure
@@ -60,6 +64,7 @@ The Unified Layer Charter defines responsibilities concerning:
 This node records those responsibilities against the Epoch 6 lineage artifacts. For this entry, **Epoch 6** means the institutional period anchored by the listed Charter Seal, Explorer Entry, and Continuity Index commits.
 
 ## **5. Epoch Anchoring**
+
 This node records the Charter's visibility in the Epoch 6 lineage graph and provides a reference for Epoch Advancement review. It does not establish that all subsystems have completed their own governance requirements. Epoch 7 advancement remains subject to the applicable governance approval process.
 
 ## **6. Governance Notes**

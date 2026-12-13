@@ -4,7 +4,8 @@ layout: default
 permalink: /freedomlink1/launch-summary-v1.2
 ---
 
-# Freedomlink1 Root Build Launch Summary — Version 1.2
+## Freedomlink1 Root Build Launch Summary — Version 1.2
+
 **Document version:** 1.2  
 **Prepared by:** Joshua  
 **Date (UTC):** 2026-03-08T21:44:00Z  
@@ -16,6 +17,7 @@ permalink: /freedomlink1/launch-summary-v1.2
 ---
 
 ## Executive summary
+
 The Freedomlink1 Root Build establishes the sovereign foundation of the Freedomlink1 governance organism. This release introduces the first operational governance primitives — including the Decade Seal Cycle, steward initialization flows, lineage-anchored artifacts, and CI-validated governance execution.
 
 The root build is now live, version-controlled, and fully integrated with VS Code and GitHub, enabling deterministic governance testing, reproducible execution flows, and audit-grade institutional continuity.
@@ -27,15 +29,19 @@ In addition, this version formally anchors the Freedomlink1 Root Chip Design (`R
 ## Key deliverables and changes
 
 ### Health endpoint
+
 - `GET /health` with readiness checks for Postgres and Redis.
 
 ### Admin seed routes
+
 - Dev/CI-only endpoints under `/admin/seed/` gated by `NODE_ENV=test|development` and `x-api-key`.
 
 ### Audit logging
+
 - All admin seed actions write entries to `AuditLog`.
 
 ### CI workflow
+
 - `.github/workflows/integration-test.yml` performs:
   - Ephemeral Postgres + Redis startup  
   - Prisma migrations  
@@ -45,12 +51,15 @@ In addition, this version formally anchors the Freedomlink1 Root Chip Design (`R
   - Upload of `agent.log` and `agent.pid`
 
 ### Test harness
+
 - `test/simulate_steward_flow.js` exercises steward vote → policy evaluation → enqueue → execute flow.
 
 ### Local automation
+
 - `run_local_integration.sh` automates install, migrate, build, start, readiness wait, simulation, and log collection.
 
 ### Root chip design integration
+
 - Canonical specification of `Rootstone-I`, the Freedomlink1 sovereign processor:
   - Electrical & RTL specification  
   - Instruction pathways for seal and attestation  
@@ -95,6 +104,7 @@ In addition, this version formally anchors the Freedomlink1 Root Chip Design (`R
 ## Local run instructions
 
 ### Manual run
+
 ```bash
 cd agent
 npm ci
@@ -111,12 +121,14 @@ TEST_AGENT_BASE_URL=http://localhost:8080 TEST_API_KEY=$TEST_API_KEY node test/s
 ```
 
 ### Automated run
+
 ```bash
 chmod +x run_local_integration.sh
 ./run_local_integration.sh --test-key "your_test_api_key_here"
 ```
 
 ### CI workflow trigger
+
 ```bash
 gh workflow run integration-test.yml --ref feature/admin-health-seed
 ```
@@ -137,21 +149,26 @@ gh workflow run integration-test.yml --ref feature/admin-health-seed
 ## Troubleshooting
 
 ### Health endpoint fails
+
 - Check DB/Redis connectivity  
 - Run `pg_isready` and `redis-cli ping`
 
 ### Migrations fail
+
 - Inspect migration output  
 - Run `npx prisma migrate reset --force`
 
 ### Agent not ready
+
 - Inspect `agent.log`  
 - Confirm `TEST_API_KEY` and `PORT` are set
 
 ### Finalize returns `not_ready`
+
 - Inspect `evalResult.failures` in `/steward/cycle/:id/check-and-finalize`
 
 ### Jobs not processed
+
 - Check Redis keys `bull:*`  
 - Confirm worker is connected
 
@@ -188,8 +205,8 @@ gh workflow run integration-test.yml --ref feature/admin-health-seed
 
 ## Contact and sign-off
 
-**Maintainer:** Joshua — joshua@freedomlink1.com  
-**Legal / NDA:** legal@freedomlink1.com
+**Maintainer:** Joshua — <joshua@freedomlink1.com><br>
+**Legal / NDA:** <legal@freedomlink1.com>
 
 **Signature:**  
 Joshua  

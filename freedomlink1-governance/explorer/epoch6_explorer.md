@@ -1,4 +1,5 @@
 # Epoch 6 — Explorer Entry
+
 **Freedomlink1 Unified Layer — Epoch Governance Registry**  
 **Epoch:** 6
 **Seal Type:** Epoch Seal
@@ -8,12 +9,14 @@
 **Fingerprint:** `9C607FCB9EB4901C3F8A074B2C5599A6E7720198`
 
 ## **1. Epoch Purpose**
+
 The Epoch 6 Seal declares the Epoch 5-to-Epoch 6 transition and provides a temporal reference for governance artifacts in the Freedomlink1 Unified Layer.
 It establishes an epoch identity, lineage anchor, continuity requirement, and subsystem-binding requirement.
 
 For this entry, **Epoch 6** means the governance period declared by the Epoch 6 Seal, following Epoch 5.
 
 ## **2. Subsystem Binding Requirements**
+
 The seal requires subsystem binding and continuity. Epoch 6 governance records are expected for:
 
 - Editorial
@@ -26,9 +29,11 @@ The seal requires subsystem binding and continuity. Epoch 6 governance records a
 This list states the binding requirement; this entry does not assert that every subsystem's seal and lineage records are complete.
 
 ## **3. Lineage Notes**
+
 The seal records `previous_epoch: 5`, `new_epoch: 6`, and `continuity_required: true`. This entry prepares an epoch transition, aligns continuity surfaces, records continuity events, and acknowledges lineage anchors.
 
 ## **4. Signature Verification**
+
 The seal commit passes local GPG verification with the following key:
 
 - **Primary Key:** RSA-4096

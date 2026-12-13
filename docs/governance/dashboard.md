@@ -1,4 +1,5 @@
 # ✦ Governance Dashboard  
+
 Freedomlink1 Sovereign Institution • Steward Overview
 
 The Governance Dashboard provides a high‑level summary of institutional governance activity, continuity status, proposal flow, sovereign integrity, and cross‑layer synchronization.  
@@ -23,7 +24,7 @@ Freedomlink1 is operating in a fully sovereign, lineage‑anchored state.
 ## ✦ Proposal Activity Summary
 
 | Category | Count | Status |
-|---------|-------|--------|
+| --------- | ------- | -------- |
 | Total Proposals | — | Indexed |
 | Active Proposals | — | Under Review |
 | Approved Proposals | — | Inscribed |
@@ -49,30 +50,37 @@ Submission → Validation → Codex Review → Lineage Review
 ## ✦ Continuity Health Indicators
 
 ### **Identity Continuity**  
+
 Creator Seal • Sovereign Crest • Identity Charter  
 **Status:** Intact
 
 ### **Governance Corpus Continuity**  
+
 Immutable governance artifacts • lineage‑anchored  
 **Status:** Intact
 
 ### **Manuscript Continuity**  
+
 Codex bindings • manuscript lineage  
 **Status:** Intact
 
 ### **Temporal Continuity**  
+
 Epoch chain • lineage seals  
 **Status:** Intact
 
 ### **Hardware Continuity**  
+
 Rootstone‑I identity embed  
 **Status:** Intact
 
 ### **Economic Continuity**  
+
 PPTF governance alignment  
 **Status:** Intact
 
 ### **Integration Continuity**  
+
 Unified Layer synchronization  
 **Status:** Intact
 
@@ -81,7 +89,7 @@ Unified Layer synchronization
 ## ✦ Cross‑Layer Synchronization
 
 | Layer | Sync Status | Notes |
-|-------|-------------|-------|
+| ------- | ------------- | ------- |
 | Legal Layer | ✔ | Institutional Suite aligned |
 | Manuscript Layer | ✔ | Codex bindings verified |
 | Temporal Layer | ✔ | Epoch 7 active in the canonical ledger; seal payload metadata remains pending |

@@ -1,7 +1,7 @@
 # FreedomLink1 Risk Management Framework
 
 | Document field | Value |
-|---|---|
+| --- | --- |
 | Version | 1.0 |
 | Status | Draft for approval |
 | Framework owner | Risk Management Owner (to be assigned) |
@@ -48,7 +48,7 @@ Risk management must follow these principles:
 The designated risk management owner is responsible for maintaining the framework and coordinating the risk process. Specific responsibilities must be assigned and retained in the risk register.
 
 | Role | Responsibility |
-|---|---|
+| --- | --- |
 | Risk management owner | Maintains the framework, register, review cycle, and reporting. |
 | Executive or governance authority | Approves material or exceptional risk decisions within the documented authority. |
 | Risk owner | Accepts responsibility for assessment, treatment, monitoring, and residual risk. |
@@ -140,7 +140,7 @@ The framework uses impact and likelihood ratings unless an approved, documented 
 ### Impact
 
 | Rating | Description |
-|---|---|
+| --- | --- |
 | 1 - Low | Minor disruption or limited impact, readily reversible within ordinary operations. |
 | 2 - Moderate | Meaningful operational, financial, contractual, or reputational impact requiring defined corrective action. |
 | 3 - High | Significant loss, material exposure, critical system disruption, or substantial institutional impact. |
@@ -149,7 +149,7 @@ The framework uses impact and likelihood ratings unless an approved, documented 
 ### Likelihood
 
 | Rating | Description |
-|---|---|
+| --- | --- |
 | 1 - Rare | Exceptional or not reasonably expected based on current evidence. |
 | 2 - Unlikely | Could occur but is not expected under normal conditions. |
 | 3 - Possible | Plausible during the assessment period and supported by exposure or prior evidence. |
@@ -158,7 +158,7 @@ The framework uses impact and likelihood ratings unless an approved, documented 
 ### Risk Matrix
 
 | Impact / Likelihood | 1 Rare | 2 Unlikely | 3 Possible | 4 Likely |
-|---|---:|---:|---:|---:|
+| --- | ---: | ---: | ---: | ---: |
 | 1 Low | Low | Low | Low | Moderate |
 | 2 Moderate | Low | Moderate | Moderate | High |
 | 3 High | Moderate | High | High | Critical |

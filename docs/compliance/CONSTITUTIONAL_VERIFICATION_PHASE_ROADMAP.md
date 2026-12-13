@@ -1,7 +1,7 @@
 # Constitutional Verification-Phase Roadmap
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Document Type | Repository Governance Roadmap |
 | Status | Proposed |
 | Epoch Context | Epoch 7 handoff to future verification phases |
@@ -132,7 +132,7 @@ These are review dependencies. The diagram does not establish that each stage is
 ## Cross-Phase Evidence Rules
 
 | Rule | Requirement |
-|---|---|
+| --- | --- |
 | Exact artifact identity | Preserve version, immutable reference, commit reference, content hash, and final text |
 | Reviewer independence | Identify reviewer, role, authority, method, scope, date, and attestation |
 | External evidence | Preserve and assess evidence outside the repository rather than excluding it |
@@ -143,7 +143,7 @@ These are review dependencies. The diagram does not establish that each stage is
 ## Repository Implementation Roadmap
 
 | Priority | Repository work | Supporting records |
-|---|---|---|
+| --- | --- | --- |
 | 1 | Complete external authority evidence and independent review | EV-025, Authority Provenance Record |
 | 2 | Obtain and verify ratification package evidence | EV-026, Ratification Record |
 | 3 | Preserve the exact artifact and inscription event record | EV-027, Inscription Record |
@@ -153,7 +153,7 @@ These are review dependencies. The diagram does not establish that each stage is
 ## Decision Gates
 
 | Gate | Requirement | Permitted outcome |
-|---|---|---|
+| --- | --- | --- |
 | G-1 Authority | Governing instrument, scope, effective status, and authority holder verified | Authority finding may proceed |
 | G-2 Ratification | Authority, procedure, vote or consent, quorum, signatures, and final record verified | Ratification finding may proceed |
 | G-3 Inscription | Exact artifact, authorized decision, signatures, event, and canonical destination verified | Inscription finding may proceed |

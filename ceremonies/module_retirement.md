@@ -1,4 +1,5 @@
 # Module Retirement Ceremony
+
 ## Freedomlink1 — Genesis Epoch
 
 This ceremony governs the retirement of modules that have been superseded, deprecated, or replaced.
@@ -14,6 +15,7 @@ This ceremony governs the retirement of modules that have been superseded, depre
 ## II. Presentation of the Module
 
 Custodian reads:
+
 - Module ID  
 - Origin POC  
 - Domain alignment  
@@ -35,6 +37,7 @@ Module status updated to:
 ## IV. Artifact Archival
 
 Custodians:
+
 - Move module artifacts to `archive/modules/`  
 - Update `module_registry.json`  
 - Regenerate Merkle root  

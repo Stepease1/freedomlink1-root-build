@@ -1,7 +1,7 @@
 # FreedomLink1 Business Continuity Plan
 
 | Document field | Value |
-|---|---|
+| --- | --- |
 | Classification | Compliance Plan |
 | Status | Draft for approval |
 | Plan owner | Business Continuity Owner (to be assigned) |

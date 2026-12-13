@@ -1,4 +1,5 @@
 # ✦ FL1-C Governance Ceremony Script
+
 Freedomlink1 Unified Layer • Sovereign Governance Ritual
 
 This script provides a steward-facing record for governance actions involving FL1-C. Use it only within the applicable approved governance process. The ceremony documents review and intent; it does not create authority, approve an action, execute a transaction, or verify runtime or chain state.
@@ -22,7 +23,7 @@ This record documents the ceremony and evidence reviewed. It is not a substitute
 
 ---
 
-# ✦ 1. Ceremony Invocation
+## ✦ 1. Ceremony Invocation
 
 The steward may open the review by stating:
 
@@ -30,7 +31,7 @@ The steward may open the review by stating:
 
 ---
 
-# ✦ 2. Governance Authorization Review
+## ✦ 2. Governance Authorization Review
 
 Record the approval source and status:
 
@@ -46,7 +47,7 @@ The FL1-C binding's GovernanceRouter and AccessControl declarations do not indep
 
 ---
 
-# ✦ 3. Lineage Continuity Review
+## ✦ 3. Lineage Continuity Review
 
 **Declared Anchor Path:** `lineage/FL1C_anchor.json`  
 **Resolved Local Artifact:** `freedomlink1-root/lineage/FL1C_anchor.json`  
@@ -61,7 +62,7 @@ The declared path and resolved workspace artifact are distinct references; confi
 
 ---
 
-# ✦ 4. Identity Provenance Review
+## ✦ 4. Identity Provenance Review
 
 **Identity Evidence Reference:** `[applicable steward identity record]`  
 **Review Result:** `[confirmed under applicable process / pending / not assessed]`
@@ -74,7 +75,7 @@ FL1-C creator provenance metadata is not proof of each steward's identity or aut
 
 ---
 
-# ✦ 5. Hardware Trust Review
+## ✦ 5. Hardware Trust Review
 
 **Declared Hardware Reference:** RootstoneBinding / Rootstone-I  
 **Evidence Reference:** `[metadata or separately collected attestation]`  
@@ -88,7 +89,7 @@ This ceremony does not invoke or perform a hardware check.
 
 ---
 
-# ✦ 6. Economic Continuity Review
+## ✦ 6. Economic Continuity Review
 
 **Policy Reference:** [Root Build Economic Continuity Charter](../../docs/root_build_economic_continuity_charter.md)  
 **Treasury Reference:** [FL1-C Treasury Integration Rules](../../docs/governance/FL1C-treasury-integration.md)  
@@ -101,7 +102,7 @@ The steward may state:
 
 ---
 
-# ✦ 7. Unified Layer Verification Review
+## ✦ 7. Unified Layer Verification Review
 
 ### **Run Drift Detection When Applicable**
 
@@ -128,7 +129,7 @@ Do not describe `none_detected` as proof that all institutional layers are opera
 
 ---
 
-# ✦ 8. Governance Action Declaration
+## ✦ 8. Governance Action Declaration
 
 The steward records the action in clear, specific language:
 
@@ -138,7 +139,7 @@ Examples of documentation or review actions include preparing a metadata change,
 
 ---
 
-# ✦ 9. Continuity and Recordkeeping
+## ✦ 9. Continuity and Recordkeeping
 
 Record the authoritative evidence produced by the action and update supporting documents only when their content is affected:
 
@@ -159,7 +160,7 @@ Do not modify binding, lineage, identity, or hardware records merely to complete
 
 ---
 
-# ✦ 10. Ceremony Closure
+## ✦ 10. Ceremony Closure
 
 The steward may close by stating:
 
@@ -169,7 +170,7 @@ Closure of the ceremony does not mean the action was approved, executed, or inde
 
 ---
 
-# ✦ Steward Responsibilities
+## ✦ Steward Responsibilities
 
 Stewards using this script should:
 
@@ -183,7 +184,7 @@ Stewards using this script should:
 
 ---
 
-# ✦ Closing
+## ✦ Closing
 
 The FL1-C Governance Ceremony Script provides a structured record for steward review of governance actions involving FL1-C. It supports continuity and transparency while preserving the distinction between a documented ceremony, an authorized decision, an executed action, and independently verified evidence.
 

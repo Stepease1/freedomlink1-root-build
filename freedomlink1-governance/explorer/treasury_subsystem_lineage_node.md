@@ -1,4 +1,5 @@
 # Treasury Subsystem — Lineage Node
+
 **Freedomlink1 Unified Layer — Constitutional Lineage Graph**  
 **Epoch:** 6
 **Subsystem:** Treasury
@@ -10,6 +11,7 @@
 **Fingerprint:** `9C607FCB9EB4901C3F8A074B2C5599A6E7720198`
 
 ## **1. Node Purpose**
+
 This node records the Treasury Subsystem's Epoch 6 presence in the Freedomlink1 lineage graph. It prepares an epoch transition, aligns continuity surfaces, records continuity events, and acknowledges lineage anchors.
 
 For this entry, **Epoch 6** means the governance period declared by the Epoch 6 Seal. The graph identity names the Treasury Subsystem node within that period.
@@ -23,6 +25,7 @@ For this entry, **Epoch 6** means the governance period declared by the Epoch 6 
 | Treasury Continuity Index | `7c14e27` | Good signature from the listed key | Applied |
 
 ## **3. Sovereign Verification**
+
 All listed commits pass local GPG verification with:
 
 - **Primary Key:** RSA-4096
@@ -38,6 +41,7 @@ git show --show-signature 7c14e27
 Verification is limited to the cryptographic validity of commit signatures. Local GPG does not certify that the key belongs to the named signer; confirm the fingerprint through a trusted channel when signer identity must be established.
 
 ## **4. Treasury Identity and Scope**
+
 The node records declared custody, multisignature, funding, reporting, audit, and epoch-continuity policy. It does not record transaction execution, wallet balances, or completed multisignature approvals.
 Economic continuity alignment records the declared economic configuration under treasury governance policy; it does not establish transaction execution or holdings.
 

@@ -1,4 +1,5 @@
 # ✦ Sovereign Systems Overview  
+
 Freedomlink1 Sovereign Institution • Systems Map
 
 The Sovereign Systems Overview provides a unified, systems‑level map of Freedomlink1.  
@@ -26,26 +27,32 @@ Freedomlink1 operates as a multi‑root, lineage‑anchored governance organism.
 Freedomlink1 is anchored by six sovereign roots:
 
 ### **1. Identity Root**  
+
 Creator Seal • Sovereign Crest • Identity Charter  
 Defines institutional identity and symbolic sovereignty.
 
 ### **2. Manuscript Root**  
+
 Sovereign Codex • Codex Bindings  
 Defines constitutional text and manuscript governance.
 
 ### **3. Temporal Root**  
+
 Epochs • Anchors • Seals • Lineage Chain  
 Defines temporal continuity and epoch governance.
 
 ### **4. Hardware Root**  
+
 Rootstone‑I Identity Embed  
 Defines hardware trust and physical sovereignty.
 
 ### **5. Economic Root**  
+
 PPTF Governance • Treasury Rules  
 Defines financial sovereignty and treasury continuity.
 
 ### **6. Constitutional Root**  
+
 Continuity Doctrine • Identity Charter  
 Defines constitutional sovereignty and continuity rules.
 
@@ -58,24 +65,31 @@ These roots form the foundation of the institution.
 Freedomlink1 operates across seven governance layers:
 
 ### **Legal Layer**  
+
 Institutional Suite • Charters • Governance Rules
 
 ### **Manuscript Layer**  
+
 Sovereign Codex • Codex Explorer
 
 ### **Temporal Layer**  
+
 Epoch Timeline • Lineage Explorer
 
 ### **Hardware Layer**  
+
 Rootstone‑I Identity Page
 
 ### **Economic Layer**  
+
 PPTF Governance Page
 
 ### **Integration Layer**  
+
 Unified Layer Explorer • Bindings • Maps
 
 ### **Governance Process Layer**  
+
 Proposal Submission Portal • Review Cycle
 
 Each layer is sovereign, lineage‑anchored, and continuity‑verified.

@@ -243,14 +243,14 @@ Violations trigger automatic governance lockdown.
 
 ## 11. Signatures
 
-### Institution (Freedomlink1):
+### Institution (Freedomlink1)
 
 **Joshua W. Blaz**  
 Founder & Ceremonial Steward  
 *Signature:* `SIG(<founder-key>)`  
 *Date:* `2026-09-10T13:19:00Z`
 
-### Witness / Module Authority:
+### Witness / Module Authority
 
 **Governance Module:** __________________________  
 **Signature:** __________________________  

@@ -1,7 +1,7 @@
 # CAR-2026-002 — Master Codex v1.1 Constitutional Approval Record
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Classification | Constitutional Governance Record |
 | Status | Approval reported by requester; authority and decision evidence not supplied |
 | Authority | Joshua W. Blaz (reported; not independently verified) |
@@ -42,7 +42,7 @@ The sequence records the intended process. The supporting records retain their o
 The following results were supplied with the approval request. They are preserved as reported and have not been independently verified by this record.
 
 | Finding | Reported result | Verification status |
-|---|---|---|
+| --- | --- | --- |
 | Constitutional Integrity | PASS | Not independently verified |
 | Governance Evidence | PASS | Not independently verified |
 | Validation Evidence | PASS | Not independently verified |
@@ -98,7 +98,7 @@ Inscription requires its own applicable authority, decision, exact artifact refe
 ## Approval Attestation
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Approving Authority | Joshua W. Blaz (reported by requester; authority not independently verified) |
 | Authority Reference | FreedomLink1 Governance Framework (as supplied; specific authority instrument not supplied) |
 | Approval State | APPROVED (reported) |

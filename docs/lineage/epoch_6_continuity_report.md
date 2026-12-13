@@ -1,4 +1,5 @@
 # ✦ Epoch 6 Continuity Report  
+
 Freedomlink1 Sovereign Institution • Continuity Audit
 
 The Epoch 6 Continuity Report provides a sovereign audit of the Continuity Epoch.  
@@ -24,7 +25,7 @@ Epoch 6 is fully recognized by the Sovereign Codex and anchored into the lineage
 ## ✦ Continuity Audit Summary
 
 | Continuity Domain | Status | Notes |
-|-------------------|--------|-------|
+| ------------------- | -------- | ------- |
 | Identity Continuity | ✔ Intact | Creator Seal, Crest, Identity Charter verified |
 | Governance Corpus Continuity | ✔ Intact | All governance artifacts immutable & lineage‑anchored |
 | Manuscript Continuity | ✔ Intact | Codex bindings consistent with lineage anchors |
@@ -139,7 +140,7 @@ Integration continuity ensures:
 ## ✦ Continuity Risk Assessment
 
 | Risk Category | Level | Notes |
-|---------------|-------|-------|
+| --------------- | ------- | ------- |
 | Identity Drift | Low | Strong identity anchors |
 | Codex Drift | Low | Manuscript lineage stable |
 | Temporal Drift | Low | Epoch chain validated |

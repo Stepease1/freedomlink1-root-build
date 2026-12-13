@@ -75,6 +75,7 @@ These components document editorial continuity across epochs; they do not indepe
 ## ✦ Multi-Surface Recording
 
 > I record this continuity update across all required institutional surfaces:
+>
 > - governance surfaces
 > - continuity surfaces
 > - verification surfaces

@@ -3,7 +3,7 @@
 ## FreedomLink1 Evidence and Validation Registry
 
 | Document field | Value |
-|---|---|
+| --- | --- |
 | Classification | Governance Record |
 | Status | Active |
 | Authority | FreedomLink1 Governance Framework |
@@ -29,7 +29,7 @@ Assertions should be traceable to documented evidence whenever practical. Each v
 ## Evidence Categories
 
 | Category | Description |
-|---|---|
+| --- | --- |
 | Governance | Governance instruments, decisions, and records |
 | Policy | Governance and compliance policies |
 | Review | Review records and findings |
@@ -42,8 +42,10 @@ Assertions should be traceable to documented evidence whenever practical. Each v
 
 ## Evidence Matrix
 
+**Identifier allocation note (2026-12-10):** EV-035 is assigned to the Approval Authority Evidence Docket. The existing CAA-2026-001 matrix entry is renumbered EV-036 to keep evidence identifiers unique; its record content and open status are unchanged.
+
 | ID | Category | Evidence item | Location | Status | Validation method / limitation |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | EV-001 | Governance | Master Codex v1.1 | [docs/codex/FREEDOMLINK1_MASTER_CODEX_v1.1.md](../codex/FREEDOMLINK1_MASTER_CODEX_v1.1.md) | Present; Constitutional Assembly Candidate | Repository record; candidacy is not canonical inscription |
 | EV-002 | Review | CR-2026-001 Master Codex Review Record | [docs/governance/reviews/CR-2026-001_MASTER_CODEX_v1.1_REVIEW_RECORD.md](../governance/reviews/CR-2026-001_MASTER_CODEX_v1.1_REVIEW_RECORD.md) | Present; reviewer attestation details not supplied | Review record; does not grant inscription authority |
 | EV-003 | Release | RL-2026-001 Operational Validation Guide Release Record | [docs/governance/releases/RL-2026-001_OPERATIONAL_VALIDATION_GUIDE_V2_RELEASE_CHECKLIST.md](../governance/releases/RL-2026-001_OPERATIONAL_VALIDATION_GUIDE_V2_RELEASE_CHECKLIST.md) | Present; formal approval pending | Local documentation build; release decision remains pending |
@@ -79,7 +81,8 @@ Assertions should be traceable to documented evidence whenever practical. Each v
 | EV-032 | Governance | Epoch 7 Seal Execution | [Epoch 7 Seal Record](../governance/epochs/EPOCH_7_SEAL_RECORD.md), [signature record](../governance/epochs/EPOCH_7_SEAL_SIGNATURE_RECORD.md), [signed payload](../governance/epochs/epoch7_seal_payload.txt), and detached signature (`epoch7_seal_payload.txt.asc`) | Verified | GPG detached signature verification against the payload; signer identity is limited to the signing key's recorded identity |
 | EV-033 | Governance | CAR-2026-002 Constitutional Approval Record | [CAR-2026-002 approval record](../governance/approvals/CAR-2026-002_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_RECORD.md) | Approval reported by requester; authority and decision evidence not supplied; not independently verified | Records a reported decision only; does not establish binding authority, ratification, or canonical inscription |
 | EV-034 | Governance | CID-2026-001 Inscription Decision Record | [CID-2026-001 decision record](../governance/inscriptions/CID-2026-001_MASTER_CODEX_v1.1_INSCRIPTION_DECISION_RECORD.md) | Repository-scoped review complete; disposition DEFERRED; no inscription authorized | Assesses available evidence against EV-027 I-1 through I-8; authority, ratification, decision, signatures, canonical record, and independent verification remain unresolved |
-| EV-035 | Governance | CAA-2026-001 Approval Attestation Record | [CAA-2026-001 open attestation record](../governance/approvals/CAA-2026-001_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_ATTESTATION_RECORD.md) | Open evidence collection; no attestation outcome recorded | Repository-scoped intake of EV-027 categories; authority, decision, artifact binding, ratification, signatures, and verifier evidence remain incomplete |
+| EV-035 | Governance | Approval Authority Evidence Docket | [EV-035 Approval Authority Evidence Docket](EV-035_APPROVAL_AUTHORITY_EVIDENCE_DOCKET.md) | Open; authority evidence and independent review remain unresolved | Repository-scoped inventory of evidence relevant to CAR-2026-002; no authority determination or approval verification |
+| EV-036 | Governance | CAA-2026-001 Approval Attestation Record | [CAA-2026-001 open attestation record](../governance/approvals/CAA-2026-001_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_ATTESTATION_RECORD.md) | Open evidence collection; no attestation outcome recorded | Repository-scoped intake of EV-027 categories; authority, decision, artifact binding, ratification, signatures, and verifier evidence remain incomplete |
 
 ## Verified Evidence
 
@@ -88,7 +91,7 @@ Results below describe local repository validation performed on 2026-11-30. “V
 ### Documentation
 
 | Evidence | Status | Scope |
-|---|---|---|
+| --- | --- | --- |
 | MkDocs strict build | VERIFIED | Command completed successfully with exit code 0 |
 | Compliance navigation | VERIFIED | Evidence Matrix and SOC 2 Readiness Checklist entries are configured |
 | Operational Guide generated | VERIFIED | Guide page generated in the local MkDocs site |
@@ -100,7 +103,7 @@ The strict build also reported existing documentation files omitted from navigat
 ### Contract Validation
 
 | Evidence | Status | Scope |
-|---|---|---|
+| --- | --- | --- |
 | Hardhat compilation | VERIFIED | `npm run compile` succeeded in `freedomlink1-root` |
 | GovernanceRouter tests | VERIFIED | Local Hardhat tests passed |
 | Safe-like authority tests | VERIFIED | Local mock-authority tests passed |
@@ -112,7 +115,7 @@ The strict build also reported existing documentation files omitted from navigat
 ### Governance Evidence
 
 | Evidence | Status | Scope |
-|---|---|---|
+| --- | --- | --- |
 | Epoch 7 active status | VERIFIED | Recorded in the Canonical Epoch Ledger |
 | Canonical ledger references | VERIFIED, limited | Human-readable and machine-readable records show Epoch 7 active |
 | Epoch 7 seal payload signature | VERIFIED | GPG detached signature verified locally against the `SEAL-E7-001` payload |
@@ -124,7 +127,7 @@ The strict build also reported existing documentation files omitted from navigat
 The following items have not been verified and remain outside the scope of the completed local build and test runs.
 
 | ID | Evidence item | Status |
-|---|---|---|
+| --- | --- | --- |
 | PV-001 | Production Deployment Validation | Pending |
 | PV-002 | Live GitHub Pages Verification | Pending |
 | PV-003 | Production Safe Wallet Deployment Validation | Pending; local Safe integration tests passed |
@@ -182,7 +185,7 @@ The existence of evidence within this matrix does not:
 Separate governance procedures remain required.
 
 | Document field | Value |
-|---|---|
+| --- | --- |
 | Classification | Governance Record |
 | Status | Active |
 | Authority | Freedomlink1 Governance Framework |
