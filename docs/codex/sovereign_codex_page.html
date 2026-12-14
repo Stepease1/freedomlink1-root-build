@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FreedomLink1 Sovereign Codex lineage and repository governance status.">
+  <meta name="theme-color" content="#101b2d">
+  <title>Sovereign Codex | FreedomLink1</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17243a;
+      --muted: #52627a;
+      --surface: #ffffff;
+      --canvas: #f2f5f9;
+      --line: #d7dfeb;
+      --accent: #1456a0;
+      --accent-dark: #0c3567;
+      --good-bg: #e6f5ed;
+      --good-ink: #17613a;
+      --reported-bg: #fff3d8;
+      --reported-ink: #80540a;
+      --open-bg: #eaf1ff;
+      --open-ink: #274c91;
+      --deferred-bg: #f2eafa;
+      --deferred-ink: #613580;
+      --shadow: 0 16px 42px rgb(23 36 58 / 9%);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--canvas);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 0.18em;
+    }
+
+    a:hover {
+      color: var(--accent-dark);
+    }
+
+    a:focus-visible {
+      outline: 3px solid #78a9ed;
+      outline-offset: 3px;
+      border-radius: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      z-index: 1;
+      top: 0.75rem;
+      left: 0.75rem;
+      padding: 0.65rem 0.9rem;
+      transform: translateY(-160%);
+      border-radius: 6px;
+      background: #fff;
+      color: var(--accent-dark);
+      font-weight: 700;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .page-header {
+      color: #fff;
+      background:
+        radial-gradient(ellipse at 82% 10%, rgb(91 151 230 / 24%), transparent 38%),
+        linear-gradient(130deg, #101b2d, #17345a 72%, #1b4a78);
+      padding: clamp(2.5rem, 8vw, 6rem) 1.25rem 3.5rem;
+    }
+
+    .header-inner,
+    main,
+    .page-footer {
+      width: min(100% - 2rem, 1080px);
+      margin-inline: auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.65rem;
+      color: #b8d5fa;
+      font-size: 0.78rem;
+      font-weight: 750;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3 {
+      line-height: 1.2;
+      text-wrap: balance;
+    }
+
+    h1 {
+      max-width: 800px;
+      margin: 0;
+      font-size: clamp(2.2rem, 6vw, 4.2rem);
+      letter-spacing: -0.045em;
+    }
+
+    .lede {
+      max-width: 720px;
+      margin: 1.1rem 0 0;
+      color: #e0eafa;
+      font-size: clamp(1.02rem, 2vw, 1.2rem);
+    }
+
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem 1.2rem;
+      margin-top: 1.8rem;
+    }
+
+    .top-nav a {
+      color: #fff;
+      font-size: 0.94rem;
+      font-weight: 650;
+    }
+
+    main {
+      padding-block: 2rem 3.5rem;
+    }
+
+    .status-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0.8rem;
+      margin-block: -4.5rem 2rem;
+    }
+
+    .status-card {
+      min-width: 0;
+      padding: 1rem;
+      border: 1px solid rgb(215 223 235 / 85%);
+      border-radius: 14px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .status-card dt {
+      display: block;
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 750;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+
+    .status-card dd {
+      display: block;
+      margin: 0.35rem 0 0;
+      font-size: 1.02rem;
+      font-weight: 700;
+    }
+
+    .status-active { color: var(--good-ink); }
+    .status-reported { color: var(--reported-ink); }
+    .status-open { color: var(--open-ink); }
+    .status-deferred { color: var(--deferred-ink); }
+
+    .notice {
+      margin-block: 1.5rem 2rem;
+      padding: 1rem 1.15rem;
+      border-left: 4px solid #d59a28;
+      border-radius: 0 10px 10px 0;
+      background: #fff8e9;
+      color: #503c18;
+    }
+
+    .notice strong {
+      color: #3e2d0d;
+    }
+
+    .content-card {
+      margin-block: 1.25rem;
+      padding: clamp(1.1rem, 3vw, 1.8rem);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--surface);
+      box-shadow: 0 8px 26px rgb(23 36 58 / 5%);
+    }
+
+    .content-card h2 {
+      margin: 0 0 0.8rem;
+      font-size: clamp(1.35rem, 3vw, 1.8rem);
+      letter-spacing: -0.025em;
+    }
+
+    .content-card h3 {
+      margin-top: 1.5rem;
+      font-size: 1.1rem;
+    }
+
+    .content-card p:first-of-type {
+      margin-top: 0;
+    }
+
+    .table-scroll {
+      max-width: 100%;
+      margin-block: 1rem;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      overscroll-behavior-inline: contain;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .table-scroll:focus-visible {
+      outline: 3px solid #1456a0;
+      outline-offset: 3px;
+    }
+
+    table {
+      width: 100%;
+      min-width: 620px;
+      border-collapse: collapse;
+      background: var(--surface);
+      text-align: left;
+    }
+
+    caption {
+      padding: 0.9rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 0.85rem 1rem;
+      border-top: 1px solid var(--line);
+      vertical-align: top;
+    }
+
+    thead th {
+      border-top: 0;
+      background: #edf2f8;
+      color: #253953;
+      font-size: 0.82rem;
+      letter-spacing: 0.035em;
+      text-transform: uppercase;
+    }
+
+    tbody th {
+      width: 23%;
+      font-weight: 700;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #f8fafd;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 750;
+      line-height: 1.5;
+      white-space: nowrap;
+    }
+
+    .badge-active {
+      color: var(--good-ink);
+      background: var(--good-bg);
+    }
+
+    .badge-reported {
+      color: var(--reported-ink);
+      background: var(--reported-bg);
+    }
+
+    .badge-open {
+      color: var(--open-ink);
+      background: var(--open-bg);
+    }
+
+    .badge-deferred {
+      color: var(--deferred-ink);
+      background: var(--deferred-bg);
+    }
+
+    .reference-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .reference-list li {
+      padding: 0.8rem 0.9rem;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #fbfcfe;
+    }
+
+    .reference-list a {
+      font-weight: 700;
+    }
+
+    .small-note {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .page-footer {
+      padding-block: 1.5rem 2rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 850px) {
+      .status-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .header-inner,
+      main,
+      .page-footer {
+        width: min(100% - 1.25rem, 1080px);
+      }
+
+      .page-header {
+        padding-inline: 0.75rem;
+      }
+
+      .status-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.55rem;
+        margin-top: -2.5rem;
+      }
+
+      .status-card {
+        padding: 0.8rem;
+      }
+
+      .status-card strong {
+        font-size: 0.94rem;
+      }
+
+      .content-card {
+        border-radius: 12px;
+      }
+
+      .reference-list {
+        grid-template-columns: 1fr;
+      }
+
+      table {
+        min-width: 540px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    @media print {
+      :root {
+        background: #fff;
+      }
+
+      .page-header {
+        padding: 1rem 0;
+        color: var(--ink);
+        background: #fff;
+      }
+
+      .eyebrow,
+      .lede,
+      .top-nav a {
+        color: var(--ink);
+      }
+
+      .status-grid {
+        margin-top: 1rem;
+      }
+
+      .status-card,
+      .content-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+
+      .table-scroll {
+        overflow: visible;
+      }
+
+      table {
+        min-width: 0;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="page-header">
+    <div class="header-inner">
+      <p class="eyebrow">FreedomLink1 · Governance &amp; Lineage</p>
+      <h1>Sovereign Codex</h1>
+      <p class="lede">A repository-facing overview of the Codex lineage and current governance record. Status labels below preserve the distinction between recorded state, reported claims, open evidence, and deferred action.</p>
+      <nav class="top-nav" aria-label="Page sections">
+        <a href="#current-state">Current state</a>
+        <a href="#lineage">Lineage</a>
+        <a href="#governance">Governance records</a>
+        <a href="#references">References</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section aria-labelledby="current-state-heading">
+      <h2 class="visually-hidden" id="current-state-heading">Current governance status at a glance</h2>
+      <dl class="status-grid" id="current-state">
+        <div class="status-card">
+          <dt>Epoch 7</dt>
+          <dd class="status-active">Active</dd>
+        </div>
+        <div class="status-card">
+          <dt>SEAL-E7-001</dt>
+          <dd class="status-active">Signed</dd>
+        </div>
+        <div class="status-card">
+          <dt>CAR-2026-002</dt>
+          <dd class="status-reported">Reported</dd>
+        </div>
+        <div class="status-card">
+          <dt>CAA-2026-001</dt>
+          <dd class="status-open">Open</dd>
+        </div>
+        <div class="status-card">
+          <dt>CID-2026-001</dt>
+          <dd class="status-deferred">Deferred</dd>
+        </div>
+      </dl>
+    </section>
+
+    <aside class="notice" aria-label="Canonical status notice">
+      <strong>Canonical inscription is not authorized.</strong>
+      The current repository record documents a deferred inscription review. No canonical inscription event is asserted by this page.
+    </aside>
+
+    <section class="content-card" id="lineage">
+      <h2>Codex lineage</h2>
+      <p>The Sovereign Codex brings together governance, technical, epoch, and lineage materials as a navigational and explanatory surface. It should not be mistaken for an authority instrument or a replacement for the records that establish their own scope.</p>
+      <p>The current Master Codex v1.1 is identified in the repository as a <strong>Constitutional Assembly Candidate</strong>. It is a successor synthesis to the repository's earlier Codex materials, not an already ratified or canonically inscribed constitution.</p>
+      <p class="small-note">Epoch activation, seal-payload signature, approval reporting, attestation, and inscription are separate governance facts. One does not imply another.</p>
+    </section>
+
+    <section class="content-card" id="governance">
+      <h2>Governance status</h2>
+      <p>The summary below reflects the documented repository position. “Signed” describes the recorded SEAL-E7-001 payload signature; it does not establish approval authority or constitutional ratification.</p>
+      <p class="small-note" id="table-help">On narrow screens, scroll the table horizontally. Keyboard users can focus the table region and use the arrow keys to scroll.</p>
+      <div class="table-scroll" role="region" aria-label="Governance status table" aria-describedby="table-help" tabindex="0">
+        <table>
+          <caption>Repository-recorded governance status</caption>
+          <thead>
+            <tr>
+              <th scope="col">Record or state</th>
+              <th scope="col">Status</th>
+              <th scope="col">Scope and limitation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Epoch 7</th>
+              <td><span class="badge badge-active">Active</span></td>
+              <td>Recorded as active in the Canonical Epoch Ledger. This does not establish constitutional ratification or inscription.</td>
+            </tr>
+            <tr>
+              <th scope="row">SEAL-E7-001</th>
+              <td><span class="badge badge-active">Signed</span></td>
+              <td>The detached signature over the seal text payload is recorded as locally verified. The separate advancement-seal JSON retains pending metadata.</td>
+            </tr>
+            <tr>
+              <th scope="row">CAR-2026-002</th>
+              <td><span class="badge badge-reported">Reported</span></td>
+              <td>Approval is recorded as reported; authority and primary decision evidence have not been independently verified.</td>
+            </tr>
+            <tr>
+              <th scope="row">CAA-2026-001</th>
+              <td><span class="badge badge-open">Open</span></td>
+              <td>Evidence collection remains open. No attestation outcome is recorded.</td>
+            </tr>
+            <tr>
+              <th scope="row">CID-2026-001</th>
+              <td><span class="badge badge-deferred">Deferred</span></td>
+              <td>Repository-scoped review disposition. It authorizes no inscription and is not represented as a binding decision by verified authority.</td>
+            </tr>
+            <tr>
+              <th scope="row">Canonical inscription</th>
+              <td><span class="badge badge-deferred">Not authorized</span></td>
+              <td>No authorized inscription or canonical entry is evidenced in the reviewed repository records.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="content-card" id="references">
+      <h2>Source records</h2>
+      <p>Consult the underlying records for their exact evidence scope, status, and limitations.</p>
+      <ul class="reference-list">
+        <li><a href="FREEDOMLINK1_MASTER_CODEX_v1.1/">Master Codex v1.1</a><br><span class="small-note">Candidate synthesis and repository scope</span></li>
+        <li><a href="../governance/GOVERNANCE_STATE_REGISTER/">Governance State Register</a><br><span class="small-note">Repository snapshot subordinate to source records</span></li>
+        <li><a href="../governance/epochs/EPOCH_7_SEAL_RECORD/">Epoch 7 Seal Record</a><br><span class="small-note">Seal metadata and signature scope</span></li>
+        <li><a href="../governance/approvals/CAR-2026-002_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_RECORD/">CAR-2026-002</a><br><span class="small-note">Reported approval record</span></li>
+        <li><a href="../governance/approvals/CAA-2026-001_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_ATTESTATION_RECORD/">CAA-2026-001</a><br><span class="small-note">Open evidence collection</span></li>
+        <li><a href="../governance/inscriptions/CID-2026-001_MASTER_CODEX_v1.1_INSCRIPTION_DECISION_RECORD/">CID-2026-001</a><br><span class="small-note">Deferred inscription review</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>This page is an informational navigation surface. It does not create authority, verify a reported approval, ratify a constitutional instrument, authorize inscription, or modify the Canonical Epoch Ledger.</p>
+  </footer>
+</body>
+</html>
