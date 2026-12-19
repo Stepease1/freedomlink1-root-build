@@ -148,6 +148,7 @@ These are candidate and template artifacts. Ratification authority, signatures, 
 ## ✦ Technical Governance Reviews
 
 - [Governance Router Hardening Review](reviews/governance_router_hardening_review.md) (repository-scoped control review; not a merge or production security sign-off)
+- [FL1C Governance Router Deployment Verification](reviews/fl1c_governance_router_deployment_verification.md) (production deployment, authority, and decision evidence remain unverified)
 
 ---
 
