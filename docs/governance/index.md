@@ -178,3 +178,7 @@ This index provides a complete public overview of all institutional governance a
 
 Freedomlink1
 Public Governance Index
+
+## ✦ Activation Readiness
+
+- [FL1C Governance Activation Readiness Checklist](FL1C_GOVERNANCE_ACTIVATION_READINESS_CHECKLIST.md) (evidence gate only; not production or constitutional authorization)

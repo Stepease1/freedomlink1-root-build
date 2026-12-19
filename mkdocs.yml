@@ -72,6 +72,8 @@ nav:
           - Canonical Inscription Decision Template: governance/inscriptions/CANONICAL_INSCRIPTION_DECISION_TEMPLATE.md
           - CID-2026-001 Inscription Decision Record: governance/inscriptions/CID-2026-001_MASTER_CODEX_v1.1_INSCRIPTION_DECISION_RECORD.md
       - Signing Policy: governance/signing_policy.md
+      - Governance Activation Readiness:
+          - FL1C Governance Activation Readiness Checklist: governance/FL1C_GOVERNANCE_ACTIVATION_READINESS_CHECKLIST.md
   - Compliance:
       - Compliance Overview: compliance/index.md
       - Information Security Policy: compliance/information_security_policy.md
