@@ -47,6 +47,8 @@ nav:
       - Constitutional Verification Checklist: governance/constitutional_verification_checklist.md
       - Constitutional Reviews:
           - CR-2026-001 Master Codex v1.1 Review Record: governance/reviews/CR-2026-001_MASTER_CODEX_v1.1_REVIEW_RECORD.md
+      - Technical Governance Reviews:
+          - Governance Router Hardening Review: governance/reviews/governance_router_hardening_review.md
       - Constitutional Framework:
           - Constitution v1.0 Candidate: governance/FREEDOMLINK1_CONSTITUTION_v1.0.md
           - Ratification Record: governance/CONSTITUTION_RATIFICATION_RECORD.md

@@ -145,6 +145,10 @@ It is the master index of Freedomlink1.
 
 These are candidate and template artifacts. Ratification authority, signatures, and canonical inscription remain unverified and pending.
 
+## ✦ Technical Governance Reviews
+
+- [Governance Router Hardening Review](reviews/governance_router_hardening_review.md) (repository-scoped control review; not a merge or production security sign-off)
+
 ---
 
 ## ✦ Architecture (Structural Layer)

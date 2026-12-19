@@ -5,8 +5,8 @@
 | Classification | Governance Record |
 | Status | Active repository snapshot; subordinate to supporting records |
 | Authority | FreedomLink1 Governance Framework (as stated; independent authority not established by this register) |
-| Snapshot date | 2026-12-10 |
-| Evidence baseline | Commit `8b87a69` on `governance-router-hardening`; this snapshot also records EV-035 and its open evidence status |
+| Snapshot date | 2026-12-19 |
+| Evidence baseline | Review checkout `a161b3c`; Governance Router source matches target commit `c368d1a`; router review and local benchmark status recorded below |
 | Standard | [Governance State Register Standard](GOVERNANCE_STATE_REGISTER_STANDARD.md) |
 | Steward | Not designated in reviewed repository evidence |
 
@@ -24,6 +24,16 @@
 | Approval attestation | **PENDING** | [CAA-2026-001](approvals/CAA-2026-001_MASTER_CODEX_v1.1_CONSTITUTIONAL_APPROVAL_ATTESTATION_RECORD.md) is open for evidence collection; no attestation outcome is recorded. |
 | Inscription review | **VERIFIED — repository scope only** | [CID-2026-001](inscriptions/CID-2026-001_MASTER_CODEX_v1.1_INSCRIPTION_DECISION_RECORD.md) completes a repository-scoped review and records a **DEFERRED** disposition. It is not a binding decision by verified authority. |
 | Canonical inscription | **PENDING** | No authorized inscription or canonical ledger entry for Master Codex v1.1 is evidenced in the reviewed repository records. |
+| FL1C Governance Router | **PENDING — authorization and production readiness not approved** | [Governance Router Hardening Review](reviews/governance_router_hardening_review.md) records the technical review as complete within scope and governance conditions as outstanding. Local 2-of-3 Safe tests and the local batch benchmark do not verify a production deployment. Emergency recovery authority and an authorized governance decision remain unverified. |
+
+### FL1C Governance Router Status Distinctions
+
+- **Technical review:** Complete within the documented repository scope.
+- **Governance review:** Complete with outstanding conditions.
+- **Constitutional authorization:** Not established.
+- **Production readiness:** Not approved.
+
+These status distinctions were supplied in the requester’s 2026-12-19 assessment and are recorded as reported, not as an independently authorized governance decision. No production Safe address/network or authorized decision evidence was supplied. The local deployed-Safe tests confirm a 2-of-3 test configuration only; the maximum-batch measurement is local Hardhat evidence only.
 
 ## Active Governance Records
 
@@ -46,6 +56,7 @@
 | **H-004 — Ratification and final artifact evidence incomplete** | **PENDING** | [EV-026](../compliance/EV-026_CONSTITUTIONAL_RATIFICATION_EVIDENCE_PACKAGE.md); [CID-2026-001](inscriptions/CID-2026-001_MASTER_CODEX_v1.1_INSCRIPTION_DECISION_RECORD.md) | Verify required ratification or establish by governing provision that it is not required; identify and preserve the exact final artifact, immutable reference, hash, and applicable constitutional signatures. |
 | **H-005 — Post-inscription evidence absent** | **PENDING** | [EV-027](../compliance/EV-027_CONSTITUTIONAL_INSCRIPTION_VERIFICATION_CRITERIA.md); [CID-2026-001](inscriptions/CID-2026-001_MASTER_CODEX_v1.1_INSCRIPTION_DECISION_RECORD.md) | Only after a separately authorized event, record the inscription event, canonical entry, integrity and lineage checks, and independent verification under EV-027. No event is asserted by this hold. |
 | **H-006 — Seal status wording reconciliation** | **VERIFIED — wording scoped** | [RL-2026-001](releases/RL-2026-001_OPERATIONAL_VALIDATION_GUIDE_V2_RELEASE_CHECKLIST.md); [CR-2026-001](reviews/CR-2026-001_MASTER_CODEX_v1.1_REVIEW_RECORD.md); [EV-031](../compliance/EV-031_AUTHORITY_SOURCE_VERIFICATION_PACKAGE.md); [Master Codex v1.1](../codex/FREEDOMLINK1_MASTER_CODEX_v1.1.md); [Epoch 7 Seal Record](epochs/EPOCH_7_SEAL_RECORD.md) | Historical review statements and Codex summaries are scoped to the pending advancement-seal JSON and distinguish it from the separately signed `SEAL-E7-001` text payload. The JSON metadata remains pending. |
+| **H-007 — Governance Router conditions and authorization outstanding** | **PENDING** | [Governance Router Hardening Review](reviews/governance_router_hardening_review.md) | Verify the actual production Safe and threshold; establish an applicable emergency-recovery authority and procedure; assess the batch cap against target-network gas limits; and record a decision by verified authority. Local tests and benchmarks do not clear these conditions. |
 
 ## Current Deferrals
 
@@ -71,6 +82,7 @@
 | 2026-12-10 | Repository-scoped review; individual steward not designated | Evidence records and status claims listed above, through baseline commit `14f0d84` | Initial register snapshot created. Authority and decision evidence remain unresolved; CID-2026-001 remains DEFERRED. |
 | 2026-12-10 | Repository-scoped update; individual steward not designated | Evidence source baseline commit `5ee239c`; this snapshot adds CAA-2026-001 and the wording reconciliation | CAA-2026-001 opened with no outcome; historical seal wording clarified; H-006 resolved as a wording discrepancy only. Advancement-seal JSON remains pending. |
 | 2026-12-10 | Repository-scoped update; individual steward not designated | Baseline commit `8b87a69`; EV-035 docket and linked records | EV-035 opened as an evidence docket; CAA remains open with no outcome; authority and decision evidence remain unresolved. |
+| 2026-12-19 | Repository-scoped update; individual steward not designated | [Governance Router Hardening Review](reviews/governance_router_hardening_review.md); review target `c368d1a`; local Hardhat benchmark | Recorded the requester-provided institutional status distinctions as reported. Added H-007; no production Safe, applicable emergency-recovery authority, or authorized governance decision was verified. Local batch benchmark recorded as non-production evidence. |
 
 ## Constitutional Notice
 

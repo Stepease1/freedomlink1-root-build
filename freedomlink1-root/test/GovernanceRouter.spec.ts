@@ -130,6 +130,34 @@ describe("GovernanceRouter hardening", function () {
     ).to.be.revertedWith("GovernanceRouter: batch limit exceeded");
   });
 
+  it("benchmarks a maximum-size permission batch on the local network", async function () {
+    const { authority, router } = await deploy();
+    const batchSize = Number(await router.MAX_BATCH_SYNC());
+    const accounts = Array.from({ length: batchSize }, (_, index) =>
+      ethers.getAddress(ethers.zeroPadValue(ethers.toBeHex(index + 1), 20))
+    );
+    const permissions = accounts.map(() => true);
+
+    const estimatedGas = await router.connect(authority).batchSetPermissions.estimateGas(
+      accounts,
+      permissions,
+      permissions,
+      permissions
+    );
+    const receipt = await (await router.connect(authority).batchSetPermissions(
+      accounts,
+      permissions,
+      permissions,
+      permissions
+    )).wait();
+    const block = await ethers.provider.getBlock(receipt!.blockNumber);
+
+    expect(receipt!.gasUsed).to.be.lessThan(block!.gasLimit);
+    console.log(
+      `MAX_BATCH_SYNC=${batchSize} estimatedGas=${estimatedGas} gasUsed=${receipt!.gasUsed} blockGasLimit=${block!.gasLimit}`
+    );
+  });
+
   it("exposes validated dependency addresses", async function () {
     const { router, predictedFl1cAddress, epochAuthority, lineage } = await deploy();
 
