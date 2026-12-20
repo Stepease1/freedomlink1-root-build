@@ -131,6 +131,7 @@ CI/CD and repository connections:
 
 Governance & Policy:
 
+- [Founder ORCID Identity Record](docs/governance/identity/FOUNDER_ORCID_IDENTITY_RECORD.md) - Research identity reference; ORCID authentication is pending
 - [governance/charter.md](governance/charter.md) - Core governance charter
 - [governance/amendment-protocol.md](governance/amendment-protocol.md) - Change management process
 - [governance/permissions-matrix.md](governance/permissions-matrix.md) - Authorization levels
