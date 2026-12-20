@@ -17,6 +17,8 @@ The flow is limited to authentication using the ORCID Public API and the `/authe
 
 An authenticated ORCID iD demonstrates control of the ORCID account that returns that identifier during the OAuth flow. It does not establish legal identity, authorship of particular works, governance authority, GPG signing authority, approval, ratification, or canonical status. The [Founder ORCID Identity Record](FOUNDER_ORCID_IDENTITY_RECORD.md) remains the place to record the identifier and any future verification evidence.
 
+See the proposed [implementation checklist](ORCID_OAUTH_IMPLEMENTATION_CHECKLIST.md) and [OAuth flow diagram](ORCID_OAUTH_FLOW.svg). These are implementation requirements, not evidence that a service or control currently exists.
+
 ## Proposed OAuth Flow
 
 Use the server-side authorization-code flow. The public documentation site must not perform the authorization-code exchange or contain client credentials.

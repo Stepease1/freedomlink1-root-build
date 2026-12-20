@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1000" viewBox="0 0 1120 1000" role="img" aria-labelledby="title description">
+  <title id="title">Proposed ORCID OAuth authentication flow</title>
+  <desc id="description">A proposed server-side authorization-code flow. The backend validates session-bound state, exchanges the authorization code, matches the returned ORCID iD, discards tokens, and prepares minimal evidence for review before the identity record is updated. Any failure leaves authentication pending.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: Segoe UI, Arial, sans-serif; fill: #0f172a; }
+      .title { font-size: 24px; font-weight: 700; }
+      .subtitle { font-size: 14px; fill: #475569; }
+      .step { fill: #eff6ff; stroke: #2563eb; stroke-width: 2; }
+      .success { fill: #ecfdf5; stroke: #059669; stroke-width: 2; }
+      .failure { fill: #fff7ed; stroke: #ea580c; stroke-width: 2; }
+      .label { font-size: 15px; font-weight: 600; }
+      .detail { font-size: 13px; }
+      .arrow { fill: none; stroke: #334155; stroke-width: 2; marker-end: url(#arrow); }
+      .branch { fill: none; stroke: #c2410c; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1120" height="1000" fill="#ffffff"/>
+  <text class="title" x="560" y="42" text-anchor="middle">ORCID OAuth Authentication — Proposed Flow</text>
+  <text class="subtitle" x="560" y="68" text-anchor="middle">Not implemented • ORCID account control only • No person-identity or governance assertion</text>
+
+  <rect class="step" x="270" y="95" width="580" height="72" rx="12"/>
+  <text class="label" x="560" y="123" text-anchor="middle">1. Founder starts authentication</text>
+  <text class="detail" x="560" y="146" text-anchor="middle">Browser requests sign-in from the trusted backend</text>
+
+  <path class="arrow" d="M560 167 V192"/>
+  <rect class="step" x="270" y="192" width="580" height="82" rx="12"/>
+  <text class="label" x="560" y="220" text-anchor="middle">2. Backend creates one-time state</text>
+  <text class="detail" x="560" y="244" text-anchor="middle">Bind to session, environment, and callback; expire promptly</text>
+  <text class="detail" x="560" y="262" text-anchor="middle">Use the environment's registered callback URI</text>
+
+  <path class="arrow" d="M560 274 V299"/>
+  <rect class="step" x="270" y="299" width="580" height="72" rx="12"/>
+  <text class="label" x="560" y="327" text-anchor="middle">3. Founder authenticates at ORCID</text>
+  <text class="detail" x="560" y="350" text-anchor="middle">ORCID login and user consent; no record-update scope requested</text>
+
+  <path class="arrow" d="M560 371 V396"/>
+  <rect class="step" x="270" y="396" width="580" height="72" rx="12"/>
+  <text class="label" x="560" y="424" text-anchor="middle">4. ORCID redirects to the backend</text>
+  <text class="detail" x="560" y="447" text-anchor="middle">Callback contains authorization code and returned state</text>
+
+  <path class="arrow" d="M560 468 V493"/>
+  <rect class="step" x="270" y="493" width="580" height="82" rx="12"/>
+  <text class="label" x="560" y="521" text-anchor="middle">5. Backend atomically validates and consumes callback state</text>
+  <text class="detail" x="560" y="545" text-anchor="middle">Reject denial, missing/mismatched/expired/replayed state, or missing code</text>
+  <text class="detail" x="560" y="563" text-anchor="middle">Do not exchange a code until state validation succeeds</text>
+
+  <path class="arrow" d="M560 575 V600"/>
+  <rect class="step" x="270" y="600" width="580" height="82" rx="12"/>
+  <text class="label" x="560" y="628" text-anchor="middle">6. Server exchanges code with ORCID</text>
+  <text class="detail" x="560" y="652" text-anchor="middle">HTTPS POST from backend; credentials never enter the browser</text>
+  <text class="detail" x="560" y="670" text-anchor="middle">Response includes ORCID iD and token material</text>
+
+  <path class="arrow" d="M560 682 V707"/>
+  <rect class="step" x="270" y="707" width="580" height="82" rx="12"/>
+  <text class="label" x="560" y="735" text-anchor="middle">7. Backend validates returned iD</text>
+  <text class="detail" x="560" y="759" text-anchor="middle">Require exact match with founder-supplied 0009-0003-3350-2250</text>
+  <text class="detail" x="560" y="777" text-anchor="middle">Malformed response or mismatch fails closed</text>
+
+  <path class="arrow" d="M560 789 V814"/>
+  <rect class="success" x="270" y="814" width="580" height="82" rx="12"/>
+  <text class="label" x="560" y="842" text-anchor="middle">8. Discard tokens; prepare minimal evidence</text>
+  <text class="detail" x="560" y="866" text-anchor="middle">Do not retain codes, tokens, secrets, or token-bearing responses</text>
+  <text class="detail" x="560" y="884" text-anchor="middle">Evidence remains subject to authorized review</text>
+
+  <path class="arrow" d="M560 896 V921"/>
+  <rect class="success" x="270" y="921" width="580" height="62" rx="12"/>
+  <text class="label" x="560" y="947" text-anchor="middle">9. Authorized reviewer records ORCID_ACCOUNT_CONTROL_VERIFIED</text>
+  <text class="detail" x="560" y="968" text-anchor="middle">Not proof of person identity; no GPG, governance, or ledger change</text>
+
+  <path class="branch" d="M850 534 H900 V585"/>
+  <path class="branch" d="M850 748 H900 V585"/>
+  <rect class="failure" x="900" y="500" width="200" height="170" rx="12"/>
+  <text class="label" x="1000" y="530" text-anchor="middle">Any failure</text>
+  <text class="detail" x="1000" y="555" text-anchor="middle">Stop processing</text>
+  <text class="detail" x="1000" y="578" text-anchor="middle">Discard secrets</text>
+  <text class="detail" x="1000" y="601" text-anchor="middle">No success evidence</text>
+  <text class="detail" x="1000" y="624" text-anchor="middle">Keep status PENDING</text>
+  <text class="detail" x="1000" y="647" text-anchor="middle">No record update</text>
+</svg>
