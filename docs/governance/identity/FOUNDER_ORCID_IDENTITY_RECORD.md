@@ -4,14 +4,15 @@
 | --- | --- |
 | Record type | Research identity reference |
 | Subject | Joshua W. Blaz, as named in repository founder/steward records |
-| ORCID iD | Not supplied |
+| ORCID iD | 0009-0003-3350-2250 (founder-supplied; not authenticated) |
+| Identifier provenance | Supplied directly by the founder on 2026-12-20 |
 | Authentication status | PENDING — no authenticated ORCID evidence recorded |
 | Governance authority | None conferred by this record |
 | Approval status | Not an approval or ratification record |
 
 ## Purpose and Scope
 
-This record provides a place to document a future, evidence-backed connection between the founder's research identity and FreedomLink1. At present, it records only the intended relationship and the repository references below. No ORCID iD has been supplied or authenticated, and no ORCID account ownership or identity match is asserted.
+This record documents the founder-supplied ORCID iD shown above and its intended relationship to FreedomLink1. The iD has not been authenticated, and this record does not assert ORCID account ownership or an independently verified identity match.
 
 The name in this record is grounded in the repository's [Epoch 2 steward declaration](https://github.com/Stepease1/freedomlink1-root-build/blob/a4325763357eb8972e2665ef31450c9aafd3fdf9/governance/steward_declaration_epoch2.md) and [identity manifest](https://github.com/Stepease1/freedomlink1-root-build/blob/a4325763357eb8972e2665ef31450c9aafd3fdf9/governance/identity_manifest.json). Those records are repository provenance; they do not independently verify a person's external identity.
 
@@ -32,7 +33,7 @@ An authenticated ORCID iD must not be used as a substitute for a governance auth
 
 **Current status: PENDING.** This repository contains no authenticated ORCID response or other evidence establishing control of an ORCID account associated with the named researcher.
 
-To update this status, obtain the ORCID iD through an authenticated, user-consented ORCID OAuth flow and record, at minimum:
+To update this status, obtain evidence associating this iD with the named researcher through an authenticated, user-consented ORCID OAuth flow and record, at minimum:
 
 - the iD returned by ORCID;
 - the authentication date and method;
