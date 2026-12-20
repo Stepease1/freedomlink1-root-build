@@ -1,0 +1,19 @@
+{
+  "name": "freedomlink1-orcid-auth-service",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-only ORCID account-control authentication callback service",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "start": "node dist/src/main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.2",
+    "typescript": "^5.9.3"
+  }
+}

@@ -44,7 +44,7 @@
 
   <path class="arrow" d="M560 468 V493"/>
   <rect class="step" x="270" y="493" width="580" height="82" rx="12"/>
-  <text class="label" x="560" y="521" text-anchor="middle">5. Backend atomically validates and consumes callback state</text>
+  <text class="label" x="560" y="521" text-anchor="middle">5. Backend atomically consumes state and reserves attempt</text>
   <text class="detail" x="560" y="545" text-anchor="middle">Reject denial, missing/mismatched/expired/replayed state, or missing code</text>
   <text class="detail" x="560" y="563" text-anchor="middle">Do not exchange a code until state validation succeeds</text>
 
@@ -68,8 +68,8 @@
 
   <path class="arrow" d="M560 896 V921"/>
   <rect class="success" x="270" y="921" width="580" height="62" rx="12"/>
-  <text class="label" x="560" y="947" text-anchor="middle">9. Authorized reviewer records ORCID_ACCOUNT_CONTROL_VERIFIED</text>
-  <text class="detail" x="560" y="968" text-anchor="middle">Not proof of person identity; no GPG, governance, or ledger change</text>
+  <text class="label" x="560" y="947" text-anchor="middle">9. Authorized atomic review records ORCID_ACCOUNT_CONTROL_VERIFIED</text>
+  <text class="detail" x="560" y="968" text-anchor="middle">Account control only; no GPG, governance, or ledger change</text>
 
   <path class="branch" d="M850 534 H900 V585"/>
   <path class="branch" d="M850 748 H900 V585"/>
