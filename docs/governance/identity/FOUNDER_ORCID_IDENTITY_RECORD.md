@@ -42,6 +42,8 @@ To update this status, obtain evidence associating this iD with the named resear
 
 Do not record access tokens, client secrets, or other credentials in this document or the repository. Do not mark the identity verified based only on a manually entered iD, a public profile page, or this record's existence. Any future status change should cite the evidence and explain exactly what was verified.
 
+See the proposed [ORCID OAuth Identity Verification Workflow](ORCID_OAUTH_VERIFICATION_WORKFLOW.md) for the future authentication and evidence path.
+
 ## Repository Lineage References
 
 These links document related repository context. They do not authenticate the ORCID identity or confer authority:

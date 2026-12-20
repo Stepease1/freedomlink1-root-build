@@ -44,6 +44,9 @@ nav:
       - Constitutional Review Checklist: governance/constitutional_review_checklist.md
       - Constitutional Review Record: governance/constitutional_review_record.md
       - Authority Provenance Record: governance/authority_provenance_record.md
+      - Identity:
+          - Founder ORCID Identity Record: governance/identity/FOUNDER_ORCID_IDENTITY_RECORD.md
+          - ORCID OAuth Verification Workflow: governance/identity/ORCID_OAUTH_VERIFICATION_WORKFLOW.md
       - Constitutional Verification Checklist: governance/constitutional_verification_checklist.md
       - Constitutional Reviews:
           - CR-2026-001 Master Codex v1.1 Review Record: governance/reviews/CR-2026-001_MASTER_CODEX_v1.1_REVIEW_RECORD.md
