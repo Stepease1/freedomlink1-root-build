@@ -48,6 +48,7 @@ nav:
           - Founder ORCID Identity Record: governance/identity/FOUNDER_ORCID_IDENTITY_RECORD.md
           - ORCID OAuth Verification Workflow: governance/identity/ORCID_OAUTH_VERIFICATION_WORKFLOW.md
           - ORCID OAuth Implementation Checklist: governance/identity/ORCID_OAUTH_IMPLEMENTATION_CHECKLIST.md
+          - ORCID Sandbox Authentication Test Report: governance/identity/ORCID_SANDBOX_AUTHENTICATION_TEST_REPORT.md
       - Constitutional Verification Checklist: governance/constitutional_verification_checklist.md
       - Constitutional Reviews:
           - CR-2026-001 Master Codex v1.1 Review Record: governance/reviews/CR-2026-001_MASTER_CODEX_v1.1_REVIEW_RECORD.md
